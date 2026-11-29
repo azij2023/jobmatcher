@@ -678,6 +678,119 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
   },
   "jobs": [
     {
+      "role_type": "ai engineer internship",
+      "role_category": "ml engineering",
+      "seniority": "intern",
+      "domain": "technology",
+      "min_years_experience": 0,
+      "max_years_experience": 0,
+      "required_skills": [],
+      "nice_to_have": [],
+      "analysis_method": "llm",
+      "analysis_model": "openai/gpt-oss-20b",
+      "analysis_cached": false,
+      "title": "Ai Engineer Internship",
+      "company": "maximeyz",
+      "location": "India",
+      "score": 0.848,
+      "tier": 8,
+      "category": "ML Engineering",
+      "priority": "Secondary",
+      "badge": "8",
+      "posted_at": "2026-11-29T18:33:33Z",
+      "posted_at_source": "published_at",
+      "hours_ago": 2.1646,
+      "relative_time": "2 hours ago",
+      "url": "https://unstop.com/internships/1830808",
+      "direct_job_url": "https://unstop.com/internships/1830808",
+      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Ai+Engineer+Internship+maximeyz&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+      "naukri_url": "https://www.naukri.com/ai-engineer-internship-jobs-in-india",
+      "company_url": "https://unstop.com/internships/1830808",
+      "source_type": "Unstop",
+      "source_domain": "unstop.com",
+      "company_job_verified": false,
+      "job_publisher": null,
+      "location_unverified": false,
+      "is_fresher": true,
+      "is_internship": true,
+      "matched_skills": [],
+      "missing_skills": [],
+      "description": "Ai Engineer Internship at maximeyz in India. Active hiring opportunity on Unstop (Deadline: 2026-12-11).",
+      "raw_description": "Ai Engineer Internship at maximeyz in India. Active hiring opportunity on Unstop (Deadline: 2026-12-11).",
+      "contact_email": null,
+      "outreach_dm": null,
+      "is_post": false,
+      "post_author": null,
+      "deadline": "2026-12-11T00:00:00+05:30",
+      "end_date": "2026-12-11T00:00:00+05:30",
+      "semantic_skill_gap": {
+        "method": "template",
+        "fit_percentage": "85% Core Match",
+        "gap_percentage": "15% Skill Gap",
+        "gaps": [
+          {
+            "skill": "FastAPI REST Serving & Latency Optimization",
+            "impact": "High Impact",
+            "category": "Model Serving",
+            "action": "Wrap a scikit-learn or ONNX model in an async FastAPI service with request validation & batching."
+          },
+          {
+            "skill": "Docker Containerization & Multi-Stage Builds",
+            "impact": "High Impact",
+            "category": "DevOps / Packaging",
+            "action": "Write an optimized Dockerfile with minimal image size and non-root security principles."
+          },
+          {
+            "skill": "Model Registry & Drift Monitoring (MLflow / Evidently)",
+            "impact": "Medium Impact",
+            "category": "MLOps",
+            "action": "Track model artifacts in MLflow and log data drift metrics on incoming inference batches."
+          }
+        ],
+        "bridge_roadmap": "For maximeyz's Ai Engineer Internship: Deploy a containerized model inference microservice on Render or AWS ECS with a health check endpoint, Swagger docs, and GitHub Actions CI/CD.",
+        "interview_talk_track": "I focus on the entire lifecycle of applied models, building production-ready FastAPI endpoints with Docker, automated schema validation, and health monitoring."
+      },
+      "skill_match_rate": 1.0,
+      "multi_source_urls": {
+        "general_india": {
+          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Ai+Engineer+Internship+maximeyz&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+          "Naukri": "https://www.naukri.com/ai-engineer-internship-jobs-in-india?k=Ai+Engineer+Internship+maximeyz",
+          "Indeed India": "https://in.indeed.com/jobs?q=Ai+Engineer+Internship+maximeyz&l=India&fromage=1",
+          "Foundit": "https://www.foundit.in/srp/results?query=Ai+Engineer+Internship+maximeyz&locations=India",
+          "Glassdoor": "https://www.glassdoor.co.in/Job/india-ai-engineer-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
+          "Shine": "https://www.shine.com/job-search/ai-engineer-internship-jobs-in-india",
+          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Ai+Engineer+Internship+maximeyz"
+        },
+        "tech_startup": {
+          "Wellfound": "https://wellfound.com/jobs?role=Ai+Engineer+Internship&location=India",
+          "Instahyre": "https://www.instahyre.com/jobs-search?search=Ai+Engineer+Internship+maximeyz",
+          "Cutshort": "https://cutshort.io/jobs?query=Ai+Engineer+Internship",
+          "Hirist": "https://www.hirist.tech/search?keyword=Ai+Engineer+Internship&exp=0-2",
+          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Ai+Engineer+Internship"
+        },
+        "internships_freshers": {
+          "Internshala": "https://internshala.com/internships/ai-engineer-internship-internship/",
+          "Unstop": "https://unstop.com/internships?keyword=Ai+Engineer+Internship",
+          "LetsIntern": "https://www.letsintern.com/internships/ai-engineer-internship-internships",
+          "Apna": "https://apna.co/jobs?q=Ai+Engineer+Internship"
+        },
+        "data_analytics": {
+          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Ai+Engineer+Internship",
+          "Kaggle Jobs": "https://www.kaggle.com/jobs",
+          "AIM Jobs": "https://analyticsindiamag.com/careers/",
+          "Data Elixir": "https://dataelixir.com/jobs"
+        },
+        "remote_global": {
+          "RemoteOK": "https://remoteok.com/remote-ai-engineer-internship-jobs",
+          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Ai+Engineer+Internship",
+          "Remotive": "https://remotive.com/remote-jobs?search=Ai+Engineer+Internship",
+          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Ai+Engineer+Internship",
+          "Otta": "https://app.otta.com/jobs"
+        },
+        "direct_company_portal": "https://www.google.com/search?q=maximeyz+careers"
+      }
+    },
+    {
       "role_type": "ai_product_evaluator",
       "role_category": "product",
       "seniority": "intern",
@@ -698,8 +811,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "5",
       "posted_at": "2026-11-29T09:49:30Z",
       "posted_at_source": "published_at",
-      "hours_ago": 2.5311,
-      "relative_time": "2 hours ago",
+      "hours_ago": 10.8987,
+      "relative_time": "10 hours ago",
       "url": "https://unstop.com/internships/1812989",
       "direct_job_url": "https://unstop.com/internships/1812989",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=AI+Product+Evaluator+Internship+Oxyzen&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -812,8 +925,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "5",
       "posted_at": "2026-11-28T16:41:53Z",
       "posted_at_source": "published_at",
-      "hours_ago": 19.658,
-      "relative_time": "19 hours ago",
+      "hours_ago": 28.0257,
+      "relative_time": "1 days ago",
       "url": "https://unstop.com/internships/1830450",
       "direct_job_url": "https://unstop.com/internships/1830450",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=AI+Product+Engineer+Trainee+Valoria+Tech&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -925,7 +1038,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "8",
       "posted_at": "2026-11-28T10:37:51Z",
       "posted_at_source": "published_at",
-      "hours_ago": 25.7252,
+      "hours_ago": 34.0929,
       "relative_time": "1 days ago",
       "url": "https://unstop.com/internships/1830654",
       "direct_job_url": "https://unstop.com/internships/1830654",
@@ -1040,8 +1153,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "8",
       "posted_at": "2026-11-26T18:31:01Z",
       "posted_at_source": "published_at",
-      "hours_ago": 65.8391,
-      "relative_time": "2 days ago",
+      "hours_ago": 74.2068,
+      "relative_time": "3 days ago",
       "url": "https://unstop.com/internships/1829641",
       "direct_job_url": "https://unstop.com/internships/1829641",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Rust+AI+Engineer+Internship+Amund+AI&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -1155,8 +1268,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "9",
       "posted_at": "2026-11-26T17:51:33Z",
       "posted_at_source": "published_at",
-      "hours_ago": 66.4969,
-      "relative_time": "2 days ago",
+      "hours_ago": 74.8646,
+      "relative_time": "3 days ago",
       "url": "https://unstop.com/internships/1818333",
       "direct_job_url": "https://unstop.com/internships/1818333",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Engineer+Internship+Zenotalent&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -1287,7 +1400,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "8",
       "posted_at": "2026-11-26T01:05:10Z",
       "posted_at_source": "relative_time",
-      "hours_ago": 83.2699,
+      "hours_ago": 91.6376,
       "relative_time": "3 days ago",
       "url": "https://in.linkedin.com/jobs/view/ai-engineer-intern-at-recruitbots-ai-4494911060",
       "direct_job_url": "https://in.linkedin.com/jobs/view/ai-engineer-intern-at-recruitbots-ai-4494911060",
@@ -1404,7 +1517,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-11-25T06:44:17Z",
       "posted_at_source": "published_at",
-      "hours_ago": 101.618,
+      "hours_ago": 109.9857,
       "relative_time": "4 days ago",
       "url": "https://unstop.com/internships/1827401",
       "direct_job_url": "https://unstop.com/internships/1827401",
@@ -1517,7 +1630,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-11-25T04:58:00Z",
       "posted_at_source": "published_at",
-      "hours_ago": 103.3894,
+      "hours_ago": 111.7571,
       "relative_time": "4 days ago",
       "url": "https://unstop.com/internships/1827101",
       "direct_job_url": "https://unstop.com/internships/1827101",
@@ -1647,7 +1760,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "6",
       "posted_at": "2026-11-25T01:05:20Z",
       "posted_at_source": "relative_time",
-      "hours_ago": 107.2672,
+      "hours_ago": 115.6349,
       "relative_time": "4 days ago",
       "url": "https://in.linkedin.com/jobs/view/growth-and-strategy-analyst-at-sisir-radar-private-limited-4493016301",
       "direct_job_url": "https://in.linkedin.com/jobs/view/growth-and-strategy-analyst-at-sisir-radar-private-limited-4493016301",
@@ -1748,362 +1861,23 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
         },
         "direct_company_portal": "https://www.google.com/search?q=Sisir+Radar+Private+Limited+careers"
       }
-    },
-    {
-      "role_type": "internship",
-      "role_category": "data science",
-      "seniority": "intern",
-      "domain": "technology",
-      "min_years_experience": 0,
-      "max_years_experience": null,
-      "required_skills": [],
-      "nice_to_have": [],
-      "analysis_method": "llm",
-      "analysis_model": "openai/gpt-oss-20b",
-      "analysis_cached": true,
-      "title": "Data Mining Internship",
-      "company": "GAO Tech Inc.",
-      "location": "India",
-      "score": 0.911,
-      "tier": 2,
-      "category": "Data Science",
-      "priority": "Primary",
-      "badge": "🥈",
-      "posted_at": "2026-11-24T17:15:01Z",
-      "posted_at_source": "published_at",
-      "hours_ago": 115.1058,
-      "relative_time": "4 days ago",
-      "url": "https://unstop.com/internships/1826166",
-      "direct_job_url": "https://unstop.com/internships/1826166",
-      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Mining+Internship+GAO+Tech+Inc.&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-      "naukri_url": "https://www.naukri.com/data-mining-internship-jobs-in-india",
-      "company_url": "https://unstop.com/internships/1826166",
-      "source_type": "Unstop",
-      "source_domain": "unstop.com",
-      "company_job_verified": false,
-      "job_publisher": null,
-      "location_unverified": false,
-      "is_fresher": true,
-      "is_internship": true,
-      "matched_skills": [],
-      "missing_skills": [],
-      "description": "Data Mining Internship at GAO Tech Inc. in India. Active hiring opportunity on Unstop (Deadline: 2026-12-08).",
-      "raw_description": "Data Mining Internship at GAO Tech Inc. in India. Active hiring opportunity on Unstop (Deadline: 2026-12-08).",
-      "contact_email": null,
-      "outreach_dm": null,
-      "is_post": false,
-      "post_author": null,
-      "deadline": "2026-12-08T00:00:00+05:30",
-      "end_date": "2026-12-08T00:00:00+05:30",
-      "semantic_skill_gap": {
-        "method": "template",
-        "fit_percentage": "91% Core Match",
-        "gap_percentage": "9% Skill Gap",
-        "gaps": [
-          {
-            "skill": "Causal Inference & Uplift Modeling",
-            "impact": "High Impact",
-            "category": "Experimentation",
-            "action": "Perform synthetic difference-in-differences or inverse probability weighting on a user churn dataset."
-          },
-          {
-            "skill": "A/B Testing Power Analysis & Sample Sizing",
-            "impact": "High Impact",
-            "category": "Product Analytics",
-            "action": "Simulate two-sample hypothesis testing in Python, calculating minimum detectable effect (MDE) and alpha/beta trade-offs."
-          },
-          {
-            "skill": "Advanced Feature Engineering & Imbalance",
-            "impact": "Medium Impact",
-            "category": "Modeling",
-            "action": "Implement SMOTE, Focal Loss, and Precision-Recall AUC curves for high-skew classification."
-          }
-        ],
-        "bridge_roadmap": "For GAO Tech Inc.'s Data Mining Internship: Construct an end-to-end user behavioral experiment simulation notebook in Python & SQL with synthetic A/B test results and statistical significance testing.",
-        "interview_talk_track": "I bridge the gap between predictive modeling and business impact by designing controlled hypothesis tests and estimating counterfactual treatment effects beyond standard correlation."
-      },
-      "skill_match_rate": 1.0,
-      "multi_source_urls": {
-        "general_india": {
-          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Data+Mining+Internship+GAO+Tech+Inc.&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-          "Naukri": "https://www.naukri.com/data-mining-internship-jobs-in-india?k=Data+Mining+Internship+GAO+Tech+Inc.",
-          "Indeed India": "https://in.indeed.com/jobs?q=Data+Mining+Internship+GAO+Tech+Inc.&l=India&fromage=1",
-          "Foundit": "https://www.foundit.in/srp/results?query=Data+Mining+Internship+GAO+Tech+Inc.&locations=India",
-          "Glassdoor": "https://www.glassdoor.co.in/Job/india-data-mining-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
-          "Shine": "https://www.shine.com/job-search/data-mining-internship-jobs-in-india",
-          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Data+Mining+Internship+GAO+Tech+Inc."
-        },
-        "tech_startup": {
-          "Wellfound": "https://wellfound.com/jobs?role=Data+Mining+Internship&location=India",
-          "Instahyre": "https://www.instahyre.com/jobs-search?search=Data+Mining+Internship+GAO+Tech+Inc.",
-          "Cutshort": "https://cutshort.io/jobs?query=Data+Mining+Internship",
-          "Hirist": "https://www.hirist.tech/search?keyword=Data+Mining+Internship&exp=0-2",
-          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Data+Mining+Internship"
-        },
-        "internships_freshers": {
-          "Internshala": "https://internshala.com/internships/data-mining-internship-internship/",
-          "Unstop": "https://unstop.com/internships?keyword=Data+Mining+Internship",
-          "LetsIntern": "https://www.letsintern.com/internships/data-mining-internship-internships",
-          "Apna": "https://apna.co/jobs?q=Data+Mining+Internship"
-        },
-        "data_analytics": {
-          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Data+Mining+Internship",
-          "Kaggle Jobs": "https://www.kaggle.com/jobs",
-          "AIM Jobs": "https://analyticsindiamag.com/careers/",
-          "Data Elixir": "https://dataelixir.com/jobs"
-        },
-        "remote_global": {
-          "RemoteOK": "https://remoteok.com/remote-data-mining-internship-jobs",
-          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Data+Mining+Internship",
-          "Remotive": "https://remotive.com/remote-jobs?search=Data+Mining+Internship",
-          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Data+Mining+Internship",
-          "Otta": "https://app.otta.com/jobs"
-        },
-        "direct_company_portal": "https://www.google.com/search?q=GAO+Tech+Inc.+careers"
-      }
-    },
-    {
-      "role_type": "intern",
-      "role_category": "ml_engineering",
-      "seniority": "intern",
-      "min_years_experience": 0,
-      "max_years_experience": null,
-      "required_skills": [],
-      "nice_to_have": [],
-      "domain": "artificial_intelligence",
-      "analysis_method": "llm",
-      "analysis_cached": true,
-      "title": "AI Trainer Internship",
-      "company": "SKILL3X",
-      "location": "India",
-      "score": 0.925,
-      "tier": 1,
-      "category": "Applied Scientist / ML Research",
-      "priority": "Primary",
-      "badge": "🥇",
-      "posted_at": "2026-11-24T14:18:17Z",
-      "posted_at_source": "published_at",
-      "hours_ago": 118.0513,
-      "relative_time": "4 days ago",
-      "url": "https://unstop.com/internships/1813142",
-      "direct_job_url": "https://unstop.com/internships/1813142",
-      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=AI+Trainer+Internship+SKILL3X&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-      "naukri_url": "https://www.naukri.com/ai-trainer-internship-jobs-in-india",
-      "company_url": "https://unstop.com/internships/1813142",
-      "source_type": "Unstop",
-      "source_domain": "unstop.com",
-      "company_job_verified": false,
-      "job_publisher": null,
-      "location_unverified": false,
-      "is_fresher": true,
-      "is_internship": true,
-      "matched_skills": [],
-      "missing_skills": [],
-      "description": "AI Trainer Internship at SKILL3X in India. Active hiring opportunity on Unstop (Deadline: 2026-11-30).",
-      "raw_description": "AI Trainer Internship at SKILL3X in India. Active hiring opportunity on Unstop (Deadline: 2026-11-30).",
-      "contact_email": null,
-      "outreach_dm": null,
-      "is_post": false,
-      "post_author": null,
-      "deadline": "2026-11-30T09:22:24+05:30",
-      "end_date": "2026-11-30T09:22:24+05:30",
-      "semantic_skill_gap": {
-        "method": "template",
-        "fit_percentage": "93% Core Match",
-        "gap_percentage": "7% Skill Gap",
-        "gaps": [
-          {
-            "skill": "PyTorch Distributed Training & PEFT",
-            "impact": "High Impact",
-            "category": "Deep Learning",
-            "action": "Implement a modular LoRA / PEFT fine-tuning script in PyTorch on a Hugging Face dataset."
-          },
-          {
-            "skill": "Vector Search & Embeddings (FAISS / Chroma)",
-            "impact": "Medium Impact",
-            "category": "RAG & Retrieval",
-            "action": "Build a dense vector retrieval pipeline with cosine similarity & hybrid BM25 reranking."
-          },
-          {
-            "skill": "LLM Evaluation Benchmarks & Guardrails",
-            "impact": "High Impact",
-            "category": "LLM Systems",
-            "action": "Create an automated evaluation harness measuring BLEU/ROUGE, latency, and hallucination rates."
-          }
-        ],
-        "bridge_roadmap": "For SKILL3X's AI Trainer Internship: Build an end-to-end multimodal or domain-specific LLM fine-tuning project on Hugging Face Spaces with a documented GitHub README and evaluation metrics.",
-        "interview_talk_track": "While I haven't trained billion-parameter foundation models across large GPU clusters, I have designed custom PyTorch training loops with mixed-precision, LoRA adapters, and rigorous validation."
-      },
-      "skill_match_rate": 1.0,
-      "multi_source_urls": {
-        "general_india": {
-          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=AI+Trainer+Internship+SKILL3X&location=India&f_TPR=r86400&f_E=1%2C2",
-          "Naukri": "https://www.naukri.com/ai-trainer-internship-jobs-in-india?k=AI+Trainer+Internship+SKILL3X&experience=0",
-          "Indeed India": "https://in.indeed.com/jobs?q=AI+Trainer+Internship+SKILL3X&l=India&fromage=1&explvl=entry_level",
-          "Foundit": "https://www.foundit.in/srp/results?query=AI+Trainer+Internship+SKILL3X&locations=India&experience=0",
-          "Glassdoor": "https://www.glassdoor.co.in/Job/india-ai-trainer-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1&seniorityType=entrylevel",
-          "Shine": "https://www.shine.com/job-search/ai-trainer-internship-jobs-in-india?experience=0",
-          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=AI+Trainer+Internship+SKILL3X&cboWorkExp1=0"
-        },
-        "tech_startup": {
-          "Wellfound": "https://wellfound.com/jobs?role=AI+Trainer+Internship&location=India",
-          "Instahyre": "https://www.instahyre.com/jobs-search?search=AI+Trainer+Internship+SKILL3X&experience=0",
-          "Cutshort": "https://cutshort.io/jobs?query=AI+Trainer+Internship&experience=0",
-          "Hirist": "https://www.hirist.tech/search?keyword=AI+Trainer+Internship&exp=0-1",
-          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=AI+Trainer+Internship"
-        },
-        "internships_freshers": {
-          "Internshala": "https://internshala.com/internships/ai-trainer-internship-internship/",
-          "Unstop": "https://unstop.com/internships?keyword=AI+Trainer+Internship",
-          "LetsIntern": "https://www.letsintern.com/internships/ai-trainer-internship-internships",
-          "Apna": "https://apna.co/jobs?q=AI+Trainer+Internship&experience=0"
-        },
-        "data_analytics": {
-          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=AI+Trainer+Internship",
-          "Kaggle Jobs": "https://www.kaggle.com/jobs",
-          "AIM Jobs": "https://analyticsindiamag.com/careers/",
-          "Data Elixir": "https://dataelixir.com/jobs"
-        },
-        "remote_global": {
-          "RemoteOK": "https://remoteok.com/remote-ai-trainer-internship-jobs",
-          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=AI+Trainer+Internship",
-          "Remotive": "https://remotive.com/remote-jobs?search=AI+Trainer+Internship",
-          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=AI+Trainer+Internship",
-          "Otta": "https://app.otta.com/jobs"
-        },
-        "direct_company_portal": "https://www.google.com/search?q=SKILL3X+careers"
-      },
-      "analysis_model": "openai/gpt-oss-20b"
-    },
-    {
-      "role_type": "data analyst internship",
-      "role_category": "Data Science",
-      "seniority": "intern",
-      "domain": "other",
-      "min_years_experience": 0,
-      "max_years_experience": null,
-      "required_skills": [],
-      "nice_to_have": [],
-      "analysis_method": "llm",
-      "analysis_model": "openai/gpt-oss-20b",
-      "analysis_cached": true,
-      "title": "Data Analyst Internship",
-      "company": "Aalteon",
-      "location": "India",
-      "score": 0.911,
-      "tier": 2,
-      "category": "Data Science",
-      "priority": "Primary",
-      "badge": "🥈",
-      "posted_at": "2026-11-24T13:41:15Z",
-      "posted_at_source": "published_at",
-      "hours_ago": 118.6686,
-      "relative_time": "4 days ago",
-      "url": "https://unstop.com/internships/1826454",
-      "direct_job_url": "https://unstop.com/internships/1826454",
-      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Internship+Aalteon&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-      "naukri_url": "https://www.naukri.com/data-analyst-internship-jobs-in-india",
-      "company_url": "https://unstop.com/internships/1826454",
-      "source_type": "Unstop",
-      "source_domain": "unstop.com",
-      "company_job_verified": false,
-      "job_publisher": null,
-      "location_unverified": false,
-      "is_fresher": true,
-      "is_internship": true,
-      "matched_skills": [],
-      "missing_skills": [],
-      "description": "Data Analyst Internship at Aalteon in India. Active hiring opportunity on Unstop (Deadline: 2026-12-08).",
-      "raw_description": "Data Analyst Internship at Aalteon in India. Active hiring opportunity on Unstop (Deadline: 2026-12-08).",
-      "contact_email": null,
-      "outreach_dm": null,
-      "is_post": false,
-      "post_author": null,
-      "deadline": "2026-12-08T00:00:00+05:30",
-      "end_date": "2026-12-08T00:00:00+05:30",
-      "semantic_skill_gap": {
-        "method": "template",
-        "fit_percentage": "91% Core Match",
-        "gap_percentage": "9% Skill Gap",
-        "gaps": [
-          {
-            "skill": "Causal Inference & Uplift Modeling",
-            "impact": "High Impact",
-            "category": "Experimentation",
-            "action": "Perform synthetic difference-in-differences or inverse probability weighting on a user churn dataset."
-          },
-          {
-            "skill": "A/B Testing Power Analysis & Sample Sizing",
-            "impact": "High Impact",
-            "category": "Product Analytics",
-            "action": "Simulate two-sample hypothesis testing in Python, calculating minimum detectable effect (MDE) and alpha/beta trade-offs."
-          },
-          {
-            "skill": "Advanced Feature Engineering & Imbalance",
-            "impact": "Medium Impact",
-            "category": "Modeling",
-            "action": "Implement SMOTE, Focal Loss, and Precision-Recall AUC curves for high-skew classification."
-          }
-        ],
-        "bridge_roadmap": "For Aalteon's Data Analyst Internship: Construct an end-to-end user behavioral experiment simulation notebook in Python & SQL with synthetic A/B test results and statistical significance testing.",
-        "interview_talk_track": "I bridge the gap between predictive modeling and business impact by designing controlled hypothesis tests and estimating counterfactual treatment effects beyond standard correlation."
-      },
-      "skill_match_rate": 1.0,
-      "multi_source_urls": {
-        "general_india": {
-          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Internship+Aalteon&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-          "Naukri": "https://www.naukri.com/data-analyst-internship-jobs-in-india?k=Data+Analyst+Internship+Aalteon",
-          "Indeed India": "https://in.indeed.com/jobs?q=Data+Analyst+Internship+Aalteon&l=India&fromage=1",
-          "Foundit": "https://www.foundit.in/srp/results?query=Data+Analyst+Internship+Aalteon&locations=India",
-          "Glassdoor": "https://www.glassdoor.co.in/Job/india-data-analyst-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
-          "Shine": "https://www.shine.com/job-search/data-analyst-internship-jobs-in-india",
-          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Data+Analyst+Internship+Aalteon"
-        },
-        "tech_startup": {
-          "Wellfound": "https://wellfound.com/jobs?role=Data+Analyst+Internship&location=India",
-          "Instahyre": "https://www.instahyre.com/jobs-search?search=Data+Analyst+Internship+Aalteon",
-          "Cutshort": "https://cutshort.io/jobs?query=Data+Analyst+Internship",
-          "Hirist": "https://www.hirist.tech/search?keyword=Data+Analyst+Internship&exp=0-2",
-          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Data+Analyst+Internship"
-        },
-        "internships_freshers": {
-          "Internshala": "https://internshala.com/internships/data-analyst-internship-internship/",
-          "Unstop": "https://unstop.com/internships?keyword=Data+Analyst+Internship",
-          "LetsIntern": "https://www.letsintern.com/internships/data-analyst-internship-internships",
-          "Apna": "https://apna.co/jobs?q=Data+Analyst+Internship"
-        },
-        "data_analytics": {
-          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Data+Analyst+Internship",
-          "Kaggle Jobs": "https://www.kaggle.com/jobs",
-          "AIM Jobs": "https://analyticsindiamag.com/careers/",
-          "Data Elixir": "https://dataelixir.com/jobs"
-        },
-        "remote_global": {
-          "RemoteOK": "https://remoteok.com/remote-data-analyst-internship-jobs",
-          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Data+Analyst+Internship",
-          "Remotive": "https://remotive.com/remote-jobs?search=Data+Analyst+Internship",
-          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Data+Analyst+Internship",
-          "Otta": "https://app.otta.com/jobs"
-        },
-        "direct_company_portal": "https://www.google.com/search?q=Aalteon+careers"
-      }
     }
   ],
   "stats": {
-    "total_jobs_evaluated": 12,
-    "primary_matches": 8,
-    "secondary_matches": 3,
+    "total_jobs_evaluated": 10,
+    "primary_matches": 5,
+    "secondary_matches": 4,
     "adjacent_matches": 1,
     "full_time_matches": 1,
-    "internship_matches": 11,
-    "last_sync": "2026-11-29T12:21:21Z"
+    "internship_matches": 9,
+    "last_sync": "2026-11-29T20:43:25Z"
   },
-  "total_jobs": 12,
-  "last_updated": "2026-11-29T12:21:21Z",
-  "last_remotive_sync": "2026-11-29T12:20Z",
-  "last_himalayas_sync": "2026-11-29T12:20Z",
-  "last_adzuna_sync": "2026-11-29T12:20Z",
-  "last_jsearch_sync": "2026-11-29T12:20Z",
-  "last_linkedin_sync": "2026-11-29T12:20Z",
-  "last_unstop_sync": "2026-11-29T12:20Z"
+  "total_jobs": 10,
+  "last_updated": "2026-11-29T20:43:25Z",
+  "last_remotive_sync": "2026-11-29T20:42Z",
+  "last_himalayas_sync": "2026-11-29T20:42Z",
+  "last_adzuna_sync": "2026-11-29T20:42Z",
+  "last_jsearch_sync": "2026-11-29T20:42Z",
+  "last_linkedin_sync": "2026-11-29T20:42Z",
+  "last_unstop_sync": "2026-11-29T20:42Z"
 };
