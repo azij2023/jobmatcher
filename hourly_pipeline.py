@@ -198,6 +198,7 @@ def run_hourly_sync():
     include_himalayas = source_is_due(data.get("last_himalayas_sync"), "last_himalayas_sync", cooldown_hours=1)
     include_adzuna = source_is_due(data.get("last_adzuna_sync"), "last_adzuna_sync", cooldown_hours=1)
     include_jsearch = source_is_due(data.get("last_jsearch_sync"), "last_jsearch_sync", cooldown_hours=1)
+    include_unstop = source_is_due(data.get("last_unstop_sync"), "last_unstop_sync", cooldown_hours=1)
 
     # 1. Collect dated listings from the available public feeds.
     print(f"[{timestamp_str}] Scraping & aggregating live job boards...")
@@ -207,6 +208,7 @@ def run_hourly_sync():
         include_himalayas=include_himalayas,
         include_adzuna=include_adzuna,
         include_jsearch=include_jsearch,
+        include_unstop=include_unstop,
     )
     if include_linkedin:
         data["last_linkedin_sync"] = timestamp_str
@@ -218,6 +220,8 @@ def run_hourly_sync():
         data["last_adzuna_sync"] = timestamp_str
     if include_jsearch:
         data["last_jsearch_sync"] = timestamp_str
+    if include_unstop:
+        data["last_unstop_sync"] = timestamp_str
     added_count = 0
 
     for job in live_scraped_jobs:

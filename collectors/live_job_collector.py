@@ -811,7 +811,14 @@ def fetch_live_unstop_jobs() -> list:
         ("jobs", "applied scientist"), ("internships", "applied scientist"),
         ("jobs", "data"), ("jobs", "analyst"), ("jobs", "machine learning"),
         ("internships", "data"), ("internships", "analyst"), ("internships", "ai"),
-        ("internships", "machine learning")
+        ("internships", "machine learning"),
+        ("jobs", "business analyst"), ("jobs", "strategy analyst"),
+        ("jobs", "marketing analyst"), ("jobs", "operations analyst"),
+        ("jobs", "people analytics"), ("jobs", "financial analyst"),
+        ("jobs", "supply chain analyst"),
+        ("internships", "business analyst"), ("internships", "marketing analyst"),
+        ("internships", "operations analyst"), ("internships", "people analytics"),
+        ("internships", "financial analyst"), ("internships", "supply chain analyst"),
     ]
     unstop_jobs = []
     seen = set()
@@ -1001,6 +1008,7 @@ def collect_and_score_all_live_jobs(
     include_adzuna: bool = True,
     include_jsearch: bool = True,
     include_linkedin: bool = True,
+    include_unstop: bool = True,
 ) -> list:
     """
     Runs multi-source live collection (LinkedIn, Naukri, Unstop, Indeed, Remotive, Jobicy),
@@ -1017,7 +1025,7 @@ def collect_and_score_all_live_jobs(
     from collectors.company_pages import fetch_company_jobs
     from collectors.multi_channel_collector import fetch_all_channel_jobs, is_unverified_rss_job
     raw_company = fetch_company_jobs()
-    raw_unstop = fetch_live_unstop_jobs()
+    raw_unstop = fetch_live_unstop_jobs() if include_unstop else []
     raw_linkedin = fetch_live_linkedin_jobs() if include_linkedin else []
     raw_multi_channel = fetch_all_channel_jobs()
     raw_remotive = fetch_live_remotive_jobs() if include_remotive else []

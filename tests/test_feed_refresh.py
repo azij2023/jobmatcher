@@ -60,7 +60,11 @@ class FeedFreshnessTests(unittest.TestCase):
             root = Path(folder)
             (root / 'docs').mkdir()
             (root / 'data.json').write_text(
-                json.dumps({'jobs': [], 'last_linkedin_sync': last_sync}),
+                json.dumps({
+                    'jobs': [],
+                    'last_linkedin_sync': last_sync,
+                    'last_unstop_sync': last_sync,
+                }),
                 encoding='utf-8',
             )
             (root / 'profile.json').write_text('{}', encoding='utf-8')
@@ -69,8 +73,10 @@ class FeedFreshnessTests(unittest.TestCase):
                 hourly_pipeline.run_hourly_sync()
 
             self.assertFalse(collect.call_args.kwargs['include_linkedin'])
+            self.assertFalse(collect.call_args.kwargs['include_unstop'])
             refreshed = json.loads((root / 'data.json').read_text(encoding='utf-8'))
             self.assertEqual(refreshed['last_linkedin_sync'], last_sync)
+            self.assertEqual(refreshed['last_unstop_sync'], last_sync)
 
     def test_pipeline_keeps_empty_feed_empty_and_never_injects_samples(self):
         with tempfile.TemporaryDirectory() as folder:
