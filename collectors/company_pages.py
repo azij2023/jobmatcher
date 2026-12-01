@@ -26,16 +26,15 @@ HEADERS = {
     "Accept-Language": "en-US,en;q=0.9",
 }
 
-# Indian tech employers with Greenhouse ATS boards
+# Employers with public Greenhouse boards; returned jobs are filtered to India locations.
 GREENHOUSE_COMPANIES = [
     ("groww", "Groww", "https://groww.in"),
     ("inmobi", "InMobi", "https://www.inmobi.com"),
     ("slice", "Slice", "https://slice.careers"),
-    ("postman", "Postman", "https://www.postman.com"),
-    ("clevertap", "CleverTap", "https://clevertap.com"),
-    ("browserstack", "BrowserStack", "https://www.browserstack.com"),
-    ("yellowai", "Yellow.ai", "https://yellow.ai"),
-    ("urbancompany", "Urban Company", "https://www.urbancompany.com"),
+    ("fivetran", "Fivetran", "https://www.fivetran.com"),
+    ("databricks", "Databricks", "https://www.databricks.com"),
+    ("stripe", "Stripe", "https://stripe.com"),
+    ("zoominfo", "ZoomInfo", "https://www.zoominfo.com"),
 ]
 
 # Indian tech employers with Lever ATS boards
