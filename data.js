@@ -678,6 +678,119 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
   },
   "jobs": [
     {
+      "role_type": "AI Engineer Internship",
+      "role_category": "ML Engineering",
+      "seniority": "intern",
+      "domain": "Artificial Intelligence",
+      "min_years_experience": 0,
+      "max_years_experience": null,
+      "required_skills": [],
+      "nice_to_have": [],
+      "analysis_method": "llm",
+      "analysis_model": "openai/gpt-oss-20b",
+      "analysis_cached": false,
+      "title": "AI Engineer Internship",
+      "company": "Dhamma Labs",
+      "location": "India",
+      "score": 0.848,
+      "tier": 8,
+      "category": "ML Engineering",
+      "priority": "Secondary",
+      "badge": "8",
+      "posted_at": "2026-12-01T16:03:42Z",
+      "posted_at_source": "published_at",
+      "hours_ago": 0.2021,
+      "relative_time": "12 minutes ago",
+      "url": "https://unstop.com/internships/1830880",
+      "direct_job_url": "https://unstop.com/internships/1830880",
+      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=AI+Engineer+Internship+Dhamma+Labs&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+      "naukri_url": "https://www.naukri.com/ai-engineer-internship-jobs-in-india",
+      "company_url": "https://unstop.com/internships/1830880",
+      "source_type": "Unstop",
+      "source_domain": "unstop.com",
+      "company_job_verified": false,
+      "job_publisher": null,
+      "location_unverified": false,
+      "is_fresher": true,
+      "is_internship": true,
+      "matched_skills": [],
+      "missing_skills": [],
+      "description": "AI Engineer Internship at Dhamma Labs in India. Active hiring opportunity on Unstop (Deadline: 2026-12-11).",
+      "raw_description": "AI Engineer Internship at Dhamma Labs in India. Active hiring opportunity on Unstop (Deadline: 2026-12-11).",
+      "contact_email": null,
+      "outreach_dm": null,
+      "is_post": false,
+      "post_author": null,
+      "deadline": "2026-12-11T00:00:00+05:30",
+      "end_date": "2026-12-11T00:00:00+05:30",
+      "semantic_skill_gap": {
+        "method": "template",
+        "fit_percentage": "85% Core Match",
+        "gap_percentage": "15% Skill Gap",
+        "gaps": [
+          {
+            "skill": "FastAPI REST Serving & Latency Optimization",
+            "impact": "High Impact",
+            "category": "Model Serving",
+            "action": "Wrap a scikit-learn or ONNX model in an async FastAPI service with request validation & batching."
+          },
+          {
+            "skill": "Docker Containerization & Multi-Stage Builds",
+            "impact": "High Impact",
+            "category": "DevOps / Packaging",
+            "action": "Write an optimized Dockerfile with minimal image size and non-root security principles."
+          },
+          {
+            "skill": "Model Registry & Drift Monitoring (MLflow / Evidently)",
+            "impact": "Medium Impact",
+            "category": "MLOps",
+            "action": "Track model artifacts in MLflow and log data drift metrics on incoming inference batches."
+          }
+        ],
+        "bridge_roadmap": "For Dhamma Labs's AI Engineer Internship: Deploy a containerized model inference microservice on Render or AWS ECS with a health check endpoint, Swagger docs, and GitHub Actions CI/CD.",
+        "interview_talk_track": "I focus on the entire lifecycle of applied models, building production-ready FastAPI endpoints with Docker, automated schema validation, and health monitoring."
+      },
+      "skill_match_rate": 1.0,
+      "multi_source_urls": {
+        "general_india": {
+          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=AI+Engineer+Internship+Dhamma+Labs&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+          "Naukri": "https://www.naukri.com/ai-engineer-internship-jobs-in-india?k=AI+Engineer+Internship+Dhamma+Labs",
+          "Indeed India": "https://in.indeed.com/jobs?q=AI+Engineer+Internship+Dhamma+Labs&l=India&fromage=1",
+          "Foundit": "https://www.foundit.in/srp/results?query=AI+Engineer+Internship+Dhamma+Labs&locations=India",
+          "Glassdoor": "https://www.glassdoor.co.in/Job/india-ai-engineer-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
+          "Shine": "https://www.shine.com/job-search/ai-engineer-internship-jobs-in-india",
+          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=AI+Engineer+Internship+Dhamma+Labs"
+        },
+        "tech_startup": {
+          "Wellfound": "https://wellfound.com/jobs?role=AI+Engineer+Internship&location=India",
+          "Instahyre": "https://www.instahyre.com/jobs-search?search=AI+Engineer+Internship+Dhamma+Labs",
+          "Cutshort": "https://cutshort.io/jobs?query=AI+Engineer+Internship",
+          "Hirist": "https://www.hirist.tech/search?keyword=AI+Engineer+Internship&exp=0-2",
+          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=AI+Engineer+Internship"
+        },
+        "internships_freshers": {
+          "Internshala": "https://internshala.com/internships/ai-engineer-internship-internship/",
+          "Unstop": "https://unstop.com/internships?keyword=AI+Engineer+Internship",
+          "LetsIntern": "https://www.letsintern.com/internships/ai-engineer-internship-internships",
+          "Apna": "https://apna.co/jobs?q=AI+Engineer+Internship"
+        },
+        "data_analytics": {
+          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=AI+Engineer+Internship",
+          "Kaggle Jobs": "https://www.kaggle.com/jobs",
+          "AIM Jobs": "https://analyticsindiamag.com/careers/",
+          "Data Elixir": "https://dataelixir.com/jobs"
+        },
+        "remote_global": {
+          "RemoteOK": "https://remoteok.com/remote-ai-engineer-internship-jobs",
+          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=AI+Engineer+Internship",
+          "Remotive": "https://remotive.com/remote-jobs?search=AI+Engineer+Internship",
+          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=AI+Engineer+Internship",
+          "Otta": "https://app.otta.com/jobs"
+        },
+        "direct_company_portal": "https://www.google.com/search?q=Dhamma+Labs+careers"
+      }
+    },
+    {
       "role_type": "ai developer intern",
       "role_category": "ml engineering",
       "seniority": "intern",
@@ -697,10 +810,10 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "category": "ML Engineering",
       "priority": "Secondary",
       "badge": "8",
-      "posted_at": "2026-12-01T07:29:53Z",
+      "posted_at": "2026-12-01T10:12:46Z",
       "posted_at_source": "published_at",
-      "hours_ago": 0.6085,
-      "relative_time": "36 minutes ago",
+      "hours_ago": 6.051,
+      "relative_time": "6 hours ago",
       "url": "https://unstop.com/internships/1833646",
       "direct_job_url": "https://unstop.com/internships/1833646",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Build+AI+Agents+%E2%80%93+AI+Developer+Intern+%7C+OfEd+Ofpeople+Foundation&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -793,119 +906,6 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       }
     },
     {
-      "role_type": "data analyst internship",
-      "role_category": "data science",
-      "seniority": "intern",
-      "domain": "data analysis",
-      "min_years_experience": 0,
-      "max_years_experience": null,
-      "required_skills": [],
-      "nice_to_have": [],
-      "analysis_method": "llm",
-      "analysis_model": "openai/gpt-oss-20b",
-      "analysis_cached": true,
-      "title": "Data Analyst Internship",
-      "company": "Internship Mela",
-      "location": "India",
-      "score": 0.911,
-      "tier": 2,
-      "category": "Data Science",
-      "priority": "Primary",
-      "badge": "🥈",
-      "posted_at": "2026-11-30T12:11:44Z",
-      "posted_at_source": "published_at",
-      "hours_ago": 19.911,
-      "relative_time": "19 hours ago",
-      "url": "https://unstop.com/internships/1813152",
-      "direct_job_url": "https://unstop.com/internships/1813152",
-      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Internship+Internship+Mela&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-      "naukri_url": "https://www.naukri.com/data-analyst-internship-jobs-in-india",
-      "company_url": "https://unstop.com/internships/1813152",
-      "source_type": "Unstop",
-      "source_domain": "unstop.com",
-      "company_job_verified": false,
-      "job_publisher": null,
-      "location_unverified": false,
-      "is_fresher": true,
-      "is_internship": true,
-      "matched_skills": [],
-      "missing_skills": [],
-      "description": "Data Analyst Internship at Internship Mela in India. Active hiring opportunity on Unstop (Deadline: 2026-12-01).",
-      "raw_description": "Data Analyst Internship at Internship Mela in India. Active hiring opportunity on Unstop (Deadline: 2026-12-01).",
-      "contact_email": null,
-      "outreach_dm": null,
-      "is_post": false,
-      "post_author": null,
-      "deadline": "2026-12-01T13:53:43+05:30",
-      "end_date": "2026-12-01T13:53:43+05:30",
-      "semantic_skill_gap": {
-        "method": "template",
-        "fit_percentage": "91% Core Match",
-        "gap_percentage": "9% Skill Gap",
-        "gaps": [
-          {
-            "skill": "Causal Inference & Uplift Modeling",
-            "impact": "High Impact",
-            "category": "Experimentation",
-            "action": "Perform synthetic difference-in-differences or inverse probability weighting on a user churn dataset."
-          },
-          {
-            "skill": "A/B Testing Power Analysis & Sample Sizing",
-            "impact": "High Impact",
-            "category": "Product Analytics",
-            "action": "Simulate two-sample hypothesis testing in Python, calculating minimum detectable effect (MDE) and alpha/beta trade-offs."
-          },
-          {
-            "skill": "Advanced Feature Engineering & Imbalance",
-            "impact": "Medium Impact",
-            "category": "Modeling",
-            "action": "Implement SMOTE, Focal Loss, and Precision-Recall AUC curves for high-skew classification."
-          }
-        ],
-        "bridge_roadmap": "For Internship Mela's Data Analyst Internship: Construct an end-to-end user behavioral experiment simulation notebook in Python & SQL with synthetic A/B test results and statistical significance testing.",
-        "interview_talk_track": "I bridge the gap between predictive modeling and business impact by designing controlled hypothesis tests and estimating counterfactual treatment effects beyond standard correlation."
-      },
-      "skill_match_rate": 1.0,
-      "multi_source_urls": {
-        "general_india": {
-          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Internship+Internship+Mela&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-          "Naukri": "https://www.naukri.com/data-analyst-internship-jobs-in-india?k=Data+Analyst+Internship+Internship+Mela",
-          "Indeed India": "https://in.indeed.com/jobs?q=Data+Analyst+Internship+Internship+Mela&l=India&fromage=1",
-          "Foundit": "https://www.foundit.in/srp/results?query=Data+Analyst+Internship+Internship+Mela&locations=India",
-          "Glassdoor": "https://www.glassdoor.co.in/Job/india-data-analyst-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
-          "Shine": "https://www.shine.com/job-search/data-analyst-internship-jobs-in-india",
-          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Data+Analyst+Internship+Internship+Mela"
-        },
-        "tech_startup": {
-          "Wellfound": "https://wellfound.com/jobs?role=Data+Analyst+Internship&location=India",
-          "Instahyre": "https://www.instahyre.com/jobs-search?search=Data+Analyst+Internship+Internship+Mela",
-          "Cutshort": "https://cutshort.io/jobs?query=Data+Analyst+Internship",
-          "Hirist": "https://www.hirist.tech/search?keyword=Data+Analyst+Internship&exp=0-2",
-          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Data+Analyst+Internship"
-        },
-        "internships_freshers": {
-          "Internshala": "https://internshala.com/internships/data-analyst-internship-internship/",
-          "Unstop": "https://unstop.com/internships?keyword=Data+Analyst+Internship",
-          "LetsIntern": "https://www.letsintern.com/internships/data-analyst-internship-internships",
-          "Apna": "https://apna.co/jobs?q=Data+Analyst+Internship"
-        },
-        "data_analytics": {
-          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Data+Analyst+Internship",
-          "Kaggle Jobs": "https://www.kaggle.com/jobs",
-          "AIM Jobs": "https://analyticsindiamag.com/careers/",
-          "Data Elixir": "https://dataelixir.com/jobs"
-        },
-        "remote_global": {
-          "RemoteOK": "https://remoteok.com/remote-data-analyst-internship-jobs",
-          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Data+Analyst+Internship",
-          "Remotive": "https://remotive.com/remote-jobs?search=Data+Analyst+Internship",
-          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Data+Analyst+Internship",
-          "Otta": "https://app.otta.com/jobs"
-        },
-        "direct_company_portal": "https://www.google.com/search?q=Internship+Mela+careers"
-      }
-    },
-    {
       "role_type": "data_analytics_internship",
       "role_category": "Data Science",
       "seniority": "intern",
@@ -927,7 +927,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-11-30T05:17:15Z",
       "posted_at_source": "published_at",
-      "hours_ago": 26.8191,
+      "hours_ago": 34.9763,
       "relative_time": "1 days ago",
       "url": "https://unstop.com/internships/1831065",
       "direct_job_url": "https://unstop.com/internships/1831065",
@@ -1040,7 +1040,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "8",
       "posted_at": "2026-11-30T04:27:29Z",
       "posted_at_source": "published_at",
-      "hours_ago": 27.6485,
+      "hours_ago": 35.8058,
       "relative_time": "1 days ago",
       "url": "https://unstop.com/internships/1830808",
       "direct_job_url": "https://unstop.com/internships/1830808",
@@ -1153,8 +1153,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "8",
       "posted_at": "2026-11-28T10:37:51Z",
       "posted_at_source": "published_at",
-      "hours_ago": 69.4757,
-      "relative_time": "2 days ago",
+      "hours_ago": 77.633,
+      "relative_time": "3 days ago",
       "url": "https://unstop.com/internships/1830654",
       "direct_job_url": "https://unstop.com/internships/1830654",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=AI+Engineer+Internship+Vitrina+A.I.&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -1266,8 +1266,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "8",
       "posted_at": "2026-11-27T13:35:16Z",
       "posted_at_source": "published_at",
-      "hours_ago": 90.5188,
-      "relative_time": "3 days ago",
+      "hours_ago": 98.676,
+      "relative_time": "4 days ago",
       "url": "https://unstop.com/internships/1830198",
       "direct_job_url": "https://unstop.com/internships/1830198",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Software+Development+and+AI+Engineering+Internship+Curavolv&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -1381,7 +1381,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "8",
       "posted_at": "2026-11-26T18:31:01Z",
       "posted_at_source": "published_at",
-      "hours_ago": 109.5896,
+      "hours_ago": 117.7469,
       "relative_time": "4 days ago",
       "url": "https://unstop.com/internships/1829641",
       "direct_job_url": "https://unstop.com/internships/1829641",
@@ -1496,7 +1496,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "9",
       "posted_at": "2026-11-26T17:51:33Z",
       "posted_at_source": "published_at",
-      "hours_ago": 110.2474,
+      "hours_ago": 118.4046,
       "relative_time": "4 days ago",
       "url": "https://unstop.com/internships/1818333",
       "direct_job_url": "https://unstop.com/internships/1818333",
@@ -1590,19 +1590,19 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
   ],
   "stats": {
     "total_jobs_evaluated": 8,
-    "primary_matches": 2,
-    "secondary_matches": 5,
+    "primary_matches": 1,
+    "secondary_matches": 6,
     "adjacent_matches": 1,
     "full_time_matches": 0,
     "internship_matches": 8,
-    "last_sync": "2026-12-01T08:06:23Z"
+    "last_sync": "2026-12-01T16:15:49Z"
   },
   "total_jobs": 8,
-  "last_updated": "2026-12-01T08:06:23Z",
-  "last_remotive_sync": "2026-12-01T08:05Z",
-  "last_himalayas_sync": "2026-12-01T08:05Z",
-  "last_adzuna_sync": "2026-12-01T08:05Z",
-  "last_jsearch_sync": "2026-12-01T08:05Z",
-  "last_linkedin_sync": "2026-12-01T08:05Z",
-  "last_unstop_sync": "2026-12-01T08:05Z"
+  "last_updated": "2026-12-01T16:15:49Z",
+  "last_remotive_sync": "2026-12-01T16:14Z",
+  "last_himalayas_sync": "2026-12-01T16:14Z",
+  "last_adzuna_sync": "2026-12-01T16:14Z",
+  "last_jsearch_sync": "2026-12-01T16:14Z",
+  "last_linkedin_sync": "2026-12-01T16:14Z",
+  "last_unstop_sync": "2026-12-01T16:14Z"
 };
