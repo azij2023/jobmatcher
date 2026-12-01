@@ -159,7 +159,7 @@ class PublicationFreshnessTests(unittest.TestCase):
         self.assertEqual(jobs[0]["source_type"], "Himalayas")
         self.assertEqual(jobs[0]["seniority"], "junior")
 
-    def test_linkedin_search_uses_the_full_seven_day_display_window(self):
+    def test_linkedin_search_limits_queries_and_uses_five_day_window(self):
         requests = []
 
         def open_feed(request, timeout):
@@ -170,8 +170,13 @@ class PublicationFreshnessTests(unittest.TestCase):
             with patch("collectors.live_job_collector.time.sleep"):
                 fetch_live_linkedin_jobs()
 
-        self.assertEqual(len(requests), 4)
-        self.assertTrue(all("f_TPR=r604800" in request for request in requests))
+        self.assertEqual(len(requests), 3)
+        self.assertTrue(all("f_TPR=r432000" in request for request in requests))
+        from urllib.parse import parse_qs, urlsplit
+        self.assertEqual(
+            [parse_qs(urlsplit(request).query)["keywords"][0] for request in requests],
+            ["data analyst India", "data scientist India", "analytics India"],
+        )
 
     def test_adzuna_skips_when_credentials_are_not_configured(self):
         with patch.dict(os.environ, {}, clear=True):

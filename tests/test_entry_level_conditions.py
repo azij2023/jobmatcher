@@ -214,6 +214,49 @@ class EntryLevelConditionsTests(unittest.TestCase):
         self.assertTrue(jobs[0]['is_internship'])
         self.assertEqual(jobs[0]['seniority'], 'intern')
 
+    def test_linkedin_defaults_to_three_broad_searches(self):
+        requests = []
+
+        def open_page(request, timeout):
+            requests.append(request.full_url)
+            return nullcontext(io.BytesIO(b''))
+
+        with patch('collectors.live_job_collector.urllib.request.urlopen', side_effect=open_page):
+            with patch('collectors.live_job_collector.time.sleep'):
+                self.assertEqual(fetch_live_linkedin_jobs(), [])
+
+        from urllib.parse import parse_qs, urlsplit
+
+        self.assertEqual(len(requests), 3)
+        self.assertEqual(
+            [parse_qs(urlsplit(url).query)['keywords'][0] for url in requests],
+            ['data analyst India', 'data scientist India', 'analytics India'],
+        )
+        self.assertTrue(all('f_TPR=r432000' in url for url in requests))
+
+    def test_linkedin_keeps_verified_jobs_through_five_days_only(self):
+        now = datetime.datetime.now(datetime.timezone.utc)
+        detail = '''<div class="show-more-less-html__markup">Freshers welcome. 0-2 years experience.</div>
+          <li class="description__job-criteria-item"><h3>Seniority level</h3><span>Entry level</span></li>'''
+
+        for age_hours, expected_count in ((72, 1), (121, 0)):
+            posted = (now - datetime.timedelta(hours=age_hours)).isoformat()
+            search = f'''<li><h3 class="base-search-card__title">Data Analyst</h3>
+              <h4 class="base-search-card__subtitle">Example</h4>
+              <span class="job-search-card__location">India</span>
+              <a class="base-card__full-link" href="https://in.linkedin.com/jobs/view/data-analyst-{age_hours}"></a>
+              <time datetime="{posted}">{age_hours} hours ago</time></li>'''
+
+            def open_page(request, timeout):
+                page = detail if '/jobs/view/' in request.full_url else search
+                return nullcontext(io.BytesIO(page.encode('utf-8')))
+
+            with self.subTest(age_hours=age_hours):
+                with patch('collectors.live_job_collector.urllib.request.urlopen', side_effect=open_page):
+                    with patch('collectors.live_job_collector.time.sleep'):
+                        jobs = fetch_live_linkedin_jobs(max_queries=1)
+                self.assertEqual(len(jobs), expected_count)
+
     def test_linkedin_skips_unreadable_or_senior_detail(self):
         posted = datetime.datetime.now(datetime.timezone.utc).isoformat()
         search = f'''<li><h3 class="base-search-card__title">Data Analyst</h3>

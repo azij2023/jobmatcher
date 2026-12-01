@@ -224,7 +224,7 @@ def get_remote_location_label(location: str) -> str:
         return "Remote (APAC)"
     return "Remote (Worldwide)"
 
-def fetch_live_linkedin_jobs(max_queries: int = 32) -> list:
+def fetch_live_linkedin_jobs(max_queries: int = 3) -> list:
     """
     Fetches live verified early-career job postings from LinkedIn's public guest endpoint.
     Filters: India location, past five days, and the configured experience cap.
@@ -235,6 +235,9 @@ def fetch_live_linkedin_jobs(max_queries: int = 32) -> list:
         return []
 
     queries = [
+        "data analyst India",
+        "data scientist India",
+        "analytics India",
         "associate AI product manager",
         "data product management intern",
         "analytics management trainee",
@@ -326,8 +329,8 @@ def fetch_live_linkedin_jobs(max_queries: int = 32) -> list:
                     if freshness is None:
                         continue
 
-                    # Filter out any stale items older than 48 hours (2 days)
-                    if freshness.get("hours_ago", 0) > 48.0:
+                    # Keep the same five-day freshness window used by the search and feed.
+                    if freshness.get("hours_ago", 0) > 120.0:
                         continue
 
                     live_jobs.append({
