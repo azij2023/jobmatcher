@@ -2,7 +2,7 @@ name: Real-Time Live Job Feed Sync
 
 on:
   schedule:
-    - cron: '2-59/5 * * * *'  # Request collection every 5 minutes, away from the hour
+    - cron: '7,27,47 * * * *'  # Check every 20 minutes, away from the hour
   push:
     paths:
       - 'collectors/**'
