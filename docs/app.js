@@ -1083,6 +1083,13 @@ document.addEventListener("DOMContentLoaded", () => {
       resultsCount.textContent = `Showing 0 matching jobs`;
       if (paginationContainer) paginationContainer.style.display = "none";
 
+      const currentRoleJobs = jobs.filter(job => currentFilter.roleType === "internships"
+        ? isInternshipJob(job) : !isInternshipJob(job));
+      const reviewedRoleJobs = currentRoleJobs.filter(job =>
+        isJobApplied(job) || isJobRejected(job) || isJobSpam(job));
+      const allCurrentRolesReviewed = currentRoleJobs.length > 0 &&
+        reviewedRoleJobs.length === currentRoleJobs.length;
+
       const emptyTitle = document.getElementById("empty-state-title");
       const emptyDesc = document.getElementById("empty-state-desc");
       const emptyClearBtn = document.getElementById("empty-clear-search-btn");
@@ -1095,6 +1102,10 @@ document.addEventListener("DOMContentLoaded", () => {
           emptyTitle.textContent = "Waiting for verified job listings";
         } else if (currentFilter.search) {
           emptyTitle.textContent = `No jobs matched "${currentFilter.search}"`;
+        } else if (allCurrentRolesReviewed) {
+          emptyTitle.textContent = `All ${currentRoleJobs.length} current ${currentFilter.roleType === "internships" ? "internships" : "jobs"} have been reviewed`;
+        } else if (currentRoleJobs.length === 0 && currentFilter.roleType === "jobs") {
+          emptyTitle.textContent = "No full-time jobs in the current feed";
         } else {
           emptyTitle.textContent = `No jobs matched your current filters`;
         }
@@ -1104,10 +1115,19 @@ document.addEventListener("DOMContentLoaded", () => {
           emptyDesc.textContent = "Click the ★ star on any job card to bookmark roles you want to save and track.";
         } else if (jobs.length === 0) {
           emptyDesc.textContent = "Listings appear here after the scheduled feeds return jobs with a source-provided posting date. Collection is scheduled every 5 minutes. New listings depend on source availability.";
+        } else if (currentFilter.search) {
+          emptyDesc.textContent = "Try a different job title or clear your search keyword.";
+        } else if (allCurrentRolesReviewed) {
+          emptyDesc.textContent = "These listings are hidden because you marked them Applied, Rejected, or Spam in this browser. Open those tabs to restore any role you want to see again.";
+        } else if (currentRoleJobs.length === 0 && currentFilter.roleType === "jobs") {
+          const internshipCount = jobs.filter(isInternshipJob).length;
+          emptyDesc.textContent = internshipCount
+            ? `The current feed contains ${internshipCount} internships and no full-time jobs. Check the Internships tab or return after the next collection.`
+            : "No verified full-time jobs are available in the current feed. Check again after the next collection.";
         } else if (hiddenByHistory > 0) {
           emptyDesc.textContent = "Listings matching these filters may already be in Applied Jobs, Rejected Jobs, or Spam. Check those tabs and restore any role marked by mistake.";
         } else if (currentFilter.maxAgeHours <= 24) {
-          emptyDesc.textContent = `No jobs found within the past ${currentFilter.maxAgeHours}h window. Try expanding to Anytime or clearing your search.`;
+          emptyDesc.textContent = `No jobs found within the past ${currentFilter.maxAgeHours}h window. Try expanding to the past 5 days or clearing your search.`;
         } else {
           emptyDesc.textContent = `Try lowering your minimum match score or checking for other role keywords.`;
         }
@@ -1116,7 +1136,7 @@ document.addEventListener("DOMContentLoaded", () => {
         emptyClearBtn.style.display = currentFilter.search ? "inline-block" : "none";
       }
       if (emptyExpandBtn) {
-        emptyExpandBtn.style.display = currentFilter.maxAgeHours < 9000 ? "inline-block" : "none";
+        emptyExpandBtn.style.display = currentFilter.maxAgeHours < 120 ? "inline-block" : "none";
       }
       return;
     }
@@ -1791,8 +1811,8 @@ document.addEventListener("DOMContentLoaded", () => {
   const emptyExpandBtn = document.getElementById("empty-expand-freshness-btn");
   if (emptyExpandBtn) {
     emptyExpandBtn.addEventListener("click", () => {
-      currentFilter.maxAgeHours = 9999;
-      if (freshnessSelect) freshnessSelect.value = "9999";
+      currentFilter.maxAgeHours = 120;
+      if (freshnessSelect) freshnessSelect.value = "120";
       currentPage = 1;
       renderJobs();
       showToast("⏱️ Expanded time window to Anytime (All Jobs)!");
