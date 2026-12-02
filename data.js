@@ -678,45 +678,66 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
   },
   "jobs": [
     {
-      "role_type": "AI Engineer Internship",
-      "role_category": "ML Engineering",
+      "role_type": "standardized",
+      "role_category": "Other",
       "seniority": "intern",
-      "domain": "Artificial Intelligence",
+      "domain": "technology",
       "min_years_experience": 0,
       "max_years_experience": null,
-      "required_skills": [],
-      "nice_to_have": [],
-      "analysis_method": "llm",
+      "required_skills": [
+        "python",
+        "pytorch",
+        "git",
+        "docker",
+        "fastapi",
+        "machine_learning",
+        "deep_learning",
+        "nlp"
+      ],
+      "nice_to_have": [
+        "optimization",
+        "experimentation"
+      ],
+      "analysis_method": "fallback",
       "analysis_model": "openai/gpt-oss-20b",
-      "analysis_cached": true,
+      "analysis_cached": false,
       "title": "AI Engineer Internship",
       "company": "Dhamma Labs",
-      "location": "India",
-      "score": 0.848,
+      "location": "Remote (verify location eligibility)",
+      "score": 0.903,
       "tier": 8,
       "category": "ML Engineering",
       "priority": "Secondary",
       "badge": "8",
-      "posted_at": "2026-12-01T16:34:46Z",
-      "posted_at_source": "published_at",
-      "hours_ago": 17.6417,
-      "relative_time": "17 hours ago",
-      "url": "https://unstop.com/internships/1830880",
-      "direct_job_url": "https://unstop.com/internships/1830880",
+      "posted_at": "2026-12-01T08:28:45Z",
+      "posted_at_source": "approved_date",
+      "hours_ago": 25.7888,
+      "relative_time": "1 days ago",
+      "url": "https://unstop.com/internships/ai-engineer-internship-dhamma-labs-1830880",
+      "direct_job_url": "https://unstop.com/internships/ai-engineer-internship-dhamma-labs-1830880",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=AI+Engineer+Internship+Dhamma+Labs&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
       "naukri_url": "https://www.naukri.com/ai-engineer-internship-jobs-in-india",
-      "company_url": "https://unstop.com/internships/1830880",
+      "company_url": "https://unstop.com/internships/ai-engineer-internship-dhamma-labs-1830880",
       "source_type": "Unstop",
       "source_domain": "unstop.com",
       "company_job_verified": false,
       "job_publisher": null,
-      "location_unverified": false,
+      "location_unverified": true,
       "is_fresher": true,
       "is_internship": true,
-      "matched_skills": [],
+      "matched_skills": [
+        "python",
+        "pytorch",
+        "git",
+        "docker",
+        "fastapi",
+        "machine_learning",
+        "deep_learning",
+        "nlp"
+      ],
       "missing_skills": [],
-      "description": "AI Engineer Internship at Dhamma Labs in India. Active hiring opportunity on Unstop (Deadline: 2026-12-11).",
-      "raw_description": "AI Engineer Internship at Dhamma Labs in India. Active hiring opportunity on Unstop (Deadline: 2026-12-11).",
+      "description": "AI Engineer Internship at Dhamma Labs. About the Role: We are building an AI-powered hardware product for in-person Indian office meetings that captures multi-speaker room audio across Indian languages and code-mixed speech (Hinglish, Telugu-English, Tamil-English, etc.) and conv...",
+      "raw_description": "AI Engineer Internship at Dhamma Labs. About the Role: We are building an AI-powered hardware product for in-person Indian office meetings that captures multi-speaker room audio across Indian languages and code-mixed speech (Hinglish, Telugu-English, Tamil-English, etc.) and converts it into accurate, speaker-attributed meeting notes. As a Speech AI / ML Intern, you will work directly with the founding engineering team to improve the accuracy, latency, and cost-efficiency of our speech-to-text, speaker diarization, and audio processing pipelines on real-world meeting audio. You will gain hands-on experience taking speech models from experimentation and benchmarking to cloud GPU deployment in a production environment. Responsibilities of the Intern: Audio Processing & Pipeline Engineering: Assist in designing, implementing, and tuning audio preprocessing workflows, such as Voice Activity Detection (VAD), silence trimming, and language-aware routing, to improve downstream transcription quality and efficiency. ASR & Diarization Research and Benchmarking : Research, evaluate, and compare open-source multilingual and Indian-language speech-to-text (ASR) and speaker diarization models on challenging real-world room audio (far-field, noisy, overlapping, and code-mixed speech). Evaluation & Quality Measurement : Build and maintain reproducible evaluation workflows to measure Word Error Rate (WER), Diarization Error Rate (DER), and transcript readability against existing commercial baselines. Model Deployment & Performance Optimization : Deploy and load-test candidate speech inference pipelines on India-region cloud GPUs, profiling latency, batching behavior, cold-start times, and unit inference costs under realistic traffic patterns. Documentation & Engineering Collaboration : Document experimental findings, cost-vs-quality trade-offs, and architecture recommendations clearly; maintain clean, version-controlled code and collaborate closely with the founding team on production integration decisions. Requirements: Currently pursuing or recently graduated with a degree in Computer Science, Electronics/Electrical Engineering, Data Science, or a related technical field. Strong proficiency in Python and familiarity with ML/deep learning frameworks (e.g., PyTorch, Hugging Face). Foundational understanding of audio/speech processing, NLP, or machine learning evaluation metrics. Comfortable working with Linux, Git, APIs, and basic cloud/GPU environments. Strong analytical mindset with the ability to run structured experiments and communicate findings clearly with data. Good to Have: Prior hands-on experience with speech/audio models (e.g., Whisper, Indic ASR models, pyannote, Silero VAD) or FFmpeg. Experience with Docker, FastAPI, or GPU inference optimization (batching, quantization, ONNX/TensorRT, serverless/cloud GPU hosting). What You'll Gain: Direct mentorship from the founding team while working on real hardware-captured multi-speaker datasets rather than toy benchmarks. End-to-end exposure to production speech AI engineering, from audio signal preprocessing and model evaluation to GPU infrastructure profiling and cost optimization. High ownership and visibility into core product architecture decisions. Fresher eligible (Unstop eligibility tag).",
       "contact_email": null,
       "outreach_dm": null,
       "is_post": false,
@@ -725,21 +746,9 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "end_date": "2026-12-11T00:00:00+05:30",
       "semantic_skill_gap": {
         "method": "template",
-        "fit_percentage": "85% Core Match",
-        "gap_percentage": "15% Skill Gap",
+        "fit_percentage": "90% Core Match",
+        "gap_percentage": "10% Skill Gap",
         "gaps": [
-          {
-            "skill": "FastAPI REST Serving & Latency Optimization",
-            "impact": "High Impact",
-            "category": "Model Serving",
-            "action": "Wrap a scikit-learn or ONNX model in an async FastAPI service with request validation & batching."
-          },
-          {
-            "skill": "Docker Containerization & Multi-Stage Builds",
-            "impact": "High Impact",
-            "category": "DevOps / Packaging",
-            "action": "Write an optimized Dockerfile with minimal image size and non-root security principles."
-          },
           {
             "skill": "Model Registry & Drift Monitoring (MLflow / Evidently)",
             "impact": "Medium Impact",
@@ -788,121 +797,124 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
           "Otta": "https://app.otta.com/jobs"
         },
         "direct_company_portal": "https://www.google.com/search?q=Dhamma+Labs+careers"
-      }
+      },
+      "experience_source": "publisher"
     },
     {
-      "role_type": "ai developer intern",
-      "role_category": "ml engineering",
+      "role_type": "standardized",
+      "role_category": "Strategy / Programs",
       "seniority": "intern",
-      "domain": "education technology",
       "min_years_experience": 0,
       "max_years_experience": null,
-      "required_skills": [],
+      "required_skills": [
+        "excel"
+      ],
       "nice_to_have": [],
-      "analysis_method": "llm",
-      "analysis_model": "openai/gpt-oss-20b",
-      "analysis_cached": true,
-      "title": "Build AI Agents – AI Developer Intern (Remote) | OfEd",
-      "company": "Ofpeople Foundation",
-      "location": "India",
-      "score": 0.868,
-      "tier": 8,
-      "category": "ML Engineering",
-      "priority": "Secondary",
-      "badge": "8",
-      "posted_at": "2026-12-01T10:12:46Z",
-      "posted_at_source": "published_at",
-      "hours_ago": 24.0084,
+      "domain": "technology",
+      "analysis_method": "fallback",
+      "analysis_cached": false,
+      "experience_source": "publisher",
+      "title": "Operations Internship",
+      "company": "Springer Capital",
+      "location": "Remote (verify location eligibility)",
+      "score": 0.949,
+      "tier": 6,
+      "category": "Strategy / Programs",
+      "priority": "Primary",
+      "badge": "6",
+      "posted_at": "2026-12-01T05:20:34Z",
+      "posted_at_source": "approved_date",
+      "hours_ago": 28.9252,
       "relative_time": "1 days ago",
-      "url": "https://unstop.com/internships/1833646",
-      "direct_job_url": "https://unstop.com/internships/1833646",
-      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Build+AI+Agents+%E2%80%93+AI+Developer+Intern+%7C+OfEd+Ofpeople+Foundation&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-      "naukri_url": "https://www.naukri.com/build-ai-agents-ai-developer-intern-ofed-jobs-in-india",
-      "company_url": "https://unstop.com/internships/1833646",
+      "url": "https://unstop.com/internships/operations-internship-springer-capital-1836756",
+      "direct_job_url": "https://unstop.com/internships/operations-internship-springer-capital-1836756",
+      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Operations+Internship+Springer+Capital&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+      "naukri_url": "https://www.naukri.com/operations-internship-jobs-in-india",
+      "company_url": "https://unstop.com/internships/operations-internship-springer-capital-1836756",
       "source_type": "Unstop",
       "source_domain": "unstop.com",
       "company_job_verified": false,
       "job_publisher": null,
-      "location_unverified": false,
+      "location_unverified": true,
       "is_fresher": true,
       "is_internship": true,
       "matched_skills": [
-        "ai_agents"
+        "excel"
       ],
       "missing_skills": [],
-      "description": "Build AI Agents – AI Developer Intern (Remote) | OfEd at Ofpeople Foundation in India. Active hiring opportunity on Unstop (Deadline: 2026-12-12).",
-      "raw_description": "Build AI Agents – AI Developer Intern (Remote) | OfEd at Ofpeople Foundation in India. Active hiring opportunity on Unstop (Deadline: 2026-12-12).",
+      "description": "Operations Internship at Springer Capital. Springer Capital is hiring for Operations Intern About the Internship: We are looking for proactive, analytical, and detail-oriented operations interns to join our team remotely for a 3-month internship. This is an opportunity to gain pr...",
+      "raw_description": "Operations Internship at Springer Capital. Springer Capital is hiring for Operations Intern About the Internship: We are looking for proactive, analytical, and detail-oriented operations interns to join our team remotely for a 3-month internship. This is an opportunity to gain practical experience in how businesses operate, coordinate teams, manage projects, and continuously improve internal processes. As an operations intern, you will work across different departments, contribute to operational planning and execution, monitor progress, and help identify opportunities to make business processes more efficient. You will gain exposure to business operations, project coordination, process management, operational reporting, and cross-functional collaboration. This role is particularly suited to individuals who enjoy solving problems, organising workflows, improving systems, and making things run better. Whether you are considering a career in operations, project management, business management, or process improvement, this internship will help you build a strong practical foundation. Responsibilities: Business operations : Support day-to-day business operations, coordinate recurring activities, and help ensure internal processes run smoothly. Project coordination : Assist with project planning, task allocation, progress tracking, and follow-ups to support timely execution of deliverables. Process management : Review existing workflows, identify process gaps or inefficiencies, and recommend practical improvements. Operational reporting : Prepare and maintain reports, dashboards, trackers, and documentation to support operational visibility and decision-making. Performance monitoring : Track key operational metrics, monitor task completion, and help identify areas requiring attention. Documentation and SOPs : Assist in developing, reviewing, and maintaining standard operating procedures (SOPs), process guides, and internal documentation. Internal communication : Support team communication, scheduling, meeting coordination, and the follow-up of action items. Continuous improvement : Contribute ideas and support initiatives aimed at improving productivity, accountability, and operational efficiency. Requirements: Bachelor's degree or equivalent qualification in business administration, business management, operations management, project management, management, industrial engineering, or a related field. Applicants must either have graduated or be in their final year of study. Fresh graduates and previously graduated candidates are welcome to apply. Genuine interest in business operations, project management, process improvement, or organisational management. Strong organisational, coordination, and multitasking skills. Good analytical, critical-thinking, and problem-solving abilities. Proficiency in Microsoft Office or Google Workspace, particularly Excel/Sheets, Word/Docs, and PowerPoint/Slides. Strong written and verbal communication skills. Good attention to detail and the ability to manage multiple responsibilities. Ability to work independently, take initiative, and meet deadlines in a remote environment. Willingness to learn, adapt, and collaborate with different teams. Preferred Qualifications: Exposure to business process documentation, SOP development, or workflow management. Basic understanding of data analysis, operational reporting, or performance tracking. Familiarity with automation tools or AI-powered productivity tools. Previous experience in administrative support, project coordination, or business operations. What You'll Gain: Practical business operations experience : Gain firsthand exposure to how business operations are managed, coordinated, and monitored across different departments. Project and process management skills : Develop practical skills in project coordination, workflow management, process documentation, and continuous improvement. Operational reporting and analysis : Build experience preparing reports, maintaining trackers, monitoring performance metrics, and using data to support operational decisions. Technology and automation exposure : Gain exposure to digital workplace tools, AI-powered productivity solutions, and workflow automation in business operations. Professional development : Strengthen your communication, organisation, analytical thinking, problem-solving, and stakeholder coordination skills. Mentorship and guidance : Learn from experienced professionals and receive guidance as you develop your operational capabilities. Career development : Build a practical foundation for future opportunities in operations management, project management, business analysis, and related fields. Internship Details: Duration : 3 months Location : Remote (work from home) Perks : Completion certificate, letter of recommendation, and potential pre-placement offer (PPO) based on performance. Fresher eligible (Unstop eligibility tag).",
       "contact_email": null,
       "outreach_dm": null,
       "is_post": false,
       "post_author": null,
-      "deadline": "2026-12-12T01:03:00+05:30",
-      "end_date": "2026-12-12T01:03:00+05:30",
+      "deadline": "2026-12-14T20:44:43+05:30",
+      "end_date": "2026-12-14T20:44:43+05:30",
       "semantic_skill_gap": {
         "method": "template",
-        "fit_percentage": "87% Core Match",
-        "gap_percentage": "13% Skill Gap",
+        "fit_percentage": "95% Core Match",
+        "gap_percentage": "5% Skill Gap",
         "gaps": [
           {
-            "skill": "FastAPI REST Serving & Latency Optimization",
+            "skill": "3-Statement Financial & Unit Economics Modeling",
             "impact": "High Impact",
-            "category": "Model Serving",
-            "action": "Wrap a scikit-learn or ONNX model in an async FastAPI service with request validation & batching."
+            "category": "Financial Analysis",
+            "action": "Build a dynamic Excel DCF / Unit Economics model tracking CAC, LTV, payback period, and contribution margin."
           },
           {
-            "skill": "Docker Containerization & Multi-Stage Builds",
-            "impact": "High Impact",
-            "category": "DevOps / Packaging",
-            "action": "Write an optimized Dockerfile with minimal image size and non-root security principles."
-          },
-          {
-            "skill": "Model Registry & Drift Monitoring (MLflow / Evidently)",
+            "skill": "Market Sizing & TAM Estimation (Top-Down/Bottom-Up)",
             "impact": "Medium Impact",
-            "category": "MLOps",
-            "action": "Track model artifacts in MLflow and log data drift metrics on incoming inference batches."
+            "category": "Market Intelligence",
+            "action": "Calculate Total Addressable Market (TAM) for a new vertical with verifiable census and commerce benchmarks."
+          },
+          {
+            "skill": "Executive Board Deck & Memo Synthesis",
+            "impact": "High Impact",
+            "category": "Executive Communication",
+            "action": "Draft an executive 5-slide strategy proposal recommending a market expansion with risk mitigation scenarios."
           }
         ],
-        "bridge_roadmap": "For Ofpeople Foundation's Build AI Agents – AI Developer Intern (Remote) | OfEd: Deploy a containerized model inference microservice on Render or AWS ECS with a health check endpoint, Swagger docs, and GitHub Actions CI/CD.",
-        "interview_talk_track": "I focus on the entire lifecycle of applied models, building production-ready FastAPI endpoints with Docker, automated schema validation, and health monitoring."
+        "bridge_roadmap": "For Springer Capital's Operations Internship: Create an end-to-end merchant growth unit economics model in Excel with automated sensitivity tables and a 5-slide strategy synthesis deck.",
+        "interview_talk_track": "I bridge data pipelines and executive decision-making by distilling complex transactional metrics into clear unit economics, sensitivity curves, and strategic board presentations."
       },
       "skill_match_rate": 1.0,
       "multi_source_urls": {
         "general_india": {
-          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Build+AI+Agents+%E2%80%93+AI+Developer+Intern+%7C+OfEd+Ofpeople+Foundation&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-          "Naukri": "https://www.naukri.com/build-ai-agents-ai-developer-intern-ofed-jobs-in-india?k=Build+AI+Agents+%E2%80%93+AI+Developer+Intern+%7C+OfEd+Ofpeople+Foundation",
-          "Indeed India": "https://in.indeed.com/jobs?q=Build+AI+Agents+%E2%80%93+AI+Developer+Intern+%7C+OfEd+Ofpeople+Foundation&l=India&fromage=1",
-          "Foundit": "https://www.foundit.in/srp/results?query=Build+AI+Agents+%E2%80%93+AI+Developer+Intern+%7C+OfEd+Ofpeople+Foundation&locations=India",
-          "Glassdoor": "https://www.glassdoor.co.in/Job/india-build-ai-agents-ai-developer-intern-ofed-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
-          "Shine": "https://www.shine.com/job-search/build-ai-agents-ai-developer-intern-ofed-jobs-in-india",
-          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Build+AI+Agents+%E2%80%93+AI+Developer+Intern+%7C+OfEd+Ofpeople+Foundation"
+          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Operations+Internship+Springer+Capital&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+          "Naukri": "https://www.naukri.com/operations-internship-jobs-in-india?k=Operations+Internship+Springer+Capital",
+          "Indeed India": "https://in.indeed.com/jobs?q=Operations+Internship+Springer+Capital&l=India&fromage=1",
+          "Foundit": "https://www.foundit.in/srp/results?query=Operations+Internship+Springer+Capital&locations=India",
+          "Glassdoor": "https://www.glassdoor.co.in/Job/india-operations-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
+          "Shine": "https://www.shine.com/job-search/operations-internship-jobs-in-india",
+          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Operations+Internship+Springer+Capital"
         },
         "tech_startup": {
-          "Wellfound": "https://wellfound.com/jobs?role=Build+AI+Agents+%E2%80%93+AI+Developer+Intern+%7C+OfEd&location=India",
-          "Instahyre": "https://www.instahyre.com/jobs-search?search=Build+AI+Agents+%E2%80%93+AI+Developer+Intern+%7C+OfEd+Ofpeople+Foundation",
-          "Cutshort": "https://cutshort.io/jobs?query=Build+AI+Agents+%E2%80%93+AI+Developer+Intern+%7C+OfEd",
-          "Hirist": "https://www.hirist.tech/search?keyword=Build+AI+Agents+%E2%80%93+AI+Developer+Intern+%7C+OfEd&exp=0-2",
-          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Build+AI+Agents+%E2%80%93+AI+Developer+Intern+%7C+OfEd"
+          "Wellfound": "https://wellfound.com/jobs?role=Operations+Internship&location=India",
+          "Instahyre": "https://www.instahyre.com/jobs-search?search=Operations+Internship+Springer+Capital",
+          "Cutshort": "https://cutshort.io/jobs?query=Operations+Internship",
+          "Hirist": "https://www.hirist.tech/search?keyword=Operations+Internship&exp=0-2",
+          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Operations+Internship"
         },
         "internships_freshers": {
-          "Internshala": "https://internshala.com/internships/build-ai-agents-ai-developer-intern-ofed-internship/",
-          "Unstop": "https://unstop.com/internships?keyword=Build+AI+Agents+%E2%80%93+AI+Developer+Intern+%7C+OfEd",
-          "LetsIntern": "https://www.letsintern.com/internships/build-ai-agents-ai-developer-intern-ofed-internships",
-          "Apna": "https://apna.co/jobs?q=Build+AI+Agents+%E2%80%93+AI+Developer+Intern+%7C+OfEd"
+          "Internshala": "https://internshala.com/internships/operations-internship-internship/",
+          "Unstop": "https://unstop.com/internships?keyword=Operations+Internship",
+          "LetsIntern": "https://www.letsintern.com/internships/operations-internship-internships",
+          "Apna": "https://apna.co/jobs?q=Operations+Internship"
         },
         "data_analytics": {
-          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Build+AI+Agents+%E2%80%93+AI+Developer+Intern+%7C+OfEd",
+          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Operations+Internship",
           "Kaggle Jobs": "https://www.kaggle.com/jobs",
           "AIM Jobs": "https://analyticsindiamag.com/careers/",
           "Data Elixir": "https://dataelixir.com/jobs"
         },
         "remote_global": {
-          "RemoteOK": "https://remoteok.com/remote-build-ai-agents-ai-developer-intern-ofed-jobs",
-          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Build+AI+Agents+%E2%80%93+AI+Developer+Intern+%7C+OfEd",
-          "Remotive": "https://remotive.com/remote-jobs?search=Build+AI+Agents+%E2%80%93+AI+Developer+Intern+%7C+OfEd",
-          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Build+AI+Agents+%E2%80%93+AI+Developer+Intern+%7C+OfEd",
+          "RemoteOK": "https://remoteok.com/remote-operations-internship-jobs",
+          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Operations+Internship",
+          "Remotive": "https://remotive.com/remote-jobs?search=Operations+Internship",
+          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Operations+Internship",
           "Otta": "https://app.otta.com/jobs"
         },
-        "direct_company_portal": "https://www.google.com/search?q=Ofpeople+Foundation+careers"
+        "direct_company_portal": "https://www.google.com/search?q=Springer+Capital+careers"
       }
     },
     {
@@ -927,7 +939,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-11-30T05:17:15Z",
       "posted_at_source": "published_at",
-      "hours_ago": 52.9337,
+      "hours_ago": 52.9805,
       "relative_time": "2 days ago",
       "url": "https://unstop.com/internships/1831065",
       "direct_job_url": "https://unstop.com/internships/1831065",
@@ -1040,7 +1052,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "8",
       "posted_at": "2026-11-30T04:27:29Z",
       "posted_at_source": "published_at",
-      "hours_ago": 53.7631,
+      "hours_ago": 53.8099,
       "relative_time": "2 days ago",
       "url": "https://unstop.com/internships/1830808",
       "direct_job_url": "https://unstop.com/internships/1830808",
@@ -1132,6 +1144,284 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       }
     },
     {
+      "role_type": "data analyst",
+      "role_category": "data science",
+      "seniority": "fresher",
+      "domain": "product",
+      "min_years_experience": 0,
+      "max_years_experience": null,
+      "required_skills": [
+        "web_scraping",
+        "data_scraping",
+        "data_cleaning",
+        "data_organization",
+        "data_management",
+        "data_analysis",
+        "trend_analysis",
+        "pattern_detection",
+        "business_insights",
+        "dashboard_creation",
+        "power_bi",
+        "tableau",
+        "python",
+        "sql",
+        "excel",
+        "data_documentation",
+        "data_visualization",
+        "presentation_skills"
+      ],
+      "nice_to_have": [],
+      "analysis_method": "llm",
+      "analysis_model": "openai/gpt-oss-20b",
+      "analysis_cached": false,
+      "experience_source": "publisher",
+      "title": "Data Analyst",
+      "company": "stage - x space",
+      "location": "Bangalore",
+      "score": 0.717,
+      "tier": 2,
+      "category": "Data Science",
+      "priority": "Primary",
+      "badge": "🥈",
+      "posted_at": "2026-11-29T10:39:24Z",
+      "posted_at_source": "approved_date",
+      "hours_ago": 71.6113,
+      "relative_time": "2 days ago",
+      "url": "https://unstop.com/jobs/data-analyst-stage-x-space-1834119",
+      "direct_job_url": "https://unstop.com/jobs/data-analyst-stage-x-space-1834119",
+      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+stage+-+x+space&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+      "naukri_url": "https://www.naukri.com/data-analyst-jobs-in-india",
+      "company_url": "https://unstop.com/jobs/data-analyst-stage-x-space-1834119",
+      "source_type": "Unstop",
+      "source_domain": "unstop.com",
+      "company_job_verified": false,
+      "job_publisher": null,
+      "location_unverified": false,
+      "is_fresher": true,
+      "is_internship": false,
+      "matched_skills": [
+        "power_bi",
+        "python",
+        "sql",
+        "excel"
+      ],
+      "missing_skills": [
+        "web_scraping",
+        "data_scraping",
+        "data_cleaning",
+        "data_organization",
+        "data_management",
+        "data_analysis",
+        "trend_analysis",
+        "pattern_detection",
+        "business_insights",
+        "dashboard_creation",
+        "tableau",
+        "data_documentation",
+        "data_visualization",
+        "presentation_skills"
+      ],
+      "description": "Data Analyst at stage - x space. Job Overview We are looking for an experienced Data Analyst who can collect, manage, process, analyze, and visualize data across multiple business projects. The candidate should have hands-on experience handling product-related and business-relate...",
+      "raw_description": "Data Analyst at stage - x space. Job Overview We are looking for an experienced Data Analyst who can collect, manage, process, analyze, and visualize data across multiple business projects. The candidate should have hands-on experience handling product-related and business-related data, web scraping, managing large datasets, and generating meaningful business insights. Key Responsibilities Perform web scraping and data scraping to extract relevant data from websites, online platforms, and other digital sources. Collect, clean, organize, and maintain data from multiple sources. Manage product-related, business-related, and project-specific datasets. Analyze large datasets to identify trends, patterns, and business insights. Create interactive dashboards and reports using Power BI or Tableau. Use Python, SQL, and Excel for data scraping, processing, and analysis. Ensure data accuracy, consistency, and proper documentation. Present data insights and reports to support business decision-making. Provide evidence of previous projects, data scraping work, and dashboards. Fresher eligible (Unstop eligibility tag).",
+      "contact_email": null,
+      "outreach_dm": null,
+      "is_post": false,
+      "post_author": null,
+      "deadline": "2026-12-13T00:00:00+05:30",
+      "end_date": "2026-12-13T00:00:00+05:30",
+      "semantic_skill_gap": {
+        "method": "template",
+        "fit_percentage": "72% Core Match",
+        "gap_percentage": "28% Skill Gap",
+        "gaps": [
+          {
+            "skill": "Causal Inference & Uplift Modeling",
+            "impact": "High Impact",
+            "category": "Experimentation",
+            "action": "Perform synthetic difference-in-differences or inverse probability weighting on a user churn dataset."
+          },
+          {
+            "skill": "A/B Testing Power Analysis & Sample Sizing",
+            "impact": "High Impact",
+            "category": "Product Analytics",
+            "action": "Simulate two-sample hypothesis testing in Python, calculating minimum detectable effect (MDE) and alpha/beta trade-offs."
+          },
+          {
+            "skill": "Advanced Feature Engineering & Imbalance",
+            "impact": "Medium Impact",
+            "category": "Modeling",
+            "action": "Implement SMOTE, Focal Loss, and Precision-Recall AUC curves for high-skew classification."
+          }
+        ],
+        "bridge_roadmap": "For stage - x space's Data Analyst: Construct an end-to-end user behavioral experiment simulation notebook in Python & SQL with synthetic A/B test results and statistical significance testing.",
+        "interview_talk_track": "I bridge the gap between predictive modeling and business impact by designing controlled hypothesis tests and estimating counterfactual treatment effects beyond standard correlation."
+      },
+      "skill_match_rate": 0.22,
+      "multi_source_urls": {
+        "general_india": {
+          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+stage+-+x+space&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+          "Naukri": "https://www.naukri.com/data-analyst-jobs-in-india?k=Data+Analyst+stage+-+x+space",
+          "Indeed India": "https://in.indeed.com/jobs?q=Data+Analyst+stage+-+x+space&l=India&fromage=1",
+          "Foundit": "https://www.foundit.in/srp/results?query=Data+Analyst+stage+-+x+space&locations=India",
+          "Glassdoor": "https://www.glassdoor.co.in/Job/india-data-analyst-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
+          "Shine": "https://www.shine.com/job-search/data-analyst-jobs-in-india",
+          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Data+Analyst+stage+-+x+space"
+        },
+        "tech_startup": {
+          "Wellfound": "https://wellfound.com/jobs?role=Data+Analyst&location=India",
+          "Instahyre": "https://www.instahyre.com/jobs-search?search=Data+Analyst+stage+-+x+space",
+          "Cutshort": "https://cutshort.io/jobs?query=Data+Analyst",
+          "Hirist": "https://www.hirist.tech/search?keyword=Data+Analyst&exp=0-2",
+          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Data+Analyst"
+        },
+        "internships_freshers": {
+          "Internshala": "https://internshala.com/internships/data-analyst-internship/",
+          "Unstop": "https://unstop.com/internships?keyword=Data+Analyst",
+          "LetsIntern": "https://www.letsintern.com/internships/data-analyst-internships",
+          "Apna": "https://apna.co/jobs?q=Data+Analyst"
+        },
+        "data_analytics": {
+          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Data+Analyst",
+          "Kaggle Jobs": "https://www.kaggle.com/jobs",
+          "AIM Jobs": "https://analyticsindiamag.com/careers/",
+          "Data Elixir": "https://dataelixir.com/jobs"
+        },
+        "remote_global": {
+          "RemoteOK": "https://remoteok.com/remote-data-analyst-jobs",
+          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Data+Analyst",
+          "Remotive": "https://remotive.com/remote-jobs?search=Data+Analyst",
+          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Data+Analyst",
+          "Otta": "https://app.otta.com/jobs"
+        },
+        "direct_company_portal": "https://www.google.com/search?q=stage+-+x+space+careers"
+      }
+    },
+    {
+      "role_type": "AI Developer Intern",
+      "role_category": "ML Engineering",
+      "seniority": "intern",
+      "domain": "education",
+      "min_years_experience": 0,
+      "max_years_experience": 0,
+      "required_skills": [
+        "ai_agent_development",
+        "ai_model_auditing",
+        "no_code_tools"
+      ],
+      "nice_to_have": [
+        "python",
+        "ai_bias_auditing"
+      ],
+      "analysis_method": "llm",
+      "analysis_model": "openai/gpt-oss-20b",
+      "analysis_cached": false,
+      "title": "Build AI Agents – AI Developer Intern (Remote) | OfEd",
+      "company": "Ofpeople Foundation",
+      "location": "Remote (verify location eligibility)",
+      "score": 0.553,
+      "tier": 8,
+      "category": "ML Engineering",
+      "priority": "Secondary",
+      "badge": "8",
+      "posted_at": "2026-11-29T08:15:16Z",
+      "posted_at_source": "approved_date",
+      "hours_ago": 74.0135,
+      "relative_time": "3 days ago",
+      "url": "https://unstop.com/internships/student-mentor-help-desk-internship-ofpeople-foundation-1833646",
+      "direct_job_url": "https://unstop.com/internships/student-mentor-help-desk-internship-ofpeople-foundation-1833646",
+      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Build+AI+Agents+%E2%80%93+AI+Developer+Intern+%7C+OfEd+Ofpeople+Foundation&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+      "naukri_url": "https://www.naukri.com/build-ai-agents-ai-developer-intern-ofed-jobs-in-india",
+      "company_url": "https://unstop.com/internships/student-mentor-help-desk-internship-ofpeople-foundation-1833646",
+      "source_type": "Unstop",
+      "source_domain": "unstop.com",
+      "company_job_verified": false,
+      "job_publisher": null,
+      "location_unverified": true,
+      "is_fresher": true,
+      "is_internship": true,
+      "matched_skills": [],
+      "missing_skills": [
+        "ai_agent_development",
+        "ai_model_auditing",
+        "no_code_tools"
+      ],
+      "description": "Build AI Agents – AI Developer Intern (Remote) | OfEd at Ofpeople Foundation. About us OfPeople Foundation is a Section 8 non-profit in Chennai. It runs OfEd (ofed.app), where students learn AI, publish real work and build a verified Student Passport. 436 interns from 332 college...",
+      "raw_description": "Build AI Agents – AI Developer Intern (Remote) | OfEd at Ofpeople Foundation. About us OfPeople Foundation is a Section 8 non-profit in Chennai. It runs OfEd (ofed.app), where students learn AI, publish real work and build a verified Student Passport. 436 interns from 332 colleges have joined. What you'll do Work on real-world briefs with an AI angle, set the way a company would set them. For example: build an AI helpdesk from your college handbook and test where it fails, or audit an AI model for bias across Indian languages. Learn to plan, build and test an AI agent using OfEd's Build AI Agents book. There's a no-code path and a code path. Weeks 1 to 4: complete the OfEd starter briefs and write a one-page scope for your agent. Weeks 5 to 10: build the agent, test it on a 30-task set and pass a safety check. Weeks 11 to 12: pilot it with 5 real users (OfEd or your college department), then present a recorded demo. Who can apply Engineering and science students, any year, from any department. Basic Python helps but isn't required. Duration and hours 3 months, remote, about 7 hours a week, at your own pace. Start any day. Stipend: Unpaid. It's free, with no fees of any kind. Perks Internship certificates at 30, 90 and 180 verified hours. Your work is published on OfEd and reviewed by your faculty mentor. Letter of recommendation for strong performers. A live AI agent you can show on your portfolio. Top interns can move into the stipend-based OfEd Fellowship. How to apply Register on Unstop, then join at ofed.app/internship?ref=unstop and choose \"Build an AI Agent\". Questions: campus@ofed.app Fresher eligible (Unstop eligibility tag).",
+      "contact_email": null,
+      "outreach_dm": null,
+      "is_post": false,
+      "post_author": null,
+      "deadline": "2026-12-12T01:03:00+05:30",
+      "end_date": "2026-12-12T01:03:00+05:30",
+      "semantic_skill_gap": {
+        "method": "template",
+        "fit_percentage": "95% Core Match",
+        "gap_percentage": "5% Skill Gap",
+        "gaps": [
+          {
+            "skill": "PyTorch Distributed Training & PEFT",
+            "impact": "High Impact",
+            "category": "Deep Learning",
+            "action": "Implement a modular LoRA / PEFT fine-tuning script in PyTorch on a Hugging Face dataset."
+          },
+          {
+            "skill": "Vector Search & Embeddings (FAISS / Chroma)",
+            "impact": "Medium Impact",
+            "category": "RAG & Retrieval",
+            "action": "Build a dense vector retrieval pipeline with cosine similarity & hybrid BM25 reranking."
+          },
+          {
+            "skill": "LLM Evaluation Benchmarks & Guardrails",
+            "impact": "High Impact",
+            "category": "LLM Systems",
+            "action": "Create an automated evaluation harness measuring BLEU/ROUGE, latency, and hallucination rates."
+          }
+        ],
+        "bridge_roadmap": "For Ofpeople Foundation's Build AI Agents – AI Developer Intern (Remote) | OfEd: Build an end-to-end multimodal or domain-specific LLM fine-tuning project on Hugging Face Spaces with a documented GitHub README and evaluation metrics.",
+        "interview_talk_track": "While I haven't trained billion-parameter foundation models across large GPU clusters, I have designed custom PyTorch training loops with mixed-precision, LoRA adapters, and rigorous validation."
+      },
+      "skill_match_rate": 0.0,
+      "multi_source_urls": {
+        "general_india": {
+          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Build+AI+Agents+%E2%80%93+AI+Developer+Intern+%7C+OfEd+Ofpeople+Foundation&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+          "Naukri": "https://www.naukri.com/build-ai-agents-ai-developer-intern-ofed-jobs-in-india?k=Build+AI+Agents+%E2%80%93+AI+Developer+Intern+%7C+OfEd+Ofpeople+Foundation",
+          "Indeed India": "https://in.indeed.com/jobs?q=Build+AI+Agents+%E2%80%93+AI+Developer+Intern+%7C+OfEd+Ofpeople+Foundation&l=India&fromage=1",
+          "Foundit": "https://www.foundit.in/srp/results?query=Build+AI+Agents+%E2%80%93+AI+Developer+Intern+%7C+OfEd+Ofpeople+Foundation&locations=India",
+          "Glassdoor": "https://www.glassdoor.co.in/Job/india-build-ai-agents-ai-developer-intern-ofed-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
+          "Shine": "https://www.shine.com/job-search/build-ai-agents-ai-developer-intern-ofed-jobs-in-india",
+          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Build+AI+Agents+%E2%80%93+AI+Developer+Intern+%7C+OfEd+Ofpeople+Foundation"
+        },
+        "tech_startup": {
+          "Wellfound": "https://wellfound.com/jobs?role=Build+AI+Agents+%E2%80%93+AI+Developer+Intern+%7C+OfEd&location=India",
+          "Instahyre": "https://www.instahyre.com/jobs-search?search=Build+AI+Agents+%E2%80%93+AI+Developer+Intern+%7C+OfEd+Ofpeople+Foundation",
+          "Cutshort": "https://cutshort.io/jobs?query=Build+AI+Agents+%E2%80%93+AI+Developer+Intern+%7C+OfEd",
+          "Hirist": "https://www.hirist.tech/search?keyword=Build+AI+Agents+%E2%80%93+AI+Developer+Intern+%7C+OfEd&exp=0-2",
+          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Build+AI+Agents+%E2%80%93+AI+Developer+Intern+%7C+OfEd"
+        },
+        "internships_freshers": {
+          "Internshala": "https://internshala.com/internships/build-ai-agents-ai-developer-intern-ofed-internship/",
+          "Unstop": "https://unstop.com/internships?keyword=Build+AI+Agents+%E2%80%93+AI+Developer+Intern+%7C+OfEd",
+          "LetsIntern": "https://www.letsintern.com/internships/build-ai-agents-ai-developer-intern-ofed-internships",
+          "Apna": "https://apna.co/jobs?q=Build+AI+Agents+%E2%80%93+AI+Developer+Intern+%7C+OfEd"
+        },
+        "data_analytics": {
+          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Build+AI+Agents+%E2%80%93+AI+Developer+Intern+%7C+OfEd",
+          "Kaggle Jobs": "https://www.kaggle.com/jobs",
+          "AIM Jobs": "https://analyticsindiamag.com/careers/",
+          "Data Elixir": "https://dataelixir.com/jobs"
+        },
+        "remote_global": {
+          "RemoteOK": "https://remoteok.com/remote-build-ai-agents-ai-developer-intern-ofed-jobs",
+          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Build+AI+Agents+%E2%80%93+AI+Developer+Intern+%7C+OfEd",
+          "Remotive": "https://remotive.com/remote-jobs?search=Build+AI+Agents+%E2%80%93+AI+Developer+Intern+%7C+OfEd",
+          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Build+AI+Agents+%E2%80%93+AI+Developer+Intern+%7C+OfEd",
+          "Otta": "https://app.otta.com/jobs"
+        },
+        "direct_company_portal": "https://www.google.com/search?q=Ofpeople+Foundation+careers"
+      },
+      "experience_source": "publisher"
+    },
+    {
       "role_type": "internship",
       "role_category": "ml_engineering",
       "seniority": "intern",
@@ -1153,7 +1443,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "8",
       "posted_at": "2026-11-28T10:37:51Z",
       "posted_at_source": "published_at",
-      "hours_ago": 95.5903,
+      "hours_ago": 95.6371,
       "relative_time": "3 days ago",
       "url": "https://unstop.com/internships/1830654",
       "direct_job_url": "https://unstop.com/internships/1830654",
@@ -1245,6 +1535,143 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       }
     },
     {
+      "role_type": "data science internship",
+      "role_category": "Data Science",
+      "seniority": "intern",
+      "min_years_experience": 0,
+      "max_years_experience": null,
+      "required_skills": [
+        "data_cleaning",
+        "data_organization",
+        "data_analysis",
+        "data_visualization",
+        "communication",
+        "collaboration",
+        "attention_to_detail",
+        "curiosity",
+        "analytical_thinking",
+        "willingness_to_learn"
+      ],
+      "nice_to_have": [],
+      "domain": "technology",
+      "analysis_method": "llm",
+      "analysis_cached": false,
+      "experience_source": "publisher",
+      "title": "Data Science Internship",
+      "company": "Sclaria",
+      "location": "Remote (verify location eligibility)",
+      "score": 0.666,
+      "tier": 2,
+      "category": "Data Science",
+      "priority": "Primary",
+      "badge": "🥈",
+      "posted_at": "2026-11-28T06:24:38Z",
+      "posted_at_source": "approved_date",
+      "hours_ago": 99.8574,
+      "relative_time": "4 days ago",
+      "url": "https://unstop.com/internships/data-science-internship-sclaria-1831938",
+      "direct_job_url": "https://unstop.com/internships/data-science-internship-sclaria-1831938",
+      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Science+Internship+Sclaria&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+      "naukri_url": "https://www.naukri.com/data-science-internship-jobs-in-india",
+      "company_url": "https://unstop.com/internships/data-science-internship-sclaria-1831938",
+      "source_type": "Unstop",
+      "source_domain": "unstop.com",
+      "company_job_verified": false,
+      "job_publisher": null,
+      "location_unverified": true,
+      "is_fresher": true,
+      "is_internship": true,
+      "matched_skills": [
+        "communication",
+        "analytical_thinking"
+      ],
+      "missing_skills": [
+        "data_cleaning",
+        "data_organization",
+        "data_analysis",
+        "data_visualization",
+        "collaboration",
+        "attention_to_detail",
+        "curiosity",
+        "willingness_to_learn"
+      ],
+      "description": "Data Science Internship at Sclaria. Sclaria is hiring for Data Science Intern! About the Company: Sclaria is seeking a curious and motivated Data Science Intern to contribute to technology-focused work. The team values thoughtful analysis, clear communication, and a practical app...",
+      "raw_description": "Data Science Internship at Sclaria. Sclaria is hiring for Data Science Intern! About the Company: Sclaria is seeking a curious and motivated Data Science Intern to contribute to technology-focused work. The team values thoughtful analysis, clear communication, and a practical approach to solving problems with data. This remote internship offers a fresher the opportunity to build experience while supporting meaningful projects. Responsibilities: Assist with collecting, cleaning, and organizing datasets for analysis. Explore data to identify patterns, trends, and potential insights. Support the preparation of analyses, visualizations, and concise findings for the team. Work with team members to understand project questions and document methods and results. Handle data carefully and contribute to reliable, reproducible work. Requirements: Applicants should be freshers interested in data science and technology. Bring curiosity, analytical thinking, attention to detail, and a willingness to learn. Be able to communicate observations clearly and collaborate effectively in a remote environment. No prior professional experience is required for this internship. This is a paid, full-time remote internship for six months, with a monthly stipend of ₹22,000. Fresher eligible (Unstop eligibility tag).",
+      "contact_email": null,
+      "outreach_dm": null,
+      "is_post": false,
+      "post_author": null,
+      "deadline": "2026-12-12T00:00:00+05:30",
+      "end_date": "2026-12-12T00:00:00+05:30",
+      "semantic_skill_gap": {
+        "method": "template",
+        "fit_percentage": "95% Core Match",
+        "gap_percentage": "5% Skill Gap",
+        "gaps": [
+          {
+            "skill": "Causal Inference & Uplift Modeling",
+            "impact": "High Impact",
+            "category": "Experimentation",
+            "action": "Perform synthetic difference-in-differences or inverse probability weighting on a user churn dataset."
+          },
+          {
+            "skill": "A/B Testing Power Analysis & Sample Sizing",
+            "impact": "High Impact",
+            "category": "Product Analytics",
+            "action": "Simulate two-sample hypothesis testing in Python, calculating minimum detectable effect (MDE) and alpha/beta trade-offs."
+          },
+          {
+            "skill": "Advanced Feature Engineering & Imbalance",
+            "impact": "Medium Impact",
+            "category": "Modeling",
+            "action": "Implement SMOTE, Focal Loss, and Precision-Recall AUC curves for high-skew classification."
+          }
+        ],
+        "bridge_roadmap": "For Sclaria's Data Science Internship: Construct an end-to-end user behavioral experiment simulation notebook in Python & SQL with synthetic A/B test results and statistical significance testing.",
+        "interview_talk_track": "I bridge the gap between predictive modeling and business impact by designing controlled hypothesis tests and estimating counterfactual treatment effects beyond standard correlation."
+      },
+      "analysis_model": "openai/gpt-oss-20b",
+      "skill_match_rate": 0.2,
+      "multi_source_urls": {
+        "general_india": {
+          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Data+Science+Internship+Sclaria&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+          "Naukri": "https://www.naukri.com/data-science-internship-jobs-in-india?k=Data+Science+Internship+Sclaria",
+          "Indeed India": "https://in.indeed.com/jobs?q=Data+Science+Internship+Sclaria&l=India&fromage=1",
+          "Foundit": "https://www.foundit.in/srp/results?query=Data+Science+Internship+Sclaria&locations=India",
+          "Glassdoor": "https://www.glassdoor.co.in/Job/india-data-science-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
+          "Shine": "https://www.shine.com/job-search/data-science-internship-jobs-in-india",
+          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Data+Science+Internship+Sclaria"
+        },
+        "tech_startup": {
+          "Wellfound": "https://wellfound.com/jobs?role=Data+Science+Internship&location=India",
+          "Instahyre": "https://www.instahyre.com/jobs-search?search=Data+Science+Internship+Sclaria",
+          "Cutshort": "https://cutshort.io/jobs?query=Data+Science+Internship",
+          "Hirist": "https://www.hirist.tech/search?keyword=Data+Science+Internship&exp=0-2",
+          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Data+Science+Internship"
+        },
+        "internships_freshers": {
+          "Internshala": "https://internshala.com/internships/data-science-internship-internship/",
+          "Unstop": "https://unstop.com/internships?keyword=Data+Science+Internship",
+          "LetsIntern": "https://www.letsintern.com/internships/data-science-internship-internships",
+          "Apna": "https://apna.co/jobs?q=Data+Science+Internship"
+        },
+        "data_analytics": {
+          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Data+Science+Internship",
+          "Kaggle Jobs": "https://www.kaggle.com/jobs",
+          "AIM Jobs": "https://analyticsindiamag.com/careers/",
+          "Data Elixir": "https://dataelixir.com/jobs"
+        },
+        "remote_global": {
+          "RemoteOK": "https://remoteok.com/remote-data-science-internship-jobs",
+          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Data+Science+Internship",
+          "Remotive": "https://remotive.com/remote-jobs?search=Data+Science+Internship",
+          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Data+Science+Internship",
+          "Otta": "https://app.otta.com/jobs"
+        },
+        "direct_company_portal": "https://www.google.com/search?q=Sclaria+careers"
+      }
+    },
+    {
       "role_type": "software developer intern",
       "role_category": "ml engineering",
       "seniority": "intern",
@@ -1266,7 +1693,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "8",
       "posted_at": "2026-11-27T13:35:16Z",
       "posted_at_source": "published_at",
-      "hours_ago": 116.6334,
+      "hours_ago": 116.6802,
       "relative_time": "4 days ago",
       "url": "https://unstop.com/internships/1830198",
       "direct_job_url": "https://unstop.com/internships/1830198",
@@ -1356,23 +1783,140 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
         },
         "direct_company_portal": "https://www.google.com/search?q=Curavolv+careers"
       }
+    },
+    {
+      "role_type": "standardized",
+      "role_category": "Strategy / Programs",
+      "seniority": "intern",
+      "min_years_experience": 0,
+      "max_years_experience": null,
+      "required_skills": [
+        "excel"
+      ],
+      "nice_to_have": [],
+      "domain": "technology",
+      "analysis_method": "fallback",
+      "analysis_cached": false,
+      "experience_source": "publisher",
+      "title": "Business Operations & Marketing Internship",
+      "company": "Prompt Real Estate Rating and Information Centre Private Limited",
+      "location": "Noida",
+      "score": 0.989,
+      "tier": 6,
+      "category": "Strategy / Programs",
+      "priority": "Primary",
+      "badge": "6",
+      "posted_at": "2026-11-27T10:34:36Z",
+      "posted_at_source": "approved_date",
+      "hours_ago": 119.6913,
+      "relative_time": "4 days ago",
+      "url": "https://unstop.com/internships/business-operations-marketing-internship-prompt-real-estate-rating-and-information-centre-private-limited-1830816",
+      "direct_job_url": "https://unstop.com/internships/business-operations-marketing-internship-prompt-real-estate-rating-and-information-centre-private-limited-1830816",
+      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Business+Operations+%26+Marketing+Internship+Prompt+Real+Estate+Rating+and+Information+Centre+Private+Limited&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+      "naukri_url": "https://www.naukri.com/business-operations-marketing-internship-jobs-in-india",
+      "company_url": "https://unstop.com/internships/business-operations-marketing-internship-prompt-real-estate-rating-and-information-centre-private-limited-1830816",
+      "source_type": "Unstop",
+      "source_domain": "unstop.com",
+      "company_job_verified": false,
+      "job_publisher": null,
+      "location_unverified": false,
+      "is_fresher": true,
+      "is_internship": true,
+      "matched_skills": [
+        "excel"
+      ],
+      "missing_skills": [],
+      "description": "Business Operations & Marketing Internship at Prompt Real Estate Rating and Information Centre Private Limited. Prompt Real Estate Rating and Information Centre Private Limited is hiring for Business Operations & Marketing Interns Roles Coordinate with legal, research, and busine...",
+      "raw_description": "Business Operations & Marketing Internship at Prompt Real Estate Rating and Information Centre Private Limited. Prompt Real Estate Rating and Information Centre Private Limited is hiring for Business Operations & Marketing Interns Roles Coordinate with legal, research, and business teams to ensure smooth execution of daily activities Use AI tools to support research, content creation, documentation, and daily business tasks. Manage and maintain business data, records, and operational spreadsheets. Identify process gaps and suggest improvements to streamline daily operations Responsibility Track ongoing assignments, deadlines, and deliverables to maintain workflow efficiency. Draft professional emails, business communications, reports, and follow-ups Handle social media platforms and assist in creating engaging digital content. Assist with business research, documentation, and administrative activities Requirements MS Excel, Google Sheets, AI Tools, Email Drafting, Social Media Management, Content Creation, Research, Documentation, and Team Coordination. Fresher eligible (Unstop eligibility tag).",
+      "contact_email": null,
+      "outreach_dm": null,
+      "is_post": false,
+      "post_author": null,
+      "deadline": "2026-12-11T00:00:00+05:30",
+      "end_date": "2026-12-11T00:00:00+05:30",
+      "semantic_skill_gap": {
+        "method": "template",
+        "fit_percentage": "95% Core Match",
+        "gap_percentage": "5% Skill Gap",
+        "gaps": [
+          {
+            "skill": "3-Statement Financial & Unit Economics Modeling",
+            "impact": "High Impact",
+            "category": "Financial Analysis",
+            "action": "Build a dynamic Excel DCF / Unit Economics model tracking CAC, LTV, payback period, and contribution margin."
+          },
+          {
+            "skill": "Market Sizing & TAM Estimation (Top-Down/Bottom-Up)",
+            "impact": "Medium Impact",
+            "category": "Market Intelligence",
+            "action": "Calculate Total Addressable Market (TAM) for a new vertical with verifiable census and commerce benchmarks."
+          },
+          {
+            "skill": "Executive Board Deck & Memo Synthesis",
+            "impact": "High Impact",
+            "category": "Executive Communication",
+            "action": "Draft an executive 5-slide strategy proposal recommending a market expansion with risk mitigation scenarios."
+          }
+        ],
+        "bridge_roadmap": "For Prompt Real Estate Rating and Information Centre Private Limited's Business Operations & Marketing Internship: Create an end-to-end merchant growth unit economics model in Excel with automated sensitivity tables and a 5-slide strategy synthesis deck.",
+        "interview_talk_track": "I bridge data pipelines and executive decision-making by distilling complex transactional metrics into clear unit economics, sensitivity curves, and strategic board presentations."
+      },
+      "skill_match_rate": 1.0,
+      "multi_source_urls": {
+        "general_india": {
+          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Business+Operations+%26+Marketing+Internship+Prompt+Real+Estate+Rating+and+Information+Centre+Private+Limited&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+          "Naukri": "https://www.naukri.com/business-operations-marketing-internship-jobs-in-india?k=Business+Operations+%26+Marketing+Internship+Prompt+Real+Estate+Rating+and+Information+Centre+Private+Limited",
+          "Indeed India": "https://in.indeed.com/jobs?q=Business+Operations+%26+Marketing+Internship+Prompt+Real+Estate+Rating+and+Information+Centre+Private+Limited&l=India&fromage=1",
+          "Foundit": "https://www.foundit.in/srp/results?query=Business+Operations+%26+Marketing+Internship+Prompt+Real+Estate+Rating+and+Information+Centre+Private+Limited&locations=India",
+          "Glassdoor": "https://www.glassdoor.co.in/Job/india-business-operations-marketing-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
+          "Shine": "https://www.shine.com/job-search/business-operations-marketing-internship-jobs-in-india",
+          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Business+Operations+%26+Marketing+Internship+Prompt+Real+Estate+Rating+and+Information+Centre+Private+Limited"
+        },
+        "tech_startup": {
+          "Wellfound": "https://wellfound.com/jobs?role=Business+Operations+%26+Marketing+Internship&location=India",
+          "Instahyre": "https://www.instahyre.com/jobs-search?search=Business+Operations+%26+Marketing+Internship+Prompt+Real+Estate+Rating+and+Information+Centre+Private+Limited",
+          "Cutshort": "https://cutshort.io/jobs?query=Business+Operations+%26+Marketing+Internship",
+          "Hirist": "https://www.hirist.tech/search?keyword=Business+Operations+%26+Marketing+Internship&exp=0-2",
+          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Business+Operations+%26+Marketing+Internship"
+        },
+        "internships_freshers": {
+          "Internshala": "https://internshala.com/internships/business-operations-marketing-internship-internship/",
+          "Unstop": "https://unstop.com/internships?keyword=Business+Operations+%26+Marketing+Internship",
+          "LetsIntern": "https://www.letsintern.com/internships/business-operations-marketing-internship-internships",
+          "Apna": "https://apna.co/jobs?q=Business+Operations+%26+Marketing+Internship"
+        },
+        "data_analytics": {
+          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Business+Operations+%26+Marketing+Internship",
+          "Kaggle Jobs": "https://www.kaggle.com/jobs",
+          "AIM Jobs": "https://analyticsindiamag.com/careers/",
+          "Data Elixir": "https://dataelixir.com/jobs"
+        },
+        "remote_global": {
+          "RemoteOK": "https://remoteok.com/remote-business-operations-marketing-internship-jobs",
+          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Business+Operations+%26+Marketing+Internship",
+          "Remotive": "https://remotive.com/remote-jobs?search=Business+Operations+%26+Marketing+Internship",
+          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Business+Operations+%26+Marketing+Internship",
+          "Otta": "https://app.otta.com/jobs"
+        },
+        "direct_company_portal": "https://www.google.com/search?q=Prompt+Real+Estate+Rating+and+Information+Centre+Private+Limited+careers"
+      }
     }
   ],
   "stats": {
-    "total_jobs_evaluated": 6,
-    "primary_matches": 1,
+    "total_jobs_evaluated": 10,
+    "primary_matches": 5,
     "secondary_matches": 5,
     "adjacent_matches": 0,
-    "full_time_matches": 0,
-    "internship_matches": 6,
-    "last_sync": "2026-12-02T10:13:16Z"
+    "full_time_matches": 1,
+    "internship_matches": 9,
+    "last_sync": "2026-12-02T10:16:06Z"
   },
-  "total_jobs": 6,
-  "last_updated": "2026-12-02T10:13:16Z",
+  "total_jobs": 10,
+  "last_updated": "2026-12-02T10:16:06Z",
   "last_remotive_sync": "2026-12-02T09:32Z",
   "last_himalayas_sync": "2026-12-02T09:32Z",
   "last_adzuna_sync": "2026-12-02T09:32Z",
   "last_jsearch_sync": "2026-12-02T09:32Z",
   "last_linkedin_sync": "2026-12-02T09:32Z",
-  "last_unstop_sync": "2026-12-02T09:32Z"
+  "last_unstop_sync": "2026-12-02T10:15Z"
 };
