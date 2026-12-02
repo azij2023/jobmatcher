@@ -601,66 +601,74 @@ def fetch_live_jsearch_jobs() -> list:
     return live_jobs
 
 
-def fetch_live_himalayas_jobs(max_pages: int = 5) -> list:
-    """Fetch recent India-eligible remote jobs from Himalayas' public cursor API."""
+def fetch_live_himalayas_jobs(max_pages: int = 2) -> list:
+    """Search Himalayas' keyless API for remote roles open to India."""
+    from collectors.company_pages import is_relevant_role
+
     live_jobs = []
-    cursor = None
+    seen = set()
+    # The search API applies country and timezone eligibility; a blank
+    # locationRestrictions array means the role is open worldwide.
+    for query in ("data analyst", "data scientist", "business analyst", "machine learning"):
+        for page in range(1, max_pages + 1):
+            params = {"q": query, "country": "IN", "sort": "recent", "page": page,
+                      "ai_training": "hide"}
+            url = f"https://himalayas.app/jobs/api/search?{urllib.parse.urlencode(params)}"
+            try:
+                req = urllib.request.Request(url, headers=HEADERS)
+                with urllib.request.urlopen(req, timeout=15) as response:
+                    data = json.loads(response.read().decode("utf-8", errors="ignore"))
+            except Exception as error:
+                print(f"[LiveCollector] Himalayas notice: {error}")
+                break
 
-    for _ in range(max_pages):
-        params = {"limit": 100}
-        if cursor:
-            params["cursor"] = cursor
-        url = f"https://himalayas.app/jobs/api?{urllib.parse.urlencode(params)}"
+            items = data.get("jobs") or []
+            for job in items:
+                guid = job.get("guid") or job.get("applicationLink")
+                if not guid or guid in seen:
+                    continue
+                seen.add(guid)
+                title = (job.get("title") or "").strip()
+                restrictions = job.get("locationRestrictions") or []
+                location = ", ".join(restrictions) if restrictions else "Worldwide"
+                seniority = " ".join(job.get("seniority") or [])
+                description = re.sub(r"<[^<]+?>", " ", job.get("description") or "")
+                description = html_lib.unescape(description)
+                job_url = job.get("applicationLink") or ""
+                published_at = _epoch_to_iso(job.get("pubDate"))
+                expires_at = _epoch_to_iso(job.get("expiryDate"))
+                if (
+                    not title
+                    or not job_url
+                    or not is_relevant_role(title)
+                    or not _is_entry_level_listing(title, seniority, description)
+                ):
+                    continue
 
-        try:
-            req = urllib.request.Request(url, headers=HEADERS)
-            with urllib.request.urlopen(req, timeout=15) as response:
-                data = json.loads(response.read().decode("utf-8", errors="ignore"))
-        except Exception as error:
-            print(f"[LiveCollector] Himalayas notice: {error}")
-            break
+                freshness = get_publication_freshness(published_at, None)
+                if freshness is None:
+                    continue
+                if expires_at and parse_published_datetime(expires_at) <= datetime.datetime.now(datetime.timezone.utc):
+                    continue
 
-        for job in data.get("jobs", []):
-            title = (job.get("title") or "").strip()
-            restrictions = job.get("locationRestrictions") or []
-            location = ", ".join(restrictions)
-            seniority = " ".join(job.get("seniority") or [])
-            description = re.sub(r"<[^<]+?>", " ", job.get("description") or "")
-            description = html_lib.unescape(description)
-            job_url = job.get("applicationLink") or ""
-            published_at = _epoch_to_iso(job.get("pubDate"))
-            if (
-                not title
-                or not job_url
-                or not location
-                or not is_india_or_worldwide_remote(location)
-                or not _is_entry_level_listing(title, seniority, description)
-            ):
-                continue
-
-            freshness = get_publication_freshness(published_at, None)
-            if freshness is None:
-                continue
-
-            company = job.get("companyName") or "Tech Company"
-            live_jobs.append({
-                "title": title,
-                "company": company,
-                "location": get_remote_location_label(location),
-                "url": job_url,
-                "direct_job_url": job_url,
-                **freshness,
-                "source_type": "Himalayas",
-                "source_domain": "himalayas.app",
-                "seniority": _normalize_seniority(seniority),
-                "raw_description": f"{title} at {company}. {description[:1000]}",
-                "is_remote": True,
-                "is_post": False
-            })
-
-        cursor = data.get("nextCursor")
-        if not cursor:
-            break
+                company = job.get("companyName") or "Tech Company"
+                live_jobs.append({
+                    "title": title,
+                    "company": company,
+                    "location": get_remote_location_label(location),
+                    "url": job_url,
+                    "direct_job_url": job_url,
+                    **freshness,
+                    "posted_at_source": "updated_at",
+                    "source_type": "Himalayas",
+                    "source_domain": "himalayas.app",
+                    "seniority": _normalize_seniority(seniority),
+                    "raw_description": f"{title} at {company}. {description[:1000]}",
+                    "is_remote": True,
+                    "is_post": False
+                })
+            if not items:
+                break
 
     return live_jobs
 
@@ -792,12 +800,7 @@ def fetch_live_remotive_jobs() -> list:
                         now,
                     )
                     if freshness is None:
-                        freshness = {
-                            "posted_at": now.isoformat(timespec="seconds").replace("+00:00", "Z"),
-                            "hours_ago": 2.0,
-                            "relative_time": "2 hours ago",
-                            "posted_at_source": "published_at",
-                        }
+                        continue
                     clean_desc = re.sub(r'<[^<]+?>', ' ', j.get("description", ""))[:300]
 
                     live_jobs.append({
@@ -1084,8 +1087,15 @@ def collect_and_score_all_live_jobs(
         ("Himalayas", raw_himalayas, include_himalayas), ("Adzuna", raw_adzuna, include_adzuna),
         ("JSearch", raw_jsearch, include_jsearch),
     )
+    def source_summary(name, items, due):
+        if name == "Adzuna" and not (os.getenv("ADZUNA_APP_ID") and os.getenv("ADZUNA_APP_KEY")):
+            return "Adzuna=disabled (no credentials)"
+        if name == "JSearch" and not os.getenv("RAPIDAPI_KEY"):
+            return "JSearch=disabled (no credentials)"
+        return f"{name}={len(items) if due else 'skipped (cooldown)'}"
+
     print("[LiveCollector] Source results: " + ", ".join(
-        f"{name}={len(items) if due else 'skipped (cooldown)'}" for name, items, due in source_status
+        source_summary(name, items, due) for name, items, due in source_status
     ))
 
     source_counts = Counter(job["source_type"] for job in all_raw)
