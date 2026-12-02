@@ -245,7 +245,9 @@ def fetch_live_linkedin_jobs(max_queries: int = 3) -> list:
     except ImportError:
         return []
 
-    queries = select_queries_for_window([
+    priority_queries = ["data analyst intern India"] if max_queries > 0 else []
+    rotating_limit = max(0, max_queries - len(priority_queries))
+    available_queries = [
         "data analyst India",
         "data scientist India",
         "analytics India",
@@ -261,7 +263,6 @@ def fetch_live_linkedin_jobs(max_queries: int = 3) -> list:
         "machine learning intern",
         "applied scientist intern",
         "data science intern",
-        "data analyst intern",
         "ai intern",
         "applied scientist India",
         "decision scientist India",
@@ -279,7 +280,9 @@ def fetch_live_linkedin_jobs(max_queries: int = 3) -> list:
         "forecasting analyst India",
         "time series analyst India",
         "demand planning analyst India",
-    ], max_queries, 1)
+    ]
+    rotating_queries = select_queries_for_window(available_queries, rotating_limit, 1) if rotating_limit else []
+    queries = priority_queries + rotating_queries
 
     rate_limited = threading.Event()
 
