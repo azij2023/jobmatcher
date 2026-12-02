@@ -678,6 +678,136 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
   },
   "jobs": [
     {
+      "role_type": "financial analyst",
+      "role_category": "Other",
+      "seniority": "fresher",
+      "min_years_experience": 0,
+      "max_years_experience": null,
+      "required_skills": [
+        "analytical_skills",
+        "numerical_reasoning",
+        "attention_to_detail",
+        "spreadsheet_proficiency",
+        "presentation_skills",
+        "communication_skills",
+        "work_management"
+      ],
+      "nice_to_have": [],
+      "domain": "finance",
+      "analysis_method": "llm",
+      "analysis_cached": false,
+      "experience_source": "publisher",
+      "title": "Financial Analyst",
+      "company": "Neelam Enterprise",
+      "location": "Vadodara",
+      "score": 0.617,
+      "tier": 3,
+      "category": "Decision Science",
+      "priority": "Primary",
+      "badge": "🥉",
+      "posted_at": "2026-12-02T10:49:57Z",
+      "posted_at_source": "approved_date",
+      "hours_ago": 3.0833,
+      "relative_time": "3 hours ago",
+      "url": "https://unstop.com/jobs/financial-analyst-neelam-enterprise-1839987",
+      "direct_job_url": "https://unstop.com/jobs/financial-analyst-neelam-enterprise-1839987",
+      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Financial+Analyst+Neelam+Enterprise&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+      "naukri_url": "https://www.naukri.com/financial-analyst-jobs-in-india",
+      "company_url": "https://unstop.com/jobs/financial-analyst-neelam-enterprise-1839987",
+      "source_type": "Unstop",
+      "source_domain": "unstop.com",
+      "company_job_verified": false,
+      "job_publisher": null,
+      "location_unverified": false,
+      "is_fresher": true,
+      "is_internship": false,
+      "matched_skills": [],
+      "missing_skills": [
+        "analytical_skills",
+        "numerical_reasoning",
+        "attention_to_detail",
+        "spreadsheet_proficiency",
+        "presentation_skills",
+        "communication_skills",
+        "work_management"
+      ],
+      "description": "Financial Analyst at Neelam Enterprise. Neelam Enterprise is hiring for Financial Analyst About the Company: Neelam Enterprise is seeking a financial analyst to support thoughtful, data-informed financial decisions. The role offers an opportunity to work with financial informatio...",
+      "raw_description": "Financial Analyst at Neelam Enterprise. Neelam Enterprise is hiring for Financial Analyst About the Company: Neelam Enterprise is seeking a financial analyst to support thoughtful, data-informed financial decisions. The role offers an opportunity to work with financial information, contribute to clear reporting, and help stakeholders understand business performance. Responsibilities: Review financial data and assist with periodic reporting, forecasts, and budget tracking. Analyze trends, variances, and key performance indicators, summarizing findings for relevant stakeholders. Prepare and maintain spreadsheets, financial models, and supporting documentation with attention to accuracy. Collaborate with internal teams to gather information and improve the clarity and reliability of financial insights. Support analysis of business performance and communicate conclusions in a concise, structured manner. Requirements: Experience requirement was not specified for this position. Applicants must be graduates in Commerce, with a B.Com qualification and Commerce specialization. Strong analytical skills, sound numerical reasoning, and careful attention to detail. Comfort working with spreadsheets and presenting information in a clear, organized format. Professional communication skills and the ability to manage assigned work responsibly. Interest in financial analysis and business reporting in the finance industry. This is a full-time, in-office role based in Vadodara, with a five-day workweek aligned to US shift hours. Saturdays and Sundays are weekly days off. Fresher eligible (Unstop eligibility tag).",
+      "contact_email": null,
+      "outreach_dm": null,
+      "is_post": false,
+      "post_author": null,
+      "deadline": "2026-12-16T00:00:00+05:30",
+      "end_date": "2026-12-16T00:00:00+05:30",
+      "semantic_skill_gap": {
+        "method": "template",
+        "fit_percentage": "95% Core Match",
+        "gap_percentage": "5% Skill Gap",
+        "gaps": [
+          {
+            "skill": "Bayesian Modeling & Uncertainty Estimation",
+            "impact": "High Impact",
+            "category": "Statistical Science",
+            "action": "Build a hierarchical Bayesian model in PyMC or Stan to estimate risk parameters with credible intervals."
+          },
+          {
+            "skill": "Multi-Armed Bandits & Dynamic Pricing",
+            "impact": "High Impact",
+            "category": "Decision Optimization",
+            "action": "Simulate Thompson Sampling vs Epsilon-Greedy allocation for conversion optimization in Python."
+          },
+          {
+            "skill": "Quasi-Experimentation & Synthetic Controls",
+            "impact": "Medium Impact",
+            "category": "Analytics",
+            "action": "Conduct an observational policy study using propensity score matching and regression discontinuity."
+          }
+        ],
+        "bridge_roadmap": "For Neelam Enterprise's Financial Analyst: Develop a decision-support dashboard evaluating trade-offs between false-positive risk and user retention with simulated ROI metrics.",
+        "interview_talk_track": "I focus on actionable decision analysis under uncertainty, using statistical hypothesis testing and trade-off matrices to translate raw numbers into executive recommendations."
+      },
+      "analysis_model": "openai/gpt-oss-20b",
+      "skill_match_rate": 0.0,
+      "multi_source_urls": {
+        "general_india": {
+          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Financial+Analyst+Neelam+Enterprise&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+          "Naukri": "https://www.naukri.com/financial-analyst-jobs-in-india?k=Financial+Analyst+Neelam+Enterprise",
+          "Indeed India": "https://in.indeed.com/jobs?q=Financial+Analyst+Neelam+Enterprise&l=India&fromage=1",
+          "Foundit": "https://www.foundit.in/srp/results?query=Financial+Analyst+Neelam+Enterprise&locations=India",
+          "Glassdoor": "https://www.glassdoor.co.in/Job/india-financial-analyst-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
+          "Shine": "https://www.shine.com/job-search/financial-analyst-jobs-in-india",
+          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Financial+Analyst+Neelam+Enterprise"
+        },
+        "tech_startup": {
+          "Wellfound": "https://wellfound.com/jobs?role=Financial+Analyst&location=India",
+          "Instahyre": "https://www.instahyre.com/jobs-search?search=Financial+Analyst+Neelam+Enterprise",
+          "Cutshort": "https://cutshort.io/jobs?query=Financial+Analyst",
+          "Hirist": "https://www.hirist.tech/search?keyword=Financial+Analyst&exp=0-2",
+          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Financial+Analyst"
+        },
+        "internships_freshers": {
+          "Internshala": "https://internshala.com/internships/financial-analyst-internship/",
+          "Unstop": "https://unstop.com/internships?keyword=Financial+Analyst",
+          "LetsIntern": "https://www.letsintern.com/internships/financial-analyst-internships",
+          "Apna": "https://apna.co/jobs?q=Financial+Analyst"
+        },
+        "data_analytics": {
+          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Financial+Analyst",
+          "Kaggle Jobs": "https://www.kaggle.com/jobs",
+          "AIM Jobs": "https://analyticsindiamag.com/careers/",
+          "Data Elixir": "https://dataelixir.com/jobs"
+        },
+        "remote_global": {
+          "RemoteOK": "https://remoteok.com/remote-financial-analyst-jobs",
+          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Financial+Analyst",
+          "Remotive": "https://remotive.com/remote-jobs?search=Financial+Analyst",
+          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Financial+Analyst",
+          "Otta": "https://app.otta.com/jobs"
+        },
+        "direct_company_portal": "https://www.google.com/search?q=Neelam+Enterprise+careers"
+      }
+    },
+    {
       "role_type": "AI Engineer Internship",
       "role_category": "ML Engineering",
       "seniority": "intern",
@@ -715,7 +845,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       ],
       "analysis_method": "llm",
       "analysis_model": "openai/gpt-oss-20b",
-      "analysis_cached": false,
+      "analysis_cached": true,
       "title": "AI Engineer Internship",
       "company": "Dhamma Labs",
       "location": "Remote (verify location eligibility)",
@@ -726,7 +856,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "8",
       "posted_at": "2026-12-01T08:28:45Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 26.5577,
+      "hours_ago": 29.4366,
       "relative_time": "1 days ago",
       "url": "https://unstop.com/internships/ai-engineer-internship-dhamma-labs-1830880",
       "direct_job_url": "https://unstop.com/internships/ai-engineer-internship-dhamma-labs-1830880",
@@ -765,9 +895,21 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "end_date": "2026-12-11T00:00:00+05:30",
       "semantic_skill_gap": {
         "method": "template",
-        "fit_percentage": "90% Core Match",
-        "gap_percentage": "10% Skill Gap",
+        "fit_percentage": "70% Core Match",
+        "gap_percentage": "30% Skill Gap",
         "gaps": [
+          {
+            "skill": "FastAPI REST Serving & Latency Optimization",
+            "impact": "High Impact",
+            "category": "Model Serving",
+            "action": "Wrap a scikit-learn or ONNX model in an async FastAPI service with request validation & batching."
+          },
+          {
+            "skill": "Docker Containerization & Multi-Stage Builds",
+            "impact": "High Impact",
+            "category": "DevOps / Packaging",
+            "action": "Write an optimized Dockerfile with minimal image size and non-root security principles."
+          },
           {
             "skill": "Model Registry & Drift Monitoring (MLflow / Evidently)",
             "impact": "Medium Impact",
@@ -820,6 +962,264 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "experience_source": "publisher"
     },
     {
+      "role_type": "customer_operations_analyst",
+      "role_category": "Other",
+      "seniority": "junior",
+      "min_years_experience": 0,
+      "max_years_experience": null,
+      "required_skills": [
+        "english_communication",
+        "multitasking",
+        "time_management",
+        "problem_solving",
+        "basic_computer_knowledge"
+      ],
+      "nice_to_have": [
+        "crm_systems_familiarity"
+      ],
+      "domain": "customer_service",
+      "analysis_method": "llm",
+      "analysis_cached": false,
+      "experience_source": "publisher",
+      "title": "Customer Operations Analyst",
+      "company": "eClerx",
+      "location": "Chandigarh",
+      "score": 0.764,
+      "tier": 6,
+      "category": "Strategy / Programs",
+      "priority": "Primary",
+      "badge": "6",
+      "posted_at": "2026-12-01T04:46:04Z",
+      "posted_at_source": "approved_date",
+      "hours_ago": 33.148,
+      "relative_time": "1 days ago",
+      "url": "https://unstop.com/jobs/customer-operations-analyst-eclerx-1836664",
+      "direct_job_url": "https://unstop.com/jobs/customer-operations-analyst-eclerx-1836664",
+      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Customer+Operations+Analyst+eClerx&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+      "naukri_url": "https://www.naukri.com/customer-operations-analyst-jobs-in-india",
+      "company_url": "https://unstop.com/jobs/customer-operations-analyst-eclerx-1836664",
+      "source_type": "Unstop",
+      "source_domain": "unstop.com",
+      "company_job_verified": false,
+      "job_publisher": null,
+      "location_unverified": false,
+      "is_fresher": true,
+      "is_internship": false,
+      "matched_skills": [
+        "time_management",
+        "problem_solving"
+      ],
+      "missing_skills": [
+        "english_communication",
+        "multitasking",
+        "basic_computer_knowledge"
+      ],
+      "description": "Customer Operations Analyst at eClerx. eClerx is hiring for Customer Operations Analyst About the Company: eClerx is seeking customer-focused professionals to support its US process team in Chandigarh. This customer service role offers an opportunity to build expertise in custome...",
+      "raw_description": "Customer Operations Analyst at eClerx. eClerx is hiring for Customer Operations Analyst About the Company: eClerx is seeking customer-focused professionals to support its US process team in Chandigarh. This customer service role offers an opportunity to build expertise in customer interactions while working in an office-based environment. The position is in the customer service industry and offers annual CTC of ₹3,00,000. Responsibilities: Handle incoming customer calls with professionalism and courtesy, listening carefully to understand each customer's needs. Provide clear and accurate information about products and services, and respond to concerns with empathy and practical problem-solving. Maintain complete records of customer conversations and inquiries, while keeping knowledge of company offerings and service practices current. Work effectively across rotational shifts, including evenings, weekends, and holidays, while balancing multiple tasks and maintaining service quality. Requirements: Strong spoken and written English communication skills, along with sound multitasking, time-management, and problem-solving abilities. Basic computer knowledge is required; familiarity with CRM systems is preferred. Freshers and experienced candidates are welcome. A bachelor's degree in any discipline is preferred. Candidates must be comfortable working from the office in Chandigarh and following a rotational shift schedule. Fresher eligible (Unstop eligibility tag).",
+      "contact_email": null,
+      "outreach_dm": null,
+      "is_post": false,
+      "post_author": null,
+      "deadline": "2026-12-14T00:00:00+05:30",
+      "end_date": "2026-12-14T00:00:00+05:30",
+      "semantic_skill_gap": {
+        "method": "template",
+        "fit_percentage": "95% Core Match",
+        "gap_percentage": "5% Skill Gap",
+        "gaps": [
+          {
+            "skill": "3-Statement Financial & Unit Economics Modeling",
+            "impact": "High Impact",
+            "category": "Financial Analysis",
+            "action": "Build a dynamic Excel DCF / Unit Economics model tracking CAC, LTV, payback period, and contribution margin."
+          },
+          {
+            "skill": "Market Sizing & TAM Estimation (Top-Down/Bottom-Up)",
+            "impact": "Medium Impact",
+            "category": "Market Intelligence",
+            "action": "Calculate Total Addressable Market (TAM) for a new vertical with verifiable census and commerce benchmarks."
+          },
+          {
+            "skill": "Executive Board Deck & Memo Synthesis",
+            "impact": "High Impact",
+            "category": "Executive Communication",
+            "action": "Draft an executive 5-slide strategy proposal recommending a market expansion with risk mitigation scenarios."
+          }
+        ],
+        "bridge_roadmap": "For eClerx's Customer Operations Analyst: Create an end-to-end merchant growth unit economics model in Excel with automated sensitivity tables and a 5-slide strategy synthesis deck.",
+        "interview_talk_track": "I bridge data pipelines and executive decision-making by distilling complex transactional metrics into clear unit economics, sensitivity curves, and strategic board presentations."
+      },
+      "analysis_model": "openai/gpt-oss-20b",
+      "skill_match_rate": 0.4,
+      "multi_source_urls": {
+        "general_india": {
+          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Customer+Operations+Analyst+eClerx&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+          "Naukri": "https://www.naukri.com/customer-operations-analyst-jobs-in-india?k=Customer+Operations+Analyst+eClerx",
+          "Indeed India": "https://in.indeed.com/jobs?q=Customer+Operations+Analyst+eClerx&l=India&fromage=1",
+          "Foundit": "https://www.foundit.in/srp/results?query=Customer+Operations+Analyst+eClerx&locations=India",
+          "Glassdoor": "https://www.glassdoor.co.in/Job/india-customer-operations-analyst-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
+          "Shine": "https://www.shine.com/job-search/customer-operations-analyst-jobs-in-india",
+          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Customer+Operations+Analyst+eClerx"
+        },
+        "tech_startup": {
+          "Wellfound": "https://wellfound.com/jobs?role=Customer+Operations+Analyst&location=India",
+          "Instahyre": "https://www.instahyre.com/jobs-search?search=Customer+Operations+Analyst+eClerx",
+          "Cutshort": "https://cutshort.io/jobs?query=Customer+Operations+Analyst",
+          "Hirist": "https://www.hirist.tech/search?keyword=Customer+Operations+Analyst&exp=0-2",
+          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Customer+Operations+Analyst"
+        },
+        "internships_freshers": {
+          "Internshala": "https://internshala.com/internships/customer-operations-analyst-internship/",
+          "Unstop": "https://unstop.com/internships?keyword=Customer+Operations+Analyst",
+          "LetsIntern": "https://www.letsintern.com/internships/customer-operations-analyst-internships",
+          "Apna": "https://apna.co/jobs?q=Customer+Operations+Analyst"
+        },
+        "data_analytics": {
+          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Customer+Operations+Analyst",
+          "Kaggle Jobs": "https://www.kaggle.com/jobs",
+          "AIM Jobs": "https://analyticsindiamag.com/careers/",
+          "Data Elixir": "https://dataelixir.com/jobs"
+        },
+        "remote_global": {
+          "RemoteOK": "https://remoteok.com/remote-customer-operations-analyst-jobs",
+          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Customer+Operations+Analyst",
+          "Remotive": "https://remotive.com/remote-jobs?search=Customer+Operations+Analyst",
+          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Customer+Operations+Analyst",
+          "Otta": "https://app.otta.com/jobs"
+        },
+        "direct_company_portal": "https://www.google.com/search?q=eClerx+careers"
+      }
+    },
+    {
+      "role_type": "customer_operations_analyst",
+      "role_category": "other",
+      "seniority": "junior",
+      "min_years_experience": 0,
+      "max_years_experience": null,
+      "required_skills": [
+        "english_communication",
+        "multitasking",
+        "time_management",
+        "problem_solving",
+        "basic_computer_knowledge"
+      ],
+      "nice_to_have": [
+        "crm_systems"
+      ],
+      "domain": "customer_experience",
+      "analysis_method": "llm",
+      "analysis_cached": false,
+      "experience_source": "publisher",
+      "title": "Customer Operations Analyst",
+      "company": "Eclerx services limited",
+      "location": "Chandigarh",
+      "score": 0.764,
+      "tier": 6,
+      "category": "Strategy / Programs",
+      "priority": "Primary",
+      "badge": "6",
+      "posted_at": "2026-12-01T04:33:04Z",
+      "posted_at_source": "approved_date",
+      "hours_ago": 33.3647,
+      "relative_time": "1 days ago",
+      "url": "https://unstop.com/jobs/customer-operations-analyst-eclerx-services-limited-1836672",
+      "direct_job_url": "https://unstop.com/jobs/customer-operations-analyst-eclerx-services-limited-1836672",
+      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Customer+Operations+Analyst+Eclerx+services+limited&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+      "naukri_url": "https://www.naukri.com/customer-operations-analyst-jobs-in-india",
+      "company_url": "https://unstop.com/jobs/customer-operations-analyst-eclerx-services-limited-1836672",
+      "source_type": "Unstop",
+      "source_domain": "unstop.com",
+      "company_job_verified": false,
+      "job_publisher": null,
+      "location_unverified": false,
+      "is_fresher": true,
+      "is_internship": false,
+      "matched_skills": [
+        "time_management",
+        "problem_solving"
+      ],
+      "missing_skills": [
+        "english_communication",
+        "multitasking",
+        "basic_computer_knowledge"
+      ],
+      "description": "Customer Operations Analyst at Eclerx services limited. Eclerx Services Limited is hiring for Customer Operations Analyst About the Company: Eclerx services limited provides customer experience and business process services. The organization is seeking a customer-focused customer...",
+      "raw_description": "Customer Operations Analyst at Eclerx services limited. Eclerx Services Limited is hiring for Customer Operations Analyst About the Company: Eclerx services limited provides customer experience and business process services. The organization is seeking a customer-focused customer operations analyst to support its US process team in Chandigarh. This opportunity is suited to candidates interested in customer service and professional communication. Responsibilities: Handle incoming customer calls courteously and understand needs through active listening and relevant questions. Share accurate information about products and services, address concerns with empathy, and resolve issues effectively. Maintain clear records of customer interactions and inquiries, and stay informed about products, services, and industry practices. Work rotational shifts, including evenings, weekends, and holidays, while maintaining service quality. Requirements: Excellent spoken and written English communication, with strong multitasking, time-management, and problem-solving abilities. Freshers and experienced candidates are welcome. A bachelor's degree in any discipline is preferred. Basic computer knowledge is expected; familiarity with CRM systems is preferred. Candidates should be comfortable working from the Chandigarh office. The role is in customer experience and business process services. Compensation & Benefits: Annual compensation is ₹3,00,000. Benefits include company transport and medical insurance, along with other rewards and allowances described for the role. Fresher eligible (Unstop eligibility tag).",
+      "contact_email": null,
+      "outreach_dm": null,
+      "is_post": false,
+      "post_author": null,
+      "deadline": "2026-12-14T00:00:00+05:30",
+      "end_date": "2026-12-14T00:00:00+05:30",
+      "semantic_skill_gap": {
+        "method": "template",
+        "fit_percentage": "95% Core Match",
+        "gap_percentage": "5% Skill Gap",
+        "gaps": [
+          {
+            "skill": "3-Statement Financial & Unit Economics Modeling",
+            "impact": "High Impact",
+            "category": "Financial Analysis",
+            "action": "Build a dynamic Excel DCF / Unit Economics model tracking CAC, LTV, payback period, and contribution margin."
+          },
+          {
+            "skill": "Market Sizing & TAM Estimation (Top-Down/Bottom-Up)",
+            "impact": "Medium Impact",
+            "category": "Market Intelligence",
+            "action": "Calculate Total Addressable Market (TAM) for a new vertical with verifiable census and commerce benchmarks."
+          },
+          {
+            "skill": "Executive Board Deck & Memo Synthesis",
+            "impact": "High Impact",
+            "category": "Executive Communication",
+            "action": "Draft an executive 5-slide strategy proposal recommending a market expansion with risk mitigation scenarios."
+          }
+        ],
+        "bridge_roadmap": "For Eclerx services limited's Customer Operations Analyst: Create an end-to-end merchant growth unit economics model in Excel with automated sensitivity tables and a 5-slide strategy synthesis deck.",
+        "interview_talk_track": "I bridge data pipelines and executive decision-making by distilling complex transactional metrics into clear unit economics, sensitivity curves, and strategic board presentations."
+      },
+      "analysis_model": "openai/gpt-oss-20b",
+      "skill_match_rate": 0.4,
+      "multi_source_urls": {
+        "general_india": {
+          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Customer+Operations+Analyst+Eclerx+services+limited&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+          "Naukri": "https://www.naukri.com/customer-operations-analyst-jobs-in-india?k=Customer+Operations+Analyst+Eclerx+services+limited",
+          "Indeed India": "https://in.indeed.com/jobs?q=Customer+Operations+Analyst+Eclerx+services+limited&l=India&fromage=1",
+          "Foundit": "https://www.foundit.in/srp/results?query=Customer+Operations+Analyst+Eclerx+services+limited&locations=India",
+          "Glassdoor": "https://www.glassdoor.co.in/Job/india-customer-operations-analyst-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
+          "Shine": "https://www.shine.com/job-search/customer-operations-analyst-jobs-in-india",
+          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Customer+Operations+Analyst+Eclerx+services+limited"
+        },
+        "tech_startup": {
+          "Wellfound": "https://wellfound.com/jobs?role=Customer+Operations+Analyst&location=India",
+          "Instahyre": "https://www.instahyre.com/jobs-search?search=Customer+Operations+Analyst+Eclerx+services+limited",
+          "Cutshort": "https://cutshort.io/jobs?query=Customer+Operations+Analyst",
+          "Hirist": "https://www.hirist.tech/search?keyword=Customer+Operations+Analyst&exp=0-2",
+          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Customer+Operations+Analyst"
+        },
+        "internships_freshers": {
+          "Internshala": "https://internshala.com/internships/customer-operations-analyst-internship/",
+          "Unstop": "https://unstop.com/internships?keyword=Customer+Operations+Analyst",
+          "LetsIntern": "https://www.letsintern.com/internships/customer-operations-analyst-internships",
+          "Apna": "https://apna.co/jobs?q=Customer+Operations+Analyst"
+        },
+        "data_analytics": {
+          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Customer+Operations+Analyst",
+          "Kaggle Jobs": "https://www.kaggle.com/jobs",
+          "AIM Jobs": "https://analyticsindiamag.com/careers/",
+          "Data Elixir": "https://dataelixir.com/jobs"
+        },
+        "remote_global": {
+          "RemoteOK": "https://remoteok.com/remote-customer-operations-analyst-jobs",
+          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Customer+Operations+Analyst",
+          "Remotive": "https://remotive.com/remote-jobs?search=Customer+Operations+Analyst",
+          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Customer+Operations+Analyst",
+          "Otta": "https://app.otta.com/jobs"
+        },
+        "direct_company_portal": "https://www.google.com/search?q=Eclerx+services+limited+careers"
+      }
+    },
+    {
       "role_type": "data_analytics_internship",
       "role_category": "Data Science",
       "seniority": "intern",
@@ -841,7 +1241,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-11-30T05:17:15Z",
       "posted_at_source": "published_at",
-      "hours_ago": 53.7494,
+      "hours_ago": 56.6283,
       "relative_time": "2 days ago",
       "url": "https://unstop.com/internships/1831065",
       "direct_job_url": "https://unstop.com/internships/1831065",
@@ -954,7 +1354,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "8",
       "posted_at": "2026-11-30T04:27:29Z",
       "posted_at_source": "published_at",
-      "hours_ago": 54.5789,
+      "hours_ago": 57.4577,
       "relative_time": "2 days ago",
       "url": "https://unstop.com/internships/1830808",
       "direct_job_url": "https://unstop.com/internships/1830808",
@@ -1087,7 +1487,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-11-29T10:39:24Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 72.3802,
+      "hours_ago": 75.2591,
       "relative_time": "3 days ago",
       "url": "https://unstop.com/jobs/data-analyst-stage-x-space-1834119",
       "direct_job_url": "https://unstop.com/jobs/data-analyst-stage-x-space-1834119",
@@ -1227,7 +1627,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "8",
       "posted_at": "2026-11-29T08:15:16Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 74.7825,
+      "hours_ago": 77.6613,
       "relative_time": "3 days ago",
       "url": "https://unstop.com/internships/student-mentor-help-desk-internship-ofpeople-foundation-1833646",
       "direct_job_url": "https://unstop.com/internships/student-mentor-help-desk-internship-ofpeople-foundation-1833646",
@@ -1345,7 +1745,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "8",
       "posted_at": "2026-11-28T10:37:51Z",
       "posted_at_source": "published_at",
-      "hours_ago": 96.4061,
+      "hours_ago": 99.2849,
       "relative_time": "4 days ago",
       "url": "https://unstop.com/internships/1830654",
       "direct_job_url": "https://unstop.com/internships/1830654",
@@ -1469,7 +1869,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-11-28T06:24:38Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 100.6264,
+      "hours_ago": 103.5052,
       "relative_time": "4 days ago",
       "url": "https://unstop.com/internships/data-science-internship-sclaria-1831938",
       "direct_job_url": "https://unstop.com/internships/data-science-internship-sclaria-1831938",
@@ -1572,136 +1972,23 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
         },
         "direct_company_portal": "https://www.google.com/search?q=Sclaria+careers"
       }
-    },
-    {
-      "role_type": "software developer intern",
-      "role_category": "ml engineering",
-      "seniority": "intern",
-      "domain": "technology",
-      "min_years_experience": 0,
-      "max_years_experience": null,
-      "required_skills": [],
-      "nice_to_have": [],
-      "analysis_method": "llm",
-      "analysis_model": "openai/gpt-oss-20b",
-      "analysis_cached": true,
-      "title": "Software Development and AI Engineering Internship",
-      "company": "Curavolv",
-      "location": "India",
-      "score": 0.848,
-      "tier": 8,
-      "category": "ML Engineering",
-      "priority": "Secondary",
-      "badge": "8",
-      "posted_at": "2026-11-27T13:35:16Z",
-      "posted_at_source": "published_at",
-      "hours_ago": 117.4491,
-      "relative_time": "4 days ago",
-      "url": "https://unstop.com/internships/1830198",
-      "direct_job_url": "https://unstop.com/internships/1830198",
-      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Software+Development+and+AI+Engineering+Internship+Curavolv&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-      "naukri_url": "https://www.naukri.com/software-development-and-ai-engineering-internship-jobs-in-india",
-      "company_url": "https://unstop.com/internships/1830198",
-      "source_type": "Unstop",
-      "source_domain": "unstop.com",
-      "company_job_verified": false,
-      "job_publisher": null,
-      "location_unverified": false,
-      "is_fresher": true,
-      "is_internship": true,
-      "matched_skills": [],
-      "missing_skills": [],
-      "description": "Software Development and AI Engineering Internship at Curavolv in India. Active hiring opportunity on Unstop (Deadline: 2026-12-11).",
-      "raw_description": "Software Development and AI Engineering Internship at Curavolv in India. Active hiring opportunity on Unstop (Deadline: 2026-12-11).",
-      "contact_email": null,
-      "outreach_dm": null,
-      "is_post": false,
-      "post_author": null,
-      "deadline": "2026-12-11T23:59:59+05:30",
-      "end_date": "2026-12-11T23:59:59+05:30",
-      "semantic_skill_gap": {
-        "method": "template",
-        "fit_percentage": "85% Core Match",
-        "gap_percentage": "15% Skill Gap",
-        "gaps": [
-          {
-            "skill": "FastAPI REST Serving & Latency Optimization",
-            "impact": "High Impact",
-            "category": "Model Serving",
-            "action": "Wrap a scikit-learn or ONNX model in an async FastAPI service with request validation & batching."
-          },
-          {
-            "skill": "Docker Containerization & Multi-Stage Builds",
-            "impact": "High Impact",
-            "category": "DevOps / Packaging",
-            "action": "Write an optimized Dockerfile with minimal image size and non-root security principles."
-          },
-          {
-            "skill": "Model Registry & Drift Monitoring (MLflow / Evidently)",
-            "impact": "Medium Impact",
-            "category": "MLOps",
-            "action": "Track model artifacts in MLflow and log data drift metrics on incoming inference batches."
-          }
-        ],
-        "bridge_roadmap": "For Curavolv's Software Development and AI Engineering Internship: Deploy a containerized model inference microservice on Render or AWS ECS with a health check endpoint, Swagger docs, and GitHub Actions CI/CD.",
-        "interview_talk_track": "I focus on the entire lifecycle of applied models, building production-ready FastAPI endpoints with Docker, automated schema validation, and health monitoring."
-      },
-      "skill_match_rate": 1.0,
-      "multi_source_urls": {
-        "general_india": {
-          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Software+Development+and+AI+Engineering+Internship+Curavolv&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-          "Naukri": "https://www.naukri.com/software-development-and-ai-engineering-internship-jobs-in-india?k=Software+Development+and+AI+Engineering+Internship+Curavolv",
-          "Indeed India": "https://in.indeed.com/jobs?q=Software+Development+and+AI+Engineering+Internship+Curavolv&l=India&fromage=1",
-          "Foundit": "https://www.foundit.in/srp/results?query=Software+Development+and+AI+Engineering+Internship+Curavolv&locations=India",
-          "Glassdoor": "https://www.glassdoor.co.in/Job/india-software-development-and-ai-engineering-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
-          "Shine": "https://www.shine.com/job-search/software-development-and-ai-engineering-internship-jobs-in-india",
-          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Software+Development+and+AI+Engineering+Internship+Curavolv"
-        },
-        "tech_startup": {
-          "Wellfound": "https://wellfound.com/jobs?role=Software+Development+and+AI+Engineering+Internship&location=India",
-          "Instahyre": "https://www.instahyre.com/jobs-search?search=Software+Development+and+AI+Engineering+Internship+Curavolv",
-          "Cutshort": "https://cutshort.io/jobs?query=Software+Development+and+AI+Engineering+Internship",
-          "Hirist": "https://www.hirist.tech/search?keyword=Software+Development+and+AI+Engineering+Internship&exp=0-2",
-          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Software+Development+and+AI+Engineering+Internship"
-        },
-        "internships_freshers": {
-          "Internshala": "https://internshala.com/internships/software-development-and-ai-engineering-internship-internship/",
-          "Unstop": "https://unstop.com/internships?keyword=Software+Development+and+AI+Engineering+Internship",
-          "LetsIntern": "https://www.letsintern.com/internships/software-development-and-ai-engineering-internship-internships",
-          "Apna": "https://apna.co/jobs?q=Software+Development+and+AI+Engineering+Internship"
-        },
-        "data_analytics": {
-          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Software+Development+and+AI+Engineering+Internship",
-          "Kaggle Jobs": "https://www.kaggle.com/jobs",
-          "AIM Jobs": "https://analyticsindiamag.com/careers/",
-          "Data Elixir": "https://dataelixir.com/jobs"
-        },
-        "remote_global": {
-          "RemoteOK": "https://remoteok.com/remote-software-development-and-ai-engineering-internship-jobs",
-          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Software+Development+and+AI+Engineering+Internship",
-          "Remotive": "https://remotive.com/remote-jobs?search=Software+Development+and+AI+Engineering+Internship",
-          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Software+Development+and+AI+Engineering+Internship",
-          "Otta": "https://app.otta.com/jobs"
-        },
-        "direct_company_portal": "https://www.google.com/search?q=Curavolv+careers"
-      }
     }
   ],
   "stats": {
-    "total_jobs_evaluated": 8,
-    "primary_matches": 3,
-    "secondary_matches": 5,
+    "total_jobs_evaluated": 10,
+    "primary_matches": 6,
+    "secondary_matches": 4,
     "adjacent_matches": 0,
-    "full_time_matches": 1,
-    "internship_matches": 7,
-    "last_sync": "2026-12-02T11:02:12Z"
+    "full_time_matches": 4,
+    "internship_matches": 6,
+    "last_sync": "2026-12-02T13:54:59Z"
   },
-  "total_jobs": 8,
-  "last_updated": "2026-12-02T11:02:12Z",
-  "last_remotive_sync": "2026-12-02T10:57Z",
-  "last_himalayas_sync": "2026-12-02T10:57Z",
+  "total_jobs": 10,
+  "last_updated": "2026-12-02T13:54:59Z",
+  "last_remotive_sync": "2026-12-02T13:53Z",
+  "last_himalayas_sync": "2026-12-02T13:53Z",
   "last_adzuna_sync": "2026-12-02T09:32Z",
   "last_jsearch_sync": "2026-12-02T09:32Z",
-  "last_linkedin_sync": "2026-12-02T10:57Z",
-  "last_unstop_sync": "2026-12-02T10:57Z"
+  "last_linkedin_sync": "2026-12-02T13:53Z",
+  "last_unstop_sync": "2026-12-02T13:53Z"
 };
