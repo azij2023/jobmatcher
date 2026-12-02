@@ -21,7 +21,7 @@ class LocationScoringTests(unittest.TestCase):
                 "location": location,
                 "seniority": "junior",
                 "hours_ago": 2,
-                "raw_description": "Entry-level role using Python and SQL.",
+                "raw_description": "Entry-level role using Python and SQL. 0 years experience required.",
                 "required_skills": [],
             },
             self.profile,
@@ -32,6 +32,11 @@ class LocationScoringTests(unittest.TestCase):
 
     def test_apac_remote_is_allowed(self):
         self.assertFalse(self.score_remote_job("Remote (APAC)")["rejected"])
+
+    def test_indian_cities_outside_preferred_list_are_allowed(self):
+        for city in ("Vadodara", "Chandigarh"):
+            with self.subTest(city=city):
+                self.assertFalse(self.score_remote_job(city)["rejected"])
 
     def test_country_restricted_remote_is_rejected(self):
         result = self.score_remote_job("Remote - United States only")
@@ -46,7 +51,7 @@ class LocationScoringTests(unittest.TestCase):
                 "location_unverified": True,
                 "seniority": "junior",
                 "hours_ago": 2,
-                "raw_description": "Entry-level role using Python and SQL.",
+                "raw_description": "Entry-level role using Python and SQL. 0 years experience required.",
                 "required_skills": [],
             },
             self.profile,
@@ -62,7 +67,7 @@ class LocationScoringTests(unittest.TestCase):
                 "location": "Bengaluru, India",
                 "seniority": "junior",
                 "hours_ago": 2,
-                "raw_description": "Entry-level job using SQL and Python.",
+                "raw_description": "Entry-level job using SQL and Python. 0 years experience required.",
                 "required_skills": [],
             },
             self.profile,

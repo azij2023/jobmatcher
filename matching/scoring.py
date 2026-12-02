@@ -311,6 +311,7 @@ def score_job(job: dict, profile: dict) -> dict:
         any(city in job_location for city in preferred_cities) or
         any(acc in job_location for acc in acceptable_locs) or
         "india" in job_location or
+        any(city in job_location for city in ("vadodara", "chandigarh")) or
         any(term in job_location for term in ("apac", "asia pacific", "asia-pacific"))
     )
     is_worldwide_remote = (

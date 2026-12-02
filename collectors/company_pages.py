@@ -159,7 +159,7 @@ def _make_job(company_info, title, location, url, description, published, time_s
     if not description or not meets_fresher_experience_rule(text):
         return None
     loc = (location or "").lower()
-    if not any(city in loc for city in ("india", "bengaluru", "bangalore", "mumbai", "delhi", "noida", "gurugram", "gurgaon", "hyderabad", "pune", "chennai", "kolkata", "ahmedabad", "kochi")):
+    if not any(city in loc for city in ("india", "bengaluru", "bangalore", "mumbai", "delhi", "noida", "gurugram", "gurgaon", "hyderabad", "pune", "chennai", "kolkata", "ahmedabad", "kochi", "vadodara", "chandigarh")):
         return None
     try:
         dt = datetime.datetime.fromisoformat(str(published).replace("Z", "+00:00"))
