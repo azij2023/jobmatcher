@@ -71,6 +71,21 @@ class EntryLevelConditionsTests(unittest.TestCase):
         }, PROFILE)
         self.assertFalse(result["rejected"], result)
 
+    def test_accepts_no_prior_professional_experience_in_linkedin_internship(self):
+        result = score_job({
+            "title": "Data Analyst Intern (Junior/Fresher)",
+            "company": "Inspot IT",
+            "location": "India",
+            "url": "https://in.linkedin.com/jobs/view/data-analyst-intern-123",
+            "seniority": "intern",
+            "analysis_method": "fallback",
+            "raw_description": (
+                "Data Analyst internship for freshers. "
+                "No prior professional experience is required. Learn SQL and Power BI."
+            ),
+        }, PROFILE)
+        self.assertFalse(result["rejected"], result)
+
     def test_rejects_fresher_label_without_explicit_zero_year_eligibility(self):
         result = score_job({
             "title": "Junior Data Scientist",

@@ -14,13 +14,13 @@ _EXPERIENCE_REQUIREMENT = re.compile(
 _FRESHER_SIGNAL = re.compile(
     r"\b(?:fresher|freshers|intern|internship|trainee|apprentice|apprenticeship|"
     r"campus|fresh\s+graduates?|new\s+grad(?:uate)?s?|graduate\s+trainee|entry[- _]level|early[- _]career)\b"
-    r"|\b(?:no|zero)\s+(?:prior\s+)?experience\b|\bzero\s+years?\b"
+    r"|\b(?:no|zero)\s+(?:(?:prior|previous|relevant|work|professional)\s+){0,3}experience\b|\bzero\s+years?\b"
     r"|\b0\s*(?:(?:-|–|to)\s*\d+\s*)?(?:years?|yrs?)\b",
     re.IGNORECASE,
 )
 
 _ZERO_EXPERIENCE_SIGNAL = re.compile(
-    r"\b(?:no|zero)\s+(?:prior\s+)?experience\b|\bzero\s+years?\b|"
+    r"\b(?:no|zero)\s+(?:(?:prior|previous|relevant|work|professional)\s+){0,3}experience\b|\bzero\s+years?\b|"
     r"\b0\s*(?:years?|yrs?)\b",
     re.IGNORECASE,
 )
