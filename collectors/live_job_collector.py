@@ -855,15 +855,10 @@ def fetch_live_unstop_jobs() -> list:
                         continue
 
                     # 3. Real publication timestamp check
-                    pub_str = item.get('updated_at') or item.get('approved_date')
+                    pub_str = item.get('approved_date') or item.get('updated_at')
                     freshness = get_publication_freshness(pub_str, None, now)
                     if not freshness:
-                        freshness = {
-                            "posted_at": now.isoformat(timespec="seconds").replace("+00:00", "Z"),
-                            "hours_ago": 12.0,
-                            "relative_time": "12 hours ago",
-                            "posted_at_source": "relative_time"
-                        }
+                        continue
                     elif freshness['hours_ago'] > 720.0:
                         # Exclude listings older than 30 days
                         continue
@@ -871,8 +866,35 @@ def fetch_live_unstop_jobs() -> list:
                     company = ((item.get('organisation') or {}).get('name') or "").strip()
                     if not company or company.lower() in ["tech company", "other organization not listed here", "unknown"]:
                         continue  # Must be an identified, verified company
-                    job_url = f"https://unstop.com/jobs/{job_id}" if opp_type == "jobs" else f"https://unstop.com/internships/{job_id}"
-                    loc = item.get('job_location') or item.get('location') or "India"
+                    job_url = item.get('seo_url') or (f"https://unstop.com/jobs/{job_id}" if opp_type == "jobs" else f"https://unstop.com/internships/{job_id}")
+                    if not job_url.startswith('https://unstop.com/'):
+                        continue
+                    detail = item.get('jobDetail') or {}
+                    timing = (detail.get('timing') or '').lower()
+                    if opp_type == 'jobs' and timing and timing not in {'full_time', 'full-time', 'full time'}:
+                        continue
+                    places = item.get('locations') or []
+                    cities = [place.get('city') for place in places if isinstance(place, dict) and place.get('city')]
+                    loc = ', '.join(dict.fromkeys(cities)) or ', '.join(detail.get('locations') or [])
+                    if not loc:
+                        loc = "Remote (verify location eligibility)" if detail.get('type') == 'wfh' else "Location not specified"
+                    source_description = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', html_lib.unescape(item.get('details') or ''))).strip()
+                    if not source_description:
+                        continue
+                    eligibility = item.get('filters') or []
+                    fresher_eligible = any(
+                        isinstance(entry, dict) and (entry.get('file_name') or '').lower() == 'fresher'
+                        for entry in eligibility
+                    )
+                    min_experience = detail.get('min_experience')
+                    max_experience = detail.get('max_experience')
+                    if not isinstance(min_experience, int) or min_experience < 0:
+                        min_experience = None
+                    if not isinstance(max_experience, int) or max_experience < 0:
+                        max_experience = None
+                    if fresher_eligible and min_experience is None:
+                        min_experience = 0
+                    experience_note = " Fresher eligible (Unstop eligibility tag)." if fresher_eligible else ""
 
                     unstop_jobs.append({
                         "title": title,
@@ -883,8 +905,14 @@ def fetch_live_unstop_jobs() -> list:
                         "source_type": "Unstop",
                         "source_domain": "unstop.com",
                         **freshness,
+                        "posted_at_source": "approved_date" if item.get('approved_date') else "updated_at",
                         "deadline": end_str,
-                        "raw_description": f"{title} at {company} in {loc}. Active hiring opportunity on Unstop (Deadline: {end_str[:10] if end_str else 'Open'}).",
+                        "raw_description": f"{title} at {company}. {source_description}{experience_note}",
+                        "min_years_experience": min_experience,
+                        "max_years_experience": max_experience,
+                        "experience_source": "publisher" if fresher_eligible or min_experience is not None or max_experience is not None else None,
+                        "location_unverified": loc.startswith("Remote (verify") or loc == "Location not specified",
+                        "is_internship": opp_type == "internships",
                         "is_post": False
                     })
         except Exception as e:
@@ -1038,6 +1066,17 @@ def collect_and_score_all_live_jobs(
     raw_jsearch = fetch_live_jsearch_jobs() if include_jsearch else []
     all_raw = raw_company + raw_unstop + raw_linkedin + raw_multi_channel + raw_remotive + raw_jobicy + raw_himalayas + raw_adzuna + raw_jsearch
 
+    source_status = (
+        ("Company portals", raw_company), ("Unstop", raw_unstop),
+        ("LinkedIn", raw_linkedin), ("RemoteOK", raw_multi_channel),
+        ("Remotive", raw_remotive), ("Jobicy", raw_jobicy),
+        ("Himalayas", raw_himalayas), ("Adzuna", raw_adzuna),
+        ("JSearch", raw_jsearch),
+    )
+    print("[LiveCollector] Source results: " + ", ".join(
+        f"{name}={len(items)}" for name, items in source_status
+    ))
+
     source_counts = Counter(job["source_type"] for job in all_raw)
     print(
         f"[LiveCollector] Retrieved {len(all_raw)} candidates from "
@@ -1092,6 +1131,9 @@ def collect_and_score_all_live_jobs(
             "hours_ago": hours_ago,
             "url": raw["url"],
             "location_unverified": raw.get("location_unverified", False),
+            "experience_source": raw.get("experience_source"),
+            "min_years_experience": raw.get("min_years_experience") if raw.get("min_years_experience") is not None else extracted.get("min_years_experience"),
+            "max_years_experience": raw.get("max_years_experience") if raw.get("max_years_experience") is not None else extracted.get("max_years_experience"),
         }, profile)
 
         if scored.get("rejected"):
@@ -1113,6 +1155,9 @@ def collect_and_score_all_live_jobs(
 
         job_entry = {
             **extracted,
+            "experience_source": raw.get("experience_source"),
+            "min_years_experience": raw.get("min_years_experience") if raw.get("min_years_experience") is not None else extracted.get("min_years_experience"),
+            "max_years_experience": raw.get("max_years_experience") if raw.get("max_years_experience") is not None else extracted.get("max_years_experience"),
             "title": title,
             "company": company,
             "location": loc,

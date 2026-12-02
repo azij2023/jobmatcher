@@ -169,6 +169,16 @@ class EntryLevelConditionsTests(unittest.TestCase):
                 result = score_job({**base_job, **experience}, PROFILE)
                 self.assertEqual(result["rejected"], expected_rejected, result)
 
+    def test_publisher_fresher_eligibility_survives_fallback_parser(self):
+        base = {
+            "title": "Data Analyst", "company": "Example", "location": "Bangalore",
+            "url": "https://unstop.com/jobs/data-analyst-example-123",
+            "raw_description": "Analyze data with SQL. Fresher eligible (Unstop eligibility tag).",
+            "analysis_method": "fallback", "experience_source": "publisher",
+        }
+        self.assertFalse(score_job({**base, "min_years_experience": 0}, PROFILE)["rejected"])
+        self.assertTrue(score_job({**base, "min_years_experience": 1}, PROFILE)["rejected"])
+
     def test_linkedin_post_parser_preserves_experience_requirement(self):
         job = parse_linkedin_post_text(
             "Hiring a data scientist in Bengaluru with 4 years of experience."

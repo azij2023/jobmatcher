@@ -67,16 +67,19 @@ class AnalysisTests(unittest.TestCase):
     def test_saved_fallback_jobs_are_reanalyzed(self):
         from hourly_pipeline import backfill_ai_analysis
         saved = {'title': 'Associate Data Analyst', 'raw_description': 'Analyze data with SQL and Power BI. ' * 5,
-                 'analysis_method': 'fallback', 'is_internship': False}
+                 'analysis_method': 'fallback', 'is_internship': False,
+                 'experience_source': 'publisher', 'min_years_experience': 0}
         with patch('llm.analysis.JobAnalyzer') as analyzer:
             analyzer.return_value.extractor.llm.is_configured = True
             analyzer.return_value.max_calls = 20
             analyzer.return_value.calls = 0
             analyzer.return_value.failed = False
-            analyzer.return_value.analyze.return_value = {'analysis_method': 'llm', 'role_category': 'Data Science'}
+            analyzer.return_value.analyze.return_value = {'analysis_method': 'llm', 'role_category': 'Data Science',
+                                                        'min_years_experience': None}
             self.assertEqual(backfill_ai_analysis([saved]), 1)
         self.assertEqual(saved['analysis_method'], 'llm')
         self.assertEqual(saved['role_category'], 'Data Science')
+        self.assertEqual(saved['min_years_experience'], 0)
 
     def test_collector_passes_extracted_requirements_to_scoring(self):
         from collectors import live_job_collector as collector

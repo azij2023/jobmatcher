@@ -192,7 +192,7 @@ def score_job(job: dict, profile: dict) -> dict:
     )
 
     # Older fallback-parser feed entries stored zero years when requirements were absent.
-    if job.get("analysis_method") == "fallback":
+    if job.get("analysis_method") == "fallback" and job.get("experience_source") != "publisher":
         experience_ranges = experience_requirement_ranges(full_text)
         if experience_ranges:
             min_exp = min(lower for lower, _ in experience_ranges)

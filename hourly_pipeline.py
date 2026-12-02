@@ -93,7 +93,12 @@ def backfill_ai_analysis(jobs):
             break
         result = analyzer.analyze(job.get("title") or "", job["raw_description"])
         if result["analysis_method"] == "llm":
+            publisher_experience = {
+                field: job[field] for field in ("min_years_experience", "max_years_experience")
+                if job.get("experience_source") == "publisher" and job.get(field) is not None
+            }
             job.update(result)
+            job.update(publisher_experience)
             updated += 1
     print(f"[JobAnalyzer] AI backfill: {updated} saved listings analyzed; {analyzer.calls} API calls.")
     return updated
