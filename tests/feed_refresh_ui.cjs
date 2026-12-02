@@ -14,11 +14,12 @@ async function check(file) {
     window: { location: { href: 'https://example.com/' } }, data: old, jobs: old.jobs, stats: {}, profile: {},
     document: { querySelectorAll: () => [], addEventListener() {} }, escapeHTML: value => value,
     navRefreshBtn: null, navRefreshIcon: null, navRefreshLabel: null,
-    hasVerifiedPublicationTime: () => true, mergeSavedCustomJobs() {}, initStats() {}, updateFilterPillCounts() {},
+    hasVerifiedPublicationTime: () => true, filterEligibleJobs: jobs => jobs, mergeSavedCustomJobs() {}, initStats() {}, updateFilterPillCounts() {},
     renderJobs() {}, renderCuratedFeed() {}, renderCompanySites() {}, renderAppliedJobs() {}, renderSpamJobs() {}, showToast() {}, console,
-    fetch: async endpoint => {
+    fetch: async (endpoint, options) => {
       calls.push(endpoint);
-      return { ok: true, json: async () => endpoint.includes('/api/jobs') ? latest : old };
+      assert.equal(options.cache, 'no-store');
+      return { ok: true, json: async () => endpoint.startsWith('https://raw.githubusercontent.com/') ? latest : old };
     }
   });
   const freshness = source.slice(source.indexOf('  function getJobFreshness('), source.indexOf('  const DOMAIN_EXPANSIONS'));
@@ -29,34 +30,55 @@ async function check(file) {
   await context.refreshJobsLive(true);
   assert.equal(context.data.last_updated, latest.last_updated);
   assert.equal(context.jobs[0].title, 'New');
-  assert.equal(calls.length, 4);
+  assert.equal(calls.length, 2);
+  assert.ok(calls.some(url => url.startsWith('./data.json?t=')));
+  assert.ok(calls.some(url => url.startsWith('https://raw.githubusercontent.com/azij2023/jobmatcher/main/docs/data.json?t=')));
 
   // Empty newer snapshots must clear stale cards instead of reviving older jobs.
   context.fetch = async () => ({ ok: true, json: async () => empty });
   await context.refreshJobsLive(true);
   assert.equal(context.jobs.length, 0);
 
-  // A manual refresh requests collection and waits for completion before reloading.
+  // A manual refresh checks the published feed and tells the user when it changed.
   calls = [];
   context.data = old;
-  context.fetch = async (endpoint, options) => {
-    calls.push([endpoint, options.method]);
-    return { ok: true, json: async () => endpoint === './api/sync' ? { status: 'processing' }
-      : endpoint === './api/sync/status' ? { status: 'complete' } : latest };
+  const toasts = [];
+  context.showToast = message => toasts.push(message);
+  context.fetch = async endpoint => {
+    calls.push(endpoint);
+    return { ok: true, json: async () => endpoint.startsWith('https://raw.githubusercontent.com/') ? latest : old };
   };
   await context.refreshJobsLive(false);
-  assert.ok(calls.some(([url, method]) => url === './api/sync' && method === 'POST'));
-  assert.ok(calls.some(([url]) => url === './api/sync/status'));
+  assert.equal(context.data.last_updated, latest.last_updated);
+  assert.match(toasts.at(-1), /latest published feed/);
+  assert.equal(calls.length, 2);
+
+  // One unavailable host must not stop refresh when the other has a feed.
+  context.data = old;
+  context.fetch = async endpoint => {
+    if (endpoint.startsWith('./')) throw new Error('Vercel unavailable');
+    return { ok: true, json: async () => latest };
+  };
+  await context.refreshJobsLive(true);
+  assert.equal(context.data.last_updated, latest.last_updated);
+
+  context.data = old;
+  context.fetch = async endpoint => {
+    if (endpoint.startsWith('https://')) throw new Error('GitHub unavailable');
+    return { ok: true, json: async () => old };
+  };
+  await context.refreshJobsLive(false);
+  assert.match(toasts.at(-1), /No newer feed/);
 
   // An automatic tick must not launch overlapping requests while refresh is pending.
   const pending = [];
   context.fetch = endpoint => new Promise(resolve => pending.push(() => resolve({ ok: true, json: async () => latest })));
   const first = context.refreshJobsLive(true);
   await context.refreshJobsLive(true);
-  assert.equal(pending.length, 4);
+  assert.equal(pending.length, 2);
   pending.forEach(resolve => resolve());
   await first;
-  console.log(`${file}: newest snapshot, empty feed, backend sync and overlapping-refresh checks passed`);
+  console.log(`${file}: newest published feed, empty feed, host fallback and overlapping-refresh checks passed`);
 }
 
 (async () => {

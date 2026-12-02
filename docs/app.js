@@ -3918,8 +3918,12 @@ Best regards,
 
   async function loadLatestFeed() {
     const stamp = Date.now();
-    const snapshot = await fetchFeedJson(`./data.json?t=${stamp}`);
-    const latest = chooseLatestFeed([snapshot]);
+    const endpoints = [
+      `./data.json?t=${stamp}`,
+      `https://raw.githubusercontent.com/azij2023/jobmatcher/main/docs/data.json?t=${stamp}`
+    ];
+    const results = await Promise.allSettled(endpoints.map(endpoint => fetchFeedJson(endpoint)));
+    const latest = chooseLatestFeed(results.filter(result => result.status === 'fulfilled').map(result => result.value));
     if (!latest) throw new Error('No dated feed snapshot is available.');
     return chooseLatestFeed([latest, data]);
   }
@@ -3964,9 +3968,11 @@ Best regards,
     if (navRefreshBtn) navRefreshBtn.disabled = true;
     if (navRefreshLabel && !isSilent) navRefreshLabel.textContent = 'Refreshing...';
     try {
+      const previousUpdate = data.last_updated;
       applyPublishedFeed(await loadLatestFeed());
       if (!isSilent) {
-        showToast(`Loaded ${jobs.length} listings. New jobs sync automatically every few minutes.`);
+        const updated = data.last_updated !== previousUpdate;
+        showToast(updated ? `Loaded the latest published feed: ${jobs.length} listings.` : 'No newer feed has been published yet.');
       }
     } catch (error) {
       console.error('[TargetMatch AI] Feed refresh failed:', error);
