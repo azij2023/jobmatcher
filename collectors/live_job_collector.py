@@ -378,6 +378,13 @@ def fetch_live_linkedin_jobs(max_queries: int = 3) -> list:
 
     # Search terms discover candidates; the public detail page determines eligibility.
     from concurrent.futures import ThreadPoolExecutor
+    detail_rejections = Counter()
+    rejection_lock = threading.Lock()
+
+    def reject_detail(reason):
+        with rejection_lock:
+            detail_rejections[reason] += 1
+        return None
 
     def enrich(job):
         try:
@@ -386,10 +393,10 @@ def fetch_live_linkedin_jobs(max_queries: int = 3) -> list:
                 detail = BeautifulSoup(response.read().decode('utf-8', errors='ignore'), 'html.parser')
             body = detail.select_one('.show-more-less-html__markup')
             if body is None:
-                return None
+                return reject_detail('missing_description')
             description = body.get_text(' ', strip=True)
             if not description:
-                return None
+                return reject_detail('empty_description')
             criteria = {}
             for item in detail.select('.description__job-criteria-item'):
                 heading = item.find('h3')
@@ -400,19 +407,23 @@ def fetch_live_linkedin_jobs(max_queries: int = 3) -> list:
             level = criteria.get('seniority level', '')
             employment = criteria.get('employment type', '')
             if not _is_entry_level_listing(job['title'], level, description):
-                return None
+                return reject_detail('experience_or_seniority')
             internship = ('internship' in level or 'internship' in employment or
                           bool(re.search(r'\b(?:intern|internship|trainee|apprentice)\b', job['title'], re.I)))
             job['raw_description'] = description
             job['seniority'] = _normalize_seniority(level)
             job['is_internship'] = internship
             return job
+        except urllib.error.HTTPError as error:
+            return reject_detail(f'detail_http_{error.code}')
         except (OSError, ValueError, TypeError):
-            return None
+            return reject_detail('detail_unreadable')
 
     with ThreadPoolExecutor(max_workers=2) as executor:
         verified = [job for job in executor.map(enrich, live_jobs) if job is not None]
     print(f"[LiveCollector] LinkedIn search candidates={len(live_jobs)}, verified={len(verified)}.")
+    if detail_rejections:
+        print(f"[LiveCollector] LinkedIn detail rejections: {dict(detail_rejections)}")
     return sorted(verified, key=lambda job: job['hours_ago'])
 
 def fetch_live_jobicy_jobs() -> list:
