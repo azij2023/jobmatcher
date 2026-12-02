@@ -1067,14 +1067,14 @@ def collect_and_score_all_live_jobs(
     all_raw = raw_company + raw_unstop + raw_linkedin + raw_multi_channel + raw_remotive + raw_jobicy + raw_himalayas + raw_adzuna + raw_jsearch
 
     source_status = (
-        ("Company portals", raw_company), ("Unstop", raw_unstop),
-        ("LinkedIn", raw_linkedin), ("RemoteOK", raw_multi_channel),
-        ("Remotive", raw_remotive), ("Jobicy", raw_jobicy),
-        ("Himalayas", raw_himalayas), ("Adzuna", raw_adzuna),
-        ("JSearch", raw_jsearch),
+        ("Company portals", raw_company, True), ("Unstop", raw_unstop, include_unstop),
+        ("LinkedIn", raw_linkedin, include_linkedin), ("RemoteOK", raw_multi_channel, True),
+        ("Remotive", raw_remotive, include_remotive), ("Jobicy", raw_jobicy, True),
+        ("Himalayas", raw_himalayas, include_himalayas), ("Adzuna", raw_adzuna, include_adzuna),
+        ("JSearch", raw_jsearch, include_jsearch),
     )
     print("[LiveCollector] Source results: " + ", ".join(
-        f"{name}={len(items)}" for name, items in source_status
+        f"{name}={len(items) if due else 'skipped (cooldown)'}" for name, items, due in source_status
     ))
 
     source_counts = Counter(job["source_type"] for job in all_raw)
