@@ -201,8 +201,8 @@ def run_hourly_sync():
     include_linkedin = source_is_due(data.get("last_linkedin_sync"), "last_linkedin_sync", cooldown_hours=1)
     include_remotive = source_is_due(data.get("last_remotive_sync"), "last_remotive_sync", cooldown_hours=1)
     include_himalayas = source_is_due(data.get("last_himalayas_sync"), "last_himalayas_sync", cooldown_hours=1)
-    include_adzuna = source_is_due(data.get("last_adzuna_sync"), "last_adzuna_sync", cooldown_hours=1)
-    include_jsearch = source_is_due(data.get("last_jsearch_sync"), "last_jsearch_sync", cooldown_hours=1)
+    include_adzuna = source_is_due(data.get("last_adzuna_sync"), "last_adzuna_sync", cooldown_hours=float(os.getenv("ADZUNA_COOLDOWN_HOURS", "6")))
+    include_jsearch = source_is_due(data.get("last_jsearch_sync"), "last_jsearch_sync", cooldown_hours=float(os.getenv("JSEARCH_COOLDOWN_HOURS", "12")))
     include_unstop = source_is_due(data.get("last_unstop_sync"), "last_unstop_sync", cooldown_hours=0.5)
 
     # 1. Collect dated listings from the available public feeds.
@@ -221,9 +221,9 @@ def run_hourly_sync():
         data["last_remotive_sync"] = timestamp_str
     if include_himalayas:
         data["last_himalayas_sync"] = timestamp_str
-    if include_adzuna:
+    if include_adzuna and os.getenv("ADZUNA_APP_ID") and os.getenv("ADZUNA_APP_KEY"):
         data["last_adzuna_sync"] = timestamp_str
-    if include_jsearch:
+    if include_jsearch and os.getenv("RAPIDAPI_KEY"):
         data["last_jsearch_sync"] = timestamp_str
     if include_unstop:
         data["last_unstop_sync"] = timestamp_str

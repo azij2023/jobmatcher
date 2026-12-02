@@ -13,6 +13,7 @@ from matching.scoring import score_job
 from llm.job_extractor import JobExtractor
 from collectors.live_job_collector import (
     _is_entry_level_listing,
+    select_queries_for_window,
     fetch_live_jsearch_jobs,
     fetch_live_linkedin_jobs,
 )
@@ -23,6 +24,13 @@ PROFILE = json.loads((Path(__file__).resolve().parents[1] / "profile.json").read
 
 
 class EntryLevelConditionsTests(unittest.TestCase):
+    def test_api_queries_rotate_without_exceeding_batch_limit(self):
+        queries = ("data analyst", "data scientist", "ml engineer", "product analyst")
+        first = datetime.datetime(2026, 12, 2, 0, tzinfo=datetime.timezone.utc)
+        second = first + datetime.timedelta(hours=12)
+        self.assertEqual(select_queries_for_window(queries, 2, 12, first), list(queries[:2]))
+        self.assertEqual(select_queries_for_window(queries, 2, 12, second), list(queries[2:]))
+
     def test_predicted_category_cannot_make_unrelated_title_a_match(self):
         result = score_job({
             "title": "AI Campus Ambassador Internship",

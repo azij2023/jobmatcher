@@ -79,6 +79,17 @@ def parse_relative_time_to_hours(time_str: str) -> float | None:
     return None
 
 
+def select_queries_for_window(queries, limit, window_hours, now=None):
+    """Spread API searches across runs while covering every configured query."""
+    if not queries:
+        return []
+    now = now or datetime.datetime.now(datetime.timezone.utc)
+    count = max(1, min(int(limit), len(queries)))
+    window = int(now.timestamp() // (window_hours * 3600))
+    start = (window * count) % len(queries)
+    return [queries[(start + offset) % len(queries)] for offset in range(count)]
+
+
 def parse_published_datetime(value: str | None) -> datetime.datetime | None:
     """Parse a source publication date (ISO, RFC 2822, Unstop, etc.) and normalize it to UTC."""
     if not value:
@@ -495,7 +506,7 @@ def fetch_live_jsearch_jobs() -> list:
         "supply chain analytics analyst India",
     )
     live_jobs = []
-    for query in queries:
+    for query in select_queries_for_window(queries, os.getenv("JSEARCH_QUERIES_PER_SYNC", "2"), 12):
         params = urllib.parse.urlencode({
             "query": query,
             "page": 1,
@@ -680,7 +691,7 @@ def fetch_live_adzuna_jobs() -> list:
         "supply chain analyst",
     )
     live_jobs = []
-    for query in queries:
+    for query in select_queries_for_window(queries, os.getenv("ADZUNA_QUERIES_PER_SYNC", "3"), 6):
         params = urllib.parse.urlencode({
             "app_id": app_id,
             "app_key": app_key,
