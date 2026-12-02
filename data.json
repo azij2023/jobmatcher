@@ -707,8 +707,8 @@
       "badge": "🥉",
       "posted_at": "2026-12-02T10:49:57Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 3.9134,
-      "relative_time": "3 hours ago",
+      "hours_ago": 4.0758,
+      "relative_time": "4 hours ago",
       "url": "https://unstop.com/jobs/financial-analyst-neelam-enterprise-1839987",
       "direct_job_url": "https://unstop.com/jobs/financial-analyst-neelam-enterprise-1839987",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Financial+Analyst+Neelam+Enterprise&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -856,7 +856,7 @@
       "badge": "8",
       "posted_at": "2026-12-01T08:28:45Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 30.2667,
+      "hours_ago": 30.4291,
       "relative_time": "1 days ago",
       "url": "https://unstop.com/internships/ai-engineer-internship-dhamma-labs-1830880",
       "direct_job_url": "https://unstop.com/internships/ai-engineer-internship-dhamma-labs-1830880",
@@ -991,7 +991,7 @@
       "badge": "6",
       "posted_at": "2026-12-01T04:46:04Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 33.9781,
+      "hours_ago": 34.1405,
       "relative_time": "1 days ago",
       "url": "https://unstop.com/jobs/customer-operations-analyst-eclerx-1836664",
       "direct_job_url": "https://unstop.com/jobs/customer-operations-analyst-eclerx-1836664",
@@ -1120,7 +1120,7 @@
       "badge": "6",
       "posted_at": "2026-12-01T04:33:04Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 34.1948,
+      "hours_ago": 34.3572,
       "relative_time": "1 days ago",
       "url": "https://unstop.com/jobs/customer-operations-analyst-eclerx-services-limited-1836672",
       "direct_job_url": "https://unstop.com/jobs/customer-operations-analyst-eclerx-services-limited-1836672",
@@ -1241,7 +1241,7 @@
       "badge": "🥈",
       "posted_at": "2026-11-30T05:17:15Z",
       "posted_at_source": "published_at",
-      "hours_ago": 57.4584,
+      "hours_ago": 57.6208,
       "relative_time": "2 days ago",
       "url": "https://unstop.com/internships/1831065",
       "direct_job_url": "https://unstop.com/internships/1831065",
@@ -1354,7 +1354,7 @@
       "badge": "8",
       "posted_at": "2026-11-30T04:27:29Z",
       "posted_at_source": "published_at",
-      "hours_ago": 58.2878,
+      "hours_ago": 58.4502,
       "relative_time": "2 days ago",
       "url": "https://unstop.com/internships/1830808",
       "direct_job_url": "https://unstop.com/internships/1830808",
@@ -1446,6 +1446,139 @@
       }
     },
     {
+      "role_type": "data analyst intern",
+      "role_category": "Data Science",
+      "seniority": "intern",
+      "domain": "technology",
+      "min_years_experience": 0,
+      "max_years_experience": null,
+      "required_skills": [
+        "excel",
+        "sql",
+        "python",
+        "power_bi",
+        "tableau",
+        "data_visualization"
+      ],
+      "nice_to_have": [
+        "numpy",
+        "pandas",
+        "basic_statistics"
+      ],
+      "analysis_method": "llm",
+      "analysis_model": "openai/gpt-oss-20b",
+      "analysis_cached": false,
+      "experience_source": null,
+      "title": "Data Analyst Intern (Junior/Fresher)",
+      "company": "Inspot IT",
+      "location": "India",
+      "score": 0.914,
+      "tier": 2,
+      "category": "Data Science",
+      "priority": "Primary",
+      "badge": "🥈",
+      "posted_at": "2026-11-29T14:54:07Z",
+      "posted_at_source": "relative_time",
+      "hours_ago": 72.0063,
+      "relative_time": "3 days ago",
+      "url": "https://in.linkedin.com/jobs/view/data-analyst-intern-junior-fresher-at-inspot-it-4495389879",
+      "direct_job_url": "https://in.linkedin.com/jobs/view/data-analyst-intern-junior-fresher-at-inspot-it-4495389879",
+      "linkedin_url": "https://in.linkedin.com/jobs/view/data-analyst-intern-junior-fresher-at-inspot-it-4495389879",
+      "naukri_url": "https://www.naukri.com/data-analyst-intern-jobs-in-india",
+      "company_url": "https://in.linkedin.com/jobs/view/data-analyst-intern-junior-fresher-at-inspot-it-4495389879",
+      "source_type": "LinkedIn",
+      "source_domain": "linkedin.com",
+      "company_job_verified": false,
+      "job_publisher": null,
+      "location_unverified": false,
+      "is_fresher": true,
+      "is_internship": true,
+      "matched_skills": [
+        "excel",
+        "sql",
+        "python",
+        "power_bi"
+      ],
+      "missing_skills": [
+        "tableau",
+        "data_visualization"
+      ],
+      "description": "Data Analyst Intern (College Students & Freshers) Company: Inspot IT Work Mode: Remote Job Type: Internship Experience: Fresher / Entry-Level About Inspot IT Inspot IT is a technology-driven company focused on delivering innovative IT solutions and helping businesses grow through...",
+      "raw_description": "Data Analyst Intern (College Students & Freshers) Company: Inspot IT Work Mode: Remote Job Type: Internship Experience: Fresher / Entry-Level About Inspot IT Inspot IT is a technology-driven company focused on delivering innovative IT solutions and helping businesses grow through modern technologies. We work across software development, Data Analytics, Artificial Intelligence, and other emerging technology domains. Our goal is to provide students and freshers with opportunities to learn industry-relevant skills, gain practical exposure, and develop a strong foundation for their professional careers. Role Description Inspot IT is looking for enthusiastic and motivated college students and freshers to join our team as Data Analyst Interns . This internship is designed for beginners who are interested in working with data, understanding business trends, and learning how data is used to make better decisions. As a Data Analyst Intern, you will get an opportunity to learn Excel, SQL, Python, and data visualization tools while working on basic assignments and practical projects with guidance from the team. No prior professional experience is required. A basic understanding of computers, logical thinking, and a willingness to learn are what we value most. Key Responsibilities Learn basic concepts of Data Analytics and data interpretation. Work with Excel or Google Sheets to organize data. Assist in collecting and managing basic datasets. Perform simple data cleaning and formatting tasks. Learn basic SQL queries to retrieve data. Create basic charts, graphs, and reports. Explore data visualization tools such as Power BI or Tableau. Identify simple patterns and trends in datasets. Assist team members with data-related assignments. Complete assigned tasks and share regular progress updates. Eligibility & Qualifications Currently pursuing a college degree or recently graduated. Students from Computer Science, IT, Engineering, Mathematics, Statistics, Commerce, or related backgrounds are preferred. Basic computer and spreadsheet knowledge. Basic knowledge of MS Excel is preferred. Interest in working with data and numbers. Good analytical and problem-solving skills. Willingness to learn new tools and technologies. Ability to work independently in a remote environment. Freshers and college students with little or no prior experience are encouraged to apply. Preferred Skills (Optional) MS Excel / Google Sheets Basic SQL Python Fundamentals NumPy and Pandas Power BI Tableau Data Visualization Basic Statistics These skills are not mandatory. Beginners with a strong learning mindset are welcome. What You Will Gain Hands-on experience with practical data analytics projects. Opportunity to work with real-world datasets. Practical knowledge of Excel, SQL, and data visualization. Exposure to industry-relevant analytics tools. Guidance and mentorship from team members. Opportunity to build projects for your professional portfolio. Development of analytical and problem-solving skills. Industry exposure and professional internship experience. This internship is ideal for college students and freshers who want to start their careers in Data Analytics and gain practical experience working with data.",
+      "contact_email": null,
+      "outreach_dm": null,
+      "is_post": false,
+      "post_author": null,
+      "deadline": null,
+      "end_date": null,
+      "semantic_skill_gap": {
+        "method": "template",
+        "fit_percentage": "91% Core Match",
+        "gap_percentage": "9% Skill Gap",
+        "gaps": [
+          {
+            "skill": "Causal Inference & Uplift Modeling",
+            "impact": "High Impact",
+            "category": "Experimentation",
+            "action": "Perform synthetic difference-in-differences or inverse probability weighting on a user churn dataset."
+          },
+          {
+            "skill": "A/B Testing Power Analysis & Sample Sizing",
+            "impact": "High Impact",
+            "category": "Product Analytics",
+            "action": "Simulate two-sample hypothesis testing in Python, calculating minimum detectable effect (MDE) and alpha/beta trade-offs."
+          },
+          {
+            "skill": "Advanced Feature Engineering & Imbalance",
+            "impact": "Medium Impact",
+            "category": "Modeling",
+            "action": "Implement SMOTE, Focal Loss, and Precision-Recall AUC curves for high-skew classification."
+          }
+        ],
+        "bridge_roadmap": "For Inspot IT's Data Analyst Intern (Junior/Fresher): Construct an end-to-end user behavioral experiment simulation notebook in Python & SQL with synthetic A/B test results and statistical significance testing.",
+        "interview_talk_track": "I bridge the gap between predictive modeling and business impact by designing controlled hypothesis tests and estimating counterfactual treatment effects beyond standard correlation."
+      },
+      "skill_match_rate": 0.67,
+      "multi_source_urls": {
+        "general_india": {
+          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Intern+Inspot+IT&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+          "Naukri": "https://www.naukri.com/data-analyst-intern-jobs-in-india?k=Data+Analyst+Intern+Inspot+IT",
+          "Indeed India": "https://in.indeed.com/jobs?q=Data+Analyst+Intern+Inspot+IT&l=India&fromage=1",
+          "Foundit": "https://www.foundit.in/srp/results?query=Data+Analyst+Intern+Inspot+IT&locations=India",
+          "Glassdoor": "https://www.glassdoor.co.in/Job/india-data-analyst-intern-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
+          "Shine": "https://www.shine.com/job-search/data-analyst-intern-jobs-in-india",
+          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Data+Analyst+Intern+Inspot+IT"
+        },
+        "tech_startup": {
+          "Wellfound": "https://wellfound.com/jobs?role=Data+Analyst+Intern&location=India",
+          "Instahyre": "https://www.instahyre.com/jobs-search?search=Data+Analyst+Intern+Inspot+IT",
+          "Cutshort": "https://cutshort.io/jobs?query=Data+Analyst+Intern",
+          "Hirist": "https://www.hirist.tech/search?keyword=Data+Analyst+Intern&exp=0-2",
+          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Data+Analyst+Intern"
+        },
+        "internships_freshers": {
+          "Internshala": "https://internshala.com/internships/data-analyst-intern-internship/",
+          "Unstop": "https://unstop.com/internships?keyword=Data+Analyst+Intern",
+          "LetsIntern": "https://www.letsintern.com/internships/data-analyst-intern-internships",
+          "Apna": "https://apna.co/jobs?q=Data+Analyst+Intern"
+        },
+        "data_analytics": {
+          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Data+Analyst+Intern",
+          "Kaggle Jobs": "https://www.kaggle.com/jobs",
+          "AIM Jobs": "https://analyticsindiamag.com/careers/",
+          "Data Elixir": "https://dataelixir.com/jobs"
+        },
+        "remote_global": {
+          "RemoteOK": "https://remoteok.com/remote-data-analyst-intern-jobs",
+          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Data+Analyst+Intern",
+          "Remotive": "https://remotive.com/remote-jobs?search=Data+Analyst+Intern",
+          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Data+Analyst+Intern",
+          "Otta": "https://app.otta.com/jobs"
+        },
+        "direct_company_portal": "https://www.google.com/search?q=Inspot+IT+careers"
+      }
+    },
+    {
       "role_type": "data analyst",
       "role_category": "data science",
       "seniority": "fresher",
@@ -1487,7 +1620,7 @@
       "badge": "🥈",
       "posted_at": "2026-11-29T10:39:24Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 76.0892,
+      "hours_ago": 76.2516,
       "relative_time": "3 days ago",
       "url": "https://unstop.com/jobs/data-analyst-stage-x-space-1834119",
       "direct_job_url": "https://unstop.com/jobs/data-analyst-stage-x-space-1834119",
@@ -1627,7 +1760,7 @@
       "badge": "8",
       "posted_at": "2026-11-29T08:15:16Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 78.4914,
+      "hours_ago": 78.6538,
       "relative_time": "3 days ago",
       "url": "https://unstop.com/internships/student-mentor-help-desk-internship-ofpeople-foundation-1833646",
       "direct_job_url": "https://unstop.com/internships/student-mentor-help-desk-internship-ofpeople-foundation-1833646",
@@ -1745,7 +1878,7 @@
       "badge": "8",
       "posted_at": "2026-11-28T10:37:51Z",
       "posted_at_source": "published_at",
-      "hours_ago": 100.115,
+      "hours_ago": 100.2774,
       "relative_time": "4 days ago",
       "url": "https://unstop.com/internships/1830654",
       "direct_job_url": "https://unstop.com/internships/1830654",
@@ -1869,7 +2002,7 @@
       "badge": "🥈",
       "posted_at": "2026-11-28T06:24:38Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 104.3353,
+      "hours_ago": 104.4977,
       "relative_time": "4 days ago",
       "url": "https://unstop.com/internships/data-science-internship-sclaria-1831938",
       "direct_job_url": "https://unstop.com/internships/data-science-internship-sclaria-1831938",
@@ -1975,20 +2108,20 @@
     }
   ],
   "stats": {
-    "total_jobs_evaluated": 10,
-    "primary_matches": 6,
+    "total_jobs_evaluated": 11,
+    "primary_matches": 7,
     "secondary_matches": 4,
     "adjacent_matches": 0,
     "full_time_matches": 4,
-    "internship_matches": 6,
-    "last_sync": "2026-12-02T14:44:45Z"
+    "internship_matches": 7,
+    "last_sync": "2026-12-02T14:54:29Z"
   },
-  "total_jobs": 10,
-  "last_updated": "2026-12-02T14:44:45Z",
-  "last_remotive_sync": "2026-12-02T13:53Z",
-  "last_himalayas_sync": "2026-12-02T13:53Z",
+  "total_jobs": 11,
+  "last_updated": "2026-12-02T14:54:29Z",
+  "last_remotive_sync": "2026-12-02T14:54Z",
+  "last_himalayas_sync": "2026-12-02T14:54Z",
   "last_adzuna_sync": "2026-12-02T09:32Z",
   "last_jsearch_sync": "2026-12-02T09:32Z",
-  "last_linkedin_sync": "2026-12-02T13:53Z",
+  "last_linkedin_sync": "2026-12-02T14:54Z",
   "last_unstop_sync": "2026-12-02T14:31Z"
 }
