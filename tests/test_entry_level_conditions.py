@@ -232,23 +232,27 @@ class EntryLevelConditionsTests(unittest.TestCase):
         self.assertTrue(jobs[0]['is_internship'])
         self.assertEqual(jobs[0]['seniority'], 'intern')
 
-    def test_linkedin_defaults_to_three_broad_searches(self):
+    def test_linkedin_rotates_three_searches_across_runs(self):
         requests = []
 
         def open_page(request, timeout):
             requests.append(request.full_url)
             return nullcontext(io.BytesIO(b''))
 
-        with patch('collectors.live_job_collector.urllib.request.urlopen', side_effect=open_page):
-            with patch('collectors.live_job_collector.time.sleep'):
-                self.assertEqual(fetch_live_linkedin_jobs(), [])
+        selected = ['machine learning intern', 'data science intern', 'financial analyst India']
+        with patch('collectors.live_job_collector.select_queries_for_window', return_value=selected) as rotate:
+            with patch('collectors.live_job_collector.urllib.request.urlopen', side_effect=open_page):
+                with patch('collectors.live_job_collector.time.sleep'):
+                    self.assertEqual(fetch_live_linkedin_jobs(), [])
 
         from urllib.parse import parse_qs, urlsplit
 
         self.assertEqual(len(requests), 3)
+        self.assertGreater(len(rotate.call_args.args[0]), 3)
+        self.assertEqual(rotate.call_args.args[1:], (3, 1))
         self.assertEqual(
             [parse_qs(urlsplit(url).query)['keywords'][0] for url in requests],
-            ['data analyst India', 'data scientist India', 'analytics India'],
+            selected,
         )
         self.assertTrue(all('f_TPR=r432000' in url for url in requests))
 

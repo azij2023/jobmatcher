@@ -245,7 +245,7 @@ def fetch_live_linkedin_jobs(max_queries: int = 3) -> list:
     except ImportError:
         return []
 
-    queries = [
+    queries = select_queries_for_window([
         "data analyst India",
         "data scientist India",
         "analytics India",
@@ -254,8 +254,6 @@ def fetch_live_linkedin_jobs(max_queries: int = 3) -> list:
         "analytics management trainee",
         "data science project coordinator India",
         "AI program coordinator India",
-        "data scientist India",
-        "data analyst India",
         "associate data scientist",
         "junior data scientist",
         "junior data analyst",
@@ -281,7 +279,7 @@ def fetch_live_linkedin_jobs(max_queries: int = 3) -> list:
         "forecasting analyst India",
         "time series analyst India",
         "demand planning analyst India",
-    ][:max_queries]
+    ], max_queries, 1)
 
     rate_limited = threading.Event()
 
@@ -411,6 +409,7 @@ def fetch_live_linkedin_jobs(max_queries: int = 3) -> list:
 
     with ThreadPoolExecutor(max_workers=2) as executor:
         verified = [job for job in executor.map(enrich, live_jobs) if job is not None]
+    print(f"[LiveCollector] LinkedIn search candidates={len(live_jobs)}, verified={len(verified)}.")
     return sorted(verified, key=lambda job: job['hours_ago'])
 
 def fetch_live_jobicy_jobs() -> list:
