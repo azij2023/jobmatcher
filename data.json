@@ -678,6 +678,250 @@
   },
   "jobs": [
     {
+      "role_type": "ai trainer internship",
+      "role_category": "other",
+      "seniority": "intern",
+      "min_years_experience": 0,
+      "max_years_experience": null,
+      "required_skills": [
+        "communication",
+        "explanation",
+        "artificial_intelligence",
+        "education",
+        "remote_work",
+        "learner_focused"
+      ],
+      "nice_to_have": [],
+      "domain": "edtech",
+      "analysis_method": "llm",
+      "analysis_cached": false,
+      "experience_source": "publisher",
+      "title": "AI Trainer Internship",
+      "company": "Biforgence Private Limited",
+      "location": "Remote (verify location eligibility)",
+      "score": 0.667,
+      "tier": 1,
+      "category": "Applied Scientist / ML Research",
+      "priority": "Primary",
+      "badge": "🥇",
+      "posted_at": "2026-12-03T11:54:30Z",
+      "posted_at_source": "approved_date",
+      "hours_ago": 7.0728,
+      "relative_time": "7 hours ago",
+      "url": "https://unstop.com/internships/ai-trainer-internship-biforgence-private-limited-1842012",
+      "direct_job_url": "https://unstop.com/internships/ai-trainer-internship-biforgence-private-limited-1842012",
+      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=AI+Trainer+Internship+Biforgence+Private+Limited&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+      "naukri_url": "https://www.naukri.com/ai-trainer-internship-jobs-in-india",
+      "company_url": "https://unstop.com/internships/ai-trainer-internship-biforgence-private-limited-1842012",
+      "source_type": "Unstop",
+      "source_domain": "unstop.com",
+      "company_job_verified": false,
+      "job_publisher": null,
+      "location_unverified": true,
+      "is_fresher": true,
+      "is_internship": true,
+      "matched_skills": [
+        "communication"
+      ],
+      "missing_skills": [
+        "explanation",
+        "artificial_intelligence",
+        "education",
+        "remote_work",
+        "learner_focused"
+      ],
+      "description": "AI Trainer Internship at Biforgence Private Limited. Biforgence Private Limited is hiring for AI Trainer Intern About the Company Biforgence Private Limited is hiring an AI Trainer Intern to support learning and skill development in the EdTech space. This remote, part-time intern...",
+      "raw_description": "AI Trainer Internship at Biforgence Private Limited. Biforgence Private Limited is hiring for AI Trainer Intern About the Company Biforgence Private Limited is hiring an AI Trainer Intern to support learning and skill development in the EdTech space. This remote, part-time internship offers a focused opportunity to help learners build confidence with artificial intelligence concepts through clear, structured instruction. Responsibilities Explain relevant AI concepts in an accessible and organized manner to learners. Prepare and deliver learning sessions and practical examples suited to the audience. Guide participants through questions and exercises, adapting explanations when needed. Share constructive feedback and help learners understand how to apply concepts. Coordinate learning activities remotely and contribute to a supportive learning experience. Requirements Strong communication skills and the ability to explain technical ideas clearly. Interest in artificial intelligence and education, with a learner-focused approach. Comfort working remotely and supporting learners in a part-time schedule. Availability for approximately one hour per day across 12 workdays per month. Fresher eligible (Unstop eligibility tag).",
+      "contact_email": null,
+      "outreach_dm": null,
+      "is_post": false,
+      "post_author": null,
+      "deadline": "2026-12-17T00:00:00+05:30",
+      "end_date": "2026-12-17T00:00:00+05:30",
+      "semantic_skill_gap": {
+        "method": "template",
+        "fit_percentage": "95% Core Match",
+        "gap_percentage": "5% Skill Gap",
+        "gaps": [
+          {
+            "skill": "PyTorch Distributed Training & PEFT",
+            "impact": "High Impact",
+            "category": "Deep Learning",
+            "action": "Implement a modular LoRA / PEFT fine-tuning script in PyTorch on a Hugging Face dataset."
+          },
+          {
+            "skill": "Vector Search & Embeddings (FAISS / Chroma)",
+            "impact": "Medium Impact",
+            "category": "RAG & Retrieval",
+            "action": "Build a dense vector retrieval pipeline with cosine similarity & hybrid BM25 reranking."
+          },
+          {
+            "skill": "LLM Evaluation Benchmarks & Guardrails",
+            "impact": "High Impact",
+            "category": "LLM Systems",
+            "action": "Create an automated evaluation harness measuring BLEU/ROUGE, latency, and hallucination rates."
+          }
+        ],
+        "bridge_roadmap": "For Biforgence Private Limited's AI Trainer Internship: Build an end-to-end multimodal or domain-specific LLM fine-tuning project on Hugging Face Spaces with a documented GitHub README and evaluation metrics.",
+        "interview_talk_track": "While I haven't trained billion-parameter foundation models across large GPU clusters, I have designed custom PyTorch training loops with mixed-precision, LoRA adapters, and rigorous validation."
+      },
+      "analysis_model": "openai/gpt-oss-20b",
+      "skill_match_rate": 0.17,
+      "multi_source_urls": {
+        "general_india": {
+          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=AI+Trainer+Internship+Biforgence+Private+Limited&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+          "Naukri": "https://www.naukri.com/ai-trainer-internship-jobs-in-india?k=AI+Trainer+Internship+Biforgence+Private+Limited",
+          "Indeed India": "https://in.indeed.com/jobs?q=AI+Trainer+Internship+Biforgence+Private+Limited&l=India&fromage=1",
+          "Foundit": "https://www.foundit.in/srp/results?query=AI+Trainer+Internship+Biforgence+Private+Limited&locations=India",
+          "Glassdoor": "https://www.glassdoor.co.in/Job/india-ai-trainer-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
+          "Shine": "https://www.shine.com/job-search/ai-trainer-internship-jobs-in-india",
+          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=AI+Trainer+Internship+Biforgence+Private+Limited"
+        },
+        "tech_startup": {
+          "Wellfound": "https://wellfound.com/jobs?role=AI+Trainer+Internship&location=India",
+          "Instahyre": "https://www.instahyre.com/jobs-search?search=AI+Trainer+Internship+Biforgence+Private+Limited",
+          "Cutshort": "https://cutshort.io/jobs?query=AI+Trainer+Internship",
+          "Hirist": "https://www.hirist.tech/search?keyword=AI+Trainer+Internship&exp=0-2",
+          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=AI+Trainer+Internship"
+        },
+        "internships_freshers": {
+          "Internshala": "https://internshala.com/internships/ai-trainer-internship-internship/",
+          "Unstop": "https://unstop.com/internships?keyword=AI+Trainer+Internship",
+          "LetsIntern": "https://www.letsintern.com/internships/ai-trainer-internship-internships",
+          "Apna": "https://apna.co/jobs?q=AI+Trainer+Internship"
+        },
+        "data_analytics": {
+          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=AI+Trainer+Internship",
+          "Kaggle Jobs": "https://www.kaggle.com/jobs",
+          "AIM Jobs": "https://analyticsindiamag.com/careers/",
+          "Data Elixir": "https://dataelixir.com/jobs"
+        },
+        "remote_global": {
+          "RemoteOK": "https://remoteok.com/remote-ai-trainer-internship-jobs",
+          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=AI+Trainer+Internship",
+          "Remotive": "https://remotive.com/remote-jobs?search=AI+Trainer+Internship",
+          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=AI+Trainer+Internship",
+          "Otta": "https://app.otta.com/jobs"
+        },
+        "direct_company_portal": "https://www.google.com/search?q=Biforgence+Private+Limited+careers"
+      }
+    },
+    {
+      "role_type": "standardized",
+      "role_category": "Strategy / Programs",
+      "seniority": "intern",
+      "min_years_experience": 0,
+      "max_years_experience": 0,
+      "required_skills": [],
+      "nice_to_have": [],
+      "domain": "technology",
+      "analysis_method": "fallback",
+      "analysis_cached": false,
+      "experience_source": "publisher",
+      "title": "Business Operations Internship",
+      "company": "Orvionar Tech Pvt. Ltd.",
+      "location": "Bangalore",
+      "score": 0.969,
+      "tier": 6,
+      "category": "Strategy / Programs",
+      "priority": "Primary",
+      "badge": "6",
+      "posted_at": "2026-12-03T06:51:55Z",
+      "posted_at_source": "approved_date",
+      "hours_ago": 12.1158,
+      "relative_time": "12 hours ago",
+      "url": "https://unstop.com/internships/business-operations-internship-orvionar-tech-pvt-ltd-1841507",
+      "direct_job_url": "https://unstop.com/internships/business-operations-internship-orvionar-tech-pvt-ltd-1841507",
+      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Business+Operations+Internship+Orvionar+Tech+Pvt.+Ltd.&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+      "naukri_url": "https://www.naukri.com/business-operations-internship-jobs-in-india",
+      "company_url": "https://unstop.com/internships/business-operations-internship-orvionar-tech-pvt-ltd-1841507",
+      "source_type": "Unstop",
+      "source_domain": "unstop.com",
+      "company_job_verified": false,
+      "job_publisher": null,
+      "location_unverified": false,
+      "is_fresher": true,
+      "is_internship": true,
+      "matched_skills": [
+        "communication"
+      ],
+      "missing_skills": [],
+      "description": "Business Operations Internship at Orvionar Tech Pvt. Ltd.. Orvionar Tech Pvt. Ltd. is hiring for Business Operations Intern About the Company Orvionar Tech Pvt. Ltd. works at the intersection of education and technology, building solutions that support learning and operational ef...",
+      "raw_description": "Business Operations Internship at Orvionar Tech Pvt. Ltd.. Orvionar Tech Pvt. Ltd. is hiring for Business Operations Intern About the Company Orvionar Tech Pvt. Ltd. works at the intersection of education and technology, building solutions that support learning and operational effectiveness. The team values thoughtful execution, clear communication, and a willingness to learn while improving the experience of its users and partners. Responsibilities Support day-to-day business operations and help coordinate recurring workflows across teams. Maintain trackers, organize operational information, and prepare concise updates for internal stakeholders. Assist with research, documentation, and process reviews to identify opportunities for smoother execution. Coordinate follow-ups with relevant stakeholders and help ensure action items are completed on time. Contribute to operational projects in the EdTech and technology space, taking ownership of assigned tasks. Requirements Open to freshers with 0 years of professional experience; candidates should be motivated to learn business operations. Strong organizational, communication, and problem-solving abilities, with care for detail and dependable follow-through. Comfort with spreadsheets, written documentation, and everyday digital tools is useful. A proactive, collaborative approach and interest in education technology will help you thrive in this three-month internship. Fresher eligible (Unstop eligibility tag).",
+      "contact_email": null,
+      "outreach_dm": null,
+      "is_post": false,
+      "post_author": null,
+      "deadline": "2026-12-17T00:00:00+05:30",
+      "end_date": "2026-12-17T00:00:00+05:30",
+      "semantic_skill_gap": {
+        "method": "template",
+        "fit_percentage": "95% Core Match",
+        "gap_percentage": "5% Skill Gap",
+        "gaps": [
+          {
+            "skill": "3-Statement Financial & Unit Economics Modeling",
+            "impact": "High Impact",
+            "category": "Financial Analysis",
+            "action": "Build a dynamic Excel DCF / Unit Economics model tracking CAC, LTV, payback period, and contribution margin."
+          },
+          {
+            "skill": "Market Sizing & TAM Estimation (Top-Down/Bottom-Up)",
+            "impact": "Medium Impact",
+            "category": "Market Intelligence",
+            "action": "Calculate Total Addressable Market (TAM) for a new vertical with verifiable census and commerce benchmarks."
+          },
+          {
+            "skill": "Executive Board Deck & Memo Synthesis",
+            "impact": "High Impact",
+            "category": "Executive Communication",
+            "action": "Draft an executive 5-slide strategy proposal recommending a market expansion with risk mitigation scenarios."
+          }
+        ],
+        "bridge_roadmap": "For Orvionar Tech Pvt. Ltd.'s Business Operations Internship: Create an end-to-end merchant growth unit economics model in Excel with automated sensitivity tables and a 5-slide strategy synthesis deck.",
+        "interview_talk_track": "I bridge data pipelines and executive decision-making by distilling complex transactional metrics into clear unit economics, sensitivity curves, and strategic board presentations."
+      },
+      "skill_match_rate": 1.0,
+      "multi_source_urls": {
+        "general_india": {
+          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Business+Operations+Internship+Orvionar+Tech+Pvt.+Ltd.&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+          "Naukri": "https://www.naukri.com/business-operations-internship-jobs-in-india?k=Business+Operations+Internship+Orvionar+Tech+Pvt.+Ltd.",
+          "Indeed India": "https://in.indeed.com/jobs?q=Business+Operations+Internship+Orvionar+Tech+Pvt.+Ltd.&l=India&fromage=1",
+          "Foundit": "https://www.foundit.in/srp/results?query=Business+Operations+Internship+Orvionar+Tech+Pvt.+Ltd.&locations=India",
+          "Glassdoor": "https://www.glassdoor.co.in/Job/india-business-operations-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
+          "Shine": "https://www.shine.com/job-search/business-operations-internship-jobs-in-india",
+          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Business+Operations+Internship+Orvionar+Tech+Pvt.+Ltd."
+        },
+        "tech_startup": {
+          "Wellfound": "https://wellfound.com/jobs?role=Business+Operations+Internship&location=India",
+          "Instahyre": "https://www.instahyre.com/jobs-search?search=Business+Operations+Internship+Orvionar+Tech+Pvt.+Ltd.",
+          "Cutshort": "https://cutshort.io/jobs?query=Business+Operations+Internship",
+          "Hirist": "https://www.hirist.tech/search?keyword=Business+Operations+Internship&exp=0-2",
+          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Business+Operations+Internship"
+        },
+        "internships_freshers": {
+          "Internshala": "https://internshala.com/internships/business-operations-internship-internship/",
+          "Unstop": "https://unstop.com/internships?keyword=Business+Operations+Internship",
+          "LetsIntern": "https://www.letsintern.com/internships/business-operations-internship-internships",
+          "Apna": "https://apna.co/jobs?q=Business+Operations+Internship"
+        },
+        "data_analytics": {
+          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Business+Operations+Internship",
+          "Kaggle Jobs": "https://www.kaggle.com/jobs",
+          "AIM Jobs": "https://analyticsindiamag.com/careers/",
+          "Data Elixir": "https://dataelixir.com/jobs"
+        },
+        "remote_global": {
+          "RemoteOK": "https://remoteok.com/remote-business-operations-internship-jobs",
+          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Business+Operations+Internship",
+          "Remotive": "https://remotive.com/remote-jobs?search=Business+Operations+Internship",
+          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Business+Operations+Internship",
+          "Otta": "https://app.otta.com/jobs"
+        },
+        "direct_company_portal": "https://www.google.com/search?q=Orvionar+Tech+Pvt.+Ltd.+careers"
+      }
+    },
+    {
       "role_type": "financial analyst",
       "role_category": "Other",
       "seniority": "fresher",
@@ -707,8 +951,8 @@
       "badge": "🥉",
       "posted_at": "2026-12-02T10:49:57Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 18.431,
-      "relative_time": "18 hours ago",
+      "hours_ago": 32.1486,
+      "relative_time": "1 days ago",
       "url": "https://unstop.com/jobs/financial-analyst-neelam-enterprise-1839987",
       "direct_job_url": "https://unstop.com/jobs/financial-analyst-neelam-enterprise-1839987",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Financial+Analyst+Neelam+Enterprise&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -856,8 +1100,8 @@
       "badge": "8",
       "posted_at": "2026-12-01T08:28:45Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 44.7843,
-      "relative_time": "1 days ago",
+      "hours_ago": 58.5019,
+      "relative_time": "2 days ago",
       "url": "https://unstop.com/internships/ai-engineer-internship-dhamma-labs-1830880",
       "direct_job_url": "https://unstop.com/internships/ai-engineer-internship-dhamma-labs-1830880",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=AI+Engineer+Internship+Dhamma+Labs&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -991,7 +1235,7 @@
       "badge": "6",
       "posted_at": "2026-12-01T04:46:04Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 48.4957,
+      "hours_ago": 62.2133,
       "relative_time": "2 days ago",
       "url": "https://unstop.com/jobs/customer-operations-analyst-eclerx-1836664",
       "direct_job_url": "https://unstop.com/jobs/customer-operations-analyst-eclerx-1836664",
@@ -1120,7 +1364,7 @@
       "badge": "6",
       "posted_at": "2026-12-01T04:33:04Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 48.7124,
+      "hours_ago": 62.43,
       "relative_time": "2 days ago",
       "url": "https://unstop.com/jobs/customer-operations-analyst-eclerx-services-limited-1836672",
       "direct_job_url": "https://unstop.com/jobs/customer-operations-analyst-eclerx-services-limited-1836672",
@@ -1248,7 +1492,7 @@
       "nice_to_have": [],
       "analysis_method": "llm",
       "analysis_model": "openai/gpt-oss-20b",
-      "analysis_cached": false,
+      "analysis_cached": true,
       "experience_source": "publisher",
       "title": "Data Analyst",
       "company": "Capital Engineering",
@@ -1260,8 +1504,8 @@
       "badge": "🥈",
       "posted_at": "2026-11-30T05:27:57Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 71.7976,
-      "relative_time": "2 days ago",
+      "hours_ago": 85.5153,
+      "relative_time": "3 days ago",
       "url": "https://unstop.com/jobs/data-analyst-capital-engineering-1831061",
       "direct_job_url": "https://unstop.com/jobs/data-analyst-capital-engineering-1831061",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Capital+Engineering&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -1392,8 +1636,8 @@
       "badge": "🥈",
       "posted_at": "2026-11-30T05:17:15Z",
       "posted_at_source": "published_at",
-      "hours_ago": 71.976,
-      "relative_time": "2 days ago",
+      "hours_ago": 85.6936,
+      "relative_time": "3 days ago",
       "url": "https://unstop.com/internships/1831065",
       "direct_job_url": "https://unstop.com/internships/1831065",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Analytics+Internship+Capital+Engineering&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -1505,7 +1749,7 @@
       "badge": "8",
       "posted_at": "2026-11-30T04:27:29Z",
       "posted_at_source": "published_at",
-      "hours_ago": 72.8054,
+      "hours_ago": 86.523,
       "relative_time": "3 days ago",
       "url": "https://unstop.com/internships/1830808",
       "direct_job_url": "https://unstop.com/internships/1830808",
@@ -1630,8 +1874,8 @@
       "badge": "🥈",
       "posted_at": "2026-11-29T14:54:07Z",
       "posted_at_source": "relative_time",
-      "hours_ago": 86.3615,
-      "relative_time": "3 days ago",
+      "hours_ago": 100.0792,
+      "relative_time": "4 days ago",
       "url": "https://in.linkedin.com/jobs/view/data-analyst-intern-junior-fresher-at-inspot-it-4495389879",
       "direct_job_url": "https://in.linkedin.com/jobs/view/data-analyst-intern-junior-fresher-at-inspot-it-4495389879",
       "linkedin_url": "https://in.linkedin.com/jobs/view/data-analyst-intern-junior-fresher-at-inspot-it-4495389879",
@@ -1771,8 +2015,8 @@
       "badge": "🥈",
       "posted_at": "2026-11-29T10:39:24Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 90.6068,
-      "relative_time": "3 days ago",
+      "hours_ago": 104.3244,
+      "relative_time": "4 days ago",
       "url": "https://unstop.com/jobs/data-analyst-stage-x-space-1834119",
       "direct_job_url": "https://unstop.com/jobs/data-analyst-stage-x-space-1834119",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+stage+-+x+space&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -1911,8 +2155,8 @@
       "badge": "8",
       "posted_at": "2026-11-29T08:15:16Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 93.009,
-      "relative_time": "3 days ago",
+      "hours_ago": 106.7267,
+      "relative_time": "4 days ago",
       "url": "https://unstop.com/internships/student-mentor-help-desk-internship-ofpeople-foundation-1833646",
       "direct_job_url": "https://unstop.com/internships/student-mentor-help-desk-internship-ofpeople-foundation-1833646",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Build+AI+Agents+%E2%80%93+AI+Developer+Intern+%7C+OfEd+Ofpeople+Foundation&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -2006,273 +2250,23 @@
         "direct_company_portal": "https://www.google.com/search?q=Ofpeople+Foundation+careers"
       },
       "experience_source": "publisher"
-    },
-    {
-      "role_type": "internship",
-      "role_category": "ml_engineering",
-      "seniority": "intern",
-      "domain": "artificial_intelligence",
-      "min_years_experience": 0,
-      "max_years_experience": null,
-      "required_skills": [],
-      "nice_to_have": [],
-      "analysis_method": "llm",
-      "analysis_model": "openai/gpt-oss-20b",
-      "analysis_cached": true,
-      "title": "AI Engineer Internship",
-      "company": "Vitrina A.I.",
-      "location": "India",
-      "score": 0.848,
-      "tier": 8,
-      "category": "ML Engineering",
-      "priority": "Secondary",
-      "badge": "8",
-      "posted_at": "2026-11-28T10:37:51Z",
-      "posted_at_source": "published_at",
-      "hours_ago": 114.6326,
-      "relative_time": "4 days ago",
-      "url": "https://unstop.com/internships/1830654",
-      "direct_job_url": "https://unstop.com/internships/1830654",
-      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=AI+Engineer+Internship+Vitrina+A.I.&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-      "naukri_url": "https://www.naukri.com/ai-engineer-internship-jobs-in-india",
-      "company_url": "https://unstop.com/internships/1830654",
-      "source_type": "Unstop",
-      "source_domain": "unstop.com",
-      "company_job_verified": false,
-      "job_publisher": null,
-      "location_unverified": false,
-      "is_fresher": true,
-      "is_internship": true,
-      "matched_skills": [],
-      "missing_skills": [],
-      "description": "AI Engineer Internship at Vitrina A.I. in India. Active hiring opportunity on Unstop (Deadline: 2026-12-11).",
-      "raw_description": "AI Engineer Internship at Vitrina A.I. in India. Active hiring opportunity on Unstop (Deadline: 2026-12-11).",
-      "contact_email": null,
-      "outreach_dm": null,
-      "is_post": false,
-      "post_author": null,
-      "deadline": "2026-12-11T00:00:00+05:30",
-      "end_date": "2026-12-11T00:00:00+05:30",
-      "semantic_skill_gap": {
-        "method": "template",
-        "fit_percentage": "85% Core Match",
-        "gap_percentage": "15% Skill Gap",
-        "gaps": [
-          {
-            "skill": "FastAPI REST Serving & Latency Optimization",
-            "impact": "High Impact",
-            "category": "Model Serving",
-            "action": "Wrap a scikit-learn or ONNX model in an async FastAPI service with request validation & batching."
-          },
-          {
-            "skill": "Docker Containerization & Multi-Stage Builds",
-            "impact": "High Impact",
-            "category": "DevOps / Packaging",
-            "action": "Write an optimized Dockerfile with minimal image size and non-root security principles."
-          },
-          {
-            "skill": "Model Registry & Drift Monitoring (MLflow / Evidently)",
-            "impact": "Medium Impact",
-            "category": "MLOps",
-            "action": "Track model artifacts in MLflow and log data drift metrics on incoming inference batches."
-          }
-        ],
-        "bridge_roadmap": "For Vitrina A.I.'s AI Engineer Internship: Deploy a containerized model inference microservice on Render or AWS ECS with a health check endpoint, Swagger docs, and GitHub Actions CI/CD.",
-        "interview_talk_track": "I focus on the entire lifecycle of applied models, building production-ready FastAPI endpoints with Docker, automated schema validation, and health monitoring."
-      },
-      "skill_match_rate": 1.0,
-      "multi_source_urls": {
-        "general_india": {
-          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=AI+Engineer+Internship+Vitrina+A.I.&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-          "Naukri": "https://www.naukri.com/ai-engineer-internship-jobs-in-india?k=AI+Engineer+Internship+Vitrina+A.I.",
-          "Indeed India": "https://in.indeed.com/jobs?q=AI+Engineer+Internship+Vitrina+A.I.&l=India&fromage=1",
-          "Foundit": "https://www.foundit.in/srp/results?query=AI+Engineer+Internship+Vitrina+A.I.&locations=India",
-          "Glassdoor": "https://www.glassdoor.co.in/Job/india-ai-engineer-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
-          "Shine": "https://www.shine.com/job-search/ai-engineer-internship-jobs-in-india",
-          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=AI+Engineer+Internship+Vitrina+A.I."
-        },
-        "tech_startup": {
-          "Wellfound": "https://wellfound.com/jobs?role=AI+Engineer+Internship&location=India",
-          "Instahyre": "https://www.instahyre.com/jobs-search?search=AI+Engineer+Internship+Vitrina+A.I.",
-          "Cutshort": "https://cutshort.io/jobs?query=AI+Engineer+Internship",
-          "Hirist": "https://www.hirist.tech/search?keyword=AI+Engineer+Internship&exp=0-2",
-          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=AI+Engineer+Internship"
-        },
-        "internships_freshers": {
-          "Internshala": "https://internshala.com/internships/ai-engineer-internship-internship/",
-          "Unstop": "https://unstop.com/internships?keyword=AI+Engineer+Internship",
-          "LetsIntern": "https://www.letsintern.com/internships/ai-engineer-internship-internships",
-          "Apna": "https://apna.co/jobs?q=AI+Engineer+Internship"
-        },
-        "data_analytics": {
-          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=AI+Engineer+Internship",
-          "Kaggle Jobs": "https://www.kaggle.com/jobs",
-          "AIM Jobs": "https://analyticsindiamag.com/careers/",
-          "Data Elixir": "https://dataelixir.com/jobs"
-        },
-        "remote_global": {
-          "RemoteOK": "https://remoteok.com/remote-ai-engineer-internship-jobs",
-          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=AI+Engineer+Internship",
-          "Remotive": "https://remotive.com/remote-jobs?search=AI+Engineer+Internship",
-          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=AI+Engineer+Internship",
-          "Otta": "https://app.otta.com/jobs"
-        },
-        "direct_company_portal": "https://www.google.com/search?q=Vitrina+A.I.+careers"
-      }
-    },
-    {
-      "role_type": "data science internship",
-      "role_category": "Data Science",
-      "seniority": "intern",
-      "min_years_experience": 0,
-      "max_years_experience": null,
-      "required_skills": [
-        "data_cleaning",
-        "data_organization",
-        "data_analysis",
-        "data_visualization",
-        "communication",
-        "collaboration",
-        "attention_to_detail",
-        "curiosity",
-        "analytical_thinking",
-        "willingness_to_learn"
-      ],
-      "nice_to_have": [],
-      "domain": "technology",
-      "analysis_method": "llm",
-      "analysis_cached": true,
-      "experience_source": "publisher",
-      "title": "Data Science Internship",
-      "company": "Sclaria",
-      "location": "Remote (verify location eligibility)",
-      "score": 0.666,
-      "tier": 2,
-      "category": "Data Science",
-      "priority": "Primary",
-      "badge": "🥈",
-      "posted_at": "2026-11-28T06:24:38Z",
-      "posted_at_source": "approved_date",
-      "hours_ago": 118.8529,
-      "relative_time": "4 days ago",
-      "url": "https://unstop.com/internships/data-science-internship-sclaria-1831938",
-      "direct_job_url": "https://unstop.com/internships/data-science-internship-sclaria-1831938",
-      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Science+Internship+Sclaria&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-      "naukri_url": "https://www.naukri.com/data-science-internship-jobs-in-india",
-      "company_url": "https://unstop.com/internships/data-science-internship-sclaria-1831938",
-      "source_type": "Unstop",
-      "source_domain": "unstop.com",
-      "company_job_verified": false,
-      "job_publisher": null,
-      "location_unverified": true,
-      "is_fresher": true,
-      "is_internship": true,
-      "matched_skills": [
-        "communication",
-        "analytical_thinking"
-      ],
-      "missing_skills": [
-        "data_cleaning",
-        "data_organization",
-        "data_analysis",
-        "data_visualization",
-        "collaboration",
-        "attention_to_detail",
-        "curiosity",
-        "willingness_to_learn"
-      ],
-      "description": "Data Science Internship at Sclaria. Sclaria is hiring for Data Science Intern! About the Company: Sclaria is seeking a curious and motivated Data Science Intern to contribute to technology-focused work. The team values thoughtful analysis, clear communication, and a practical app...",
-      "raw_description": "Data Science Internship at Sclaria. Sclaria is hiring for Data Science Intern! About the Company: Sclaria is seeking a curious and motivated Data Science Intern to contribute to technology-focused work. The team values thoughtful analysis, clear communication, and a practical approach to solving problems with data. This remote internship offers a fresher the opportunity to build experience while supporting meaningful projects. Responsibilities: Assist with collecting, cleaning, and organizing datasets for analysis. Explore data to identify patterns, trends, and potential insights. Support the preparation of analyses, visualizations, and concise findings for the team. Work with team members to understand project questions and document methods and results. Handle data carefully and contribute to reliable, reproducible work. Requirements: Applicants should be freshers interested in data science and technology. Bring curiosity, analytical thinking, attention to detail, and a willingness to learn. Be able to communicate observations clearly and collaborate effectively in a remote environment. No prior professional experience is required for this internship. This is a paid, full-time remote internship for six months, with a monthly stipend of ₹22,000. Fresher eligible (Unstop eligibility tag).",
-      "contact_email": null,
-      "outreach_dm": null,
-      "is_post": false,
-      "post_author": null,
-      "deadline": "2026-12-12T00:00:00+05:30",
-      "end_date": "2026-12-12T00:00:00+05:30",
-      "semantic_skill_gap": {
-        "method": "template",
-        "fit_percentage": "70% Core Match",
-        "gap_percentage": "30% Skill Gap",
-        "gaps": [
-          {
-            "skill": "Causal Inference & Uplift Modeling",
-            "impact": "High Impact",
-            "category": "Experimentation",
-            "action": "Perform synthetic difference-in-differences or inverse probability weighting on a user churn dataset."
-          },
-          {
-            "skill": "A/B Testing Power Analysis & Sample Sizing",
-            "impact": "High Impact",
-            "category": "Product Analytics",
-            "action": "Simulate two-sample hypothesis testing in Python, calculating minimum detectable effect (MDE) and alpha/beta trade-offs."
-          },
-          {
-            "skill": "Advanced Feature Engineering & Imbalance",
-            "impact": "Medium Impact",
-            "category": "Modeling",
-            "action": "Implement SMOTE, Focal Loss, and Precision-Recall AUC curves for high-skew classification."
-          }
-        ],
-        "bridge_roadmap": "For Sclaria's Data Science Internship: Construct an end-to-end user behavioral experiment simulation notebook in Python & SQL with synthetic A/B test results and statistical significance testing.",
-        "interview_talk_track": "I bridge the gap between predictive modeling and business impact by designing controlled hypothesis tests and estimating counterfactual treatment effects beyond standard correlation."
-      },
-      "analysis_model": "openai/gpt-oss-20b",
-      "skill_match_rate": 0.2,
-      "multi_source_urls": {
-        "general_india": {
-          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Data+Science+Internship+Sclaria&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-          "Naukri": "https://www.naukri.com/data-science-internship-jobs-in-india?k=Data+Science+Internship+Sclaria",
-          "Indeed India": "https://in.indeed.com/jobs?q=Data+Science+Internship+Sclaria&l=India&fromage=1",
-          "Foundit": "https://www.foundit.in/srp/results?query=Data+Science+Internship+Sclaria&locations=India",
-          "Glassdoor": "https://www.glassdoor.co.in/Job/india-data-science-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
-          "Shine": "https://www.shine.com/job-search/data-science-internship-jobs-in-india",
-          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Data+Science+Internship+Sclaria"
-        },
-        "tech_startup": {
-          "Wellfound": "https://wellfound.com/jobs?role=Data+Science+Internship&location=India",
-          "Instahyre": "https://www.instahyre.com/jobs-search?search=Data+Science+Internship+Sclaria",
-          "Cutshort": "https://cutshort.io/jobs?query=Data+Science+Internship",
-          "Hirist": "https://www.hirist.tech/search?keyword=Data+Science+Internship&exp=0-2",
-          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Data+Science+Internship"
-        },
-        "internships_freshers": {
-          "Internshala": "https://internshala.com/internships/data-science-internship-internship/",
-          "Unstop": "https://unstop.com/internships?keyword=Data+Science+Internship",
-          "LetsIntern": "https://www.letsintern.com/internships/data-science-internship-internships",
-          "Apna": "https://apna.co/jobs?q=Data+Science+Internship"
-        },
-        "data_analytics": {
-          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Data+Science+Internship",
-          "Kaggle Jobs": "https://www.kaggle.com/jobs",
-          "AIM Jobs": "https://analyticsindiamag.com/careers/",
-          "Data Elixir": "https://dataelixir.com/jobs"
-        },
-        "remote_global": {
-          "RemoteOK": "https://remoteok.com/remote-data-science-internship-jobs",
-          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Data+Science+Internship",
-          "Remotive": "https://remotive.com/remote-jobs?search=Data+Science+Internship",
-          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Data+Science+Internship",
-          "Otta": "https://app.otta.com/jobs"
-        },
-        "direct_company_portal": "https://www.google.com/search?q=Sclaria+careers"
-      }
     }
   ],
   "stats": {
     "total_jobs_evaluated": 12,
-    "primary_matches": 8,
-    "secondary_matches": 4,
+    "primary_matches": 9,
+    "secondary_matches": 3,
     "adjacent_matches": 0,
     "full_time_matches": 5,
     "internship_matches": 7,
-    "last_sync": "2026-12-03T05:15:48Z"
+    "last_sync": "2026-12-03T18:58:55Z"
   },
   "total_jobs": 12,
-  "last_updated": "2026-12-03T05:15:48Z",
-  "last_remotive_sync": "2026-12-03T05:14Z",
-  "last_himalayas_sync": "2026-12-03T05:14Z",
+  "last_updated": "2026-12-03T18:58:55Z",
+  "last_remotive_sync": "2026-12-03T18:57Z",
+  "last_himalayas_sync": "2026-12-03T18:57Z",
   "last_adzuna_sync": "2026-12-02T09:32Z",
   "last_jsearch_sync": "2026-12-02T09:32Z",
-  "last_linkedin_sync": "2026-12-03T05:14Z",
-  "last_unstop_sync": "2026-12-03T05:14Z"
+  "last_linkedin_sync": "2026-12-03T18:57Z",
+  "last_unstop_sync": "2026-12-03T18:57Z"
 }
