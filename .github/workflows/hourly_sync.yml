@@ -12,6 +12,11 @@ on:
       - 'hourly_pipeline.py'
       - 'profile.json'
       - 'requirements.txt'
+      - 'index.html'
+      - 'app.js'
+      - 'docs/index.html'
+      - 'docs/app.js'
+      - 'vercel.json'
       - '.github/workflows/hourly_sync.yml'
   workflow_dispatch:        # Allows instant 1-click trigger from GitHub Actions
   repository_dispatch:      # Allows instant trigger via incoming webhooks from external ATS/APIs
