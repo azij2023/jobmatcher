@@ -678,6 +678,176 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
   },
   "jobs": [
     {
+      "role_type": "machine_learning_developer",
+      "role_category": "ml_engineering",
+      "seniority": "junior",
+      "min_years_experience": 0,
+      "max_years_experience": 2,
+      "required_skills": [
+        "python",
+        "numpy",
+        "pandas",
+        "scikit_learn",
+        "machine_learning_algorithms",
+        "supervised_learning",
+        "unsupervised_learning",
+        "statistics",
+        "probability",
+        "linear_algebra",
+        "data_preprocessing",
+        "feature_engineering",
+        "model_evaluation",
+        "sql",
+        "git",
+        "communication",
+        "teamwork",
+        "problem_solving",
+        "debugging",
+        "remote_work"
+      ],
+      "nice_to_have": [
+        "tensorflow",
+        "pytorch",
+        "deep_learning",
+        "generative_ai",
+        "rest_api",
+        "docker",
+        "cloud_platforms",
+        "ml_pipelines",
+        "jupyter_notebook",
+        "responsible_ai",
+        "bias_awareness",
+        "model_reliability",
+        "model_monitoring",
+        "data_quality",
+        "ai_assisted_development_tools",
+        "software_integration",
+        "backend_application",
+        "cloud_deployment"
+      ],
+      "domain": "data_and_ai",
+      "analysis_method": "llm",
+      "analysis_cached": false,
+      "experience_source": null,
+      "title": "Machine Learning Developer",
+      "company": "Data Eminence",
+      "location": "India",
+      "score": 0.811,
+      "tier": 8,
+      "category": "ML Engineering",
+      "priority": "Secondary",
+      "badge": "8",
+      "posted_at": "2026-12-06T16:39:54Z",
+      "posted_at_source": "relative_time",
+      "hours_ago": 12.0061,
+      "relative_time": "12 hours ago",
+      "url": "https://in.linkedin.com/jobs/view/machine-learning-developer-at-data-eminence-4497793797",
+      "direct_job_url": "https://in.linkedin.com/jobs/view/machine-learning-developer-at-data-eminence-4497793797",
+      "linkedin_url": "https://in.linkedin.com/jobs/view/machine-learning-developer-at-data-eminence-4497793797",
+      "naukri_url": "https://www.naukri.com/machine-learning-developer-jobs-in-india",
+      "company_url": "https://in.linkedin.com/jobs/view/machine-learning-developer-at-data-eminence-4497793797",
+      "source_type": "LinkedIn",
+      "source_domain": "linkedin.com",
+      "company_job_verified": false,
+      "job_publisher": null,
+      "location_unverified": false,
+      "is_fresher": true,
+      "is_internship": false,
+      "matched_skills": [
+        "python",
+        "numpy",
+        "pandas",
+        "scikit_learn",
+        "statistics",
+        "sql",
+        "git",
+        "communication",
+        "problem_solving"
+      ],
+      "missing_skills": [
+        "machine_learning_algorithms",
+        "supervised_learning",
+        "unsupervised_learning",
+        "probability",
+        "linear_algebra",
+        "data_preprocessing",
+        "feature_engineering",
+        "model_evaluation",
+        "teamwork",
+        "debugging",
+        "remote_work"
+      ],
+      "description": "Join Data Eminence as a remote Machine Learning Developer and contribute to developing intelligent, data-driven solutions that automate processes, identify patterns, and support informed business decisions. You will work on data preprocessing, model development, training, evaluat...",
+      "raw_description": "Join Data Eminence as a remote Machine Learning Developer and contribute to developing intelligent, data-driven solutions that automate processes, identify patterns, and support informed business decisions. You will work on data preprocessing, model development, training, evaluation, optimization, and deployment of machine learning solutions. The ideal candidate has a strong foundation in Python, mathematics, statistics, and machine learning concepts. This role provides hands-on experience with real-world datasets, predictive modeling, machine learning pipelines, AI technologies, and software integration. Full Description At Data Eminence , we use data and emerging technologies to develop practical solutions for complex business problems. As a Machine Learning Engineer, you will collaborate with data analysts, software developers, and other technical teams to design, implement, and maintain machine learning models and intelligent applications. Your responsibilities will include: Collect, clean, preprocess, and analyze structured and unstructured datasets. Develop and implement machine learning models for classification, regression, clustering, and prediction. Apply supervised and unsupervised learning techniques. Perform feature engineering, feature selection, and data transformation. Train, validate, and evaluate machine learning models using appropriate performance metrics. Experiment with different algorithms, architectures, and hyperparameters. Develop reusable machine learning pipelines and workflows. Work with Python libraries and machine learning frameworks. Analyze model performance and identify opportunities for improvement. Integrate trained models into backend applications and APIs. Assist with deploying machine learning models into production environments. Monitor model performance, accuracy, and data quality. Document experiments, model configurations, and technical implementations. Collaborate with software engineers to integrate AI-powered functionality into applications. Research emerging machine learning, deep learning, and generative AI technologies. Follow responsible AI practices, including data privacy, bias awareness, and model reliability. We believe in learning by doing. You will gain practical experience with Python, NumPy, Pandas, Scikit-learn, TensorFlow, PyTorch, SQL, Jupyter Notebook, feature engineering, model evaluation, REST APIs, Docker, cloud platforms, ML pipelines, and AI-assisted development tools . This is a hands-on role where you will work through the complete machine learning lifecycle, from preparing data and experimenting with algorithms to evaluating models and integrating intelligent solutions into real applications. Requirements Bachelor's degree in Computer Science, Information Technology, Engineering, Mathematics, Statistics, or a related field. 0–2 years of experience in machine learning, artificial intelligence, data science, or relevant projects. Strong programming skills in Python. Understanding of machine learning algorithms and fundamental concepts. Knowledge of supervised and unsupervised learning techniques. Basic understanding of statistics, probability, and linear algebra. Familiarity with NumPy, Pandas, and Scikit-learn. Knowledge of TensorFlow or PyTorch is a plus. Understanding of data preprocessing and feature engineering. Familiarity with model evaluation metrics and validation techniques. Basic knowledge of SQL and databases. Familiarity with Git and GitHub. Knowledge of REST APIs, Docker, or cloud deployment is an advantage. Strong analytical, problem-solving, and debugging skills. Good communication and teamwork abilities. Ability to work independently and collaborate effectively in a remote environment. Benefits Competitive salary based on skills and experience. Fully remote work flexibility. Paid time off and holidays. Professional development and learning opportunities. Company-provided equipment where applicable. Exposure to modern machine learning, AI, and cloud technologies. Opportunities to work on real-world machine learning projects. Supportive and collaborative remote work environment.",
+      "contact_email": null,
+      "outreach_dm": null,
+      "is_post": false,
+      "post_author": null,
+      "deadline": null,
+      "end_date": null,
+      "semantic_skill_gap": {
+        "method": "template",
+        "fit_percentage": "95% Core Match",
+        "gap_percentage": "5% Skill Gap",
+        "gaps": [
+          {
+            "skill": "FastAPI REST Serving & Latency Optimization",
+            "impact": "High Impact",
+            "category": "Model Serving",
+            "action": "Wrap a scikit-learn or ONNX model in an async FastAPI service with request validation & batching."
+          },
+          {
+            "skill": "Model Registry & Drift Monitoring (MLflow / Evidently)",
+            "impact": "Medium Impact",
+            "category": "MLOps",
+            "action": "Track model artifacts in MLflow and log data drift metrics on incoming inference batches."
+          }
+        ],
+        "bridge_roadmap": "For Data Eminence's Machine Learning Developer: Deploy a containerized model inference microservice on Render or AWS ECS with a health check endpoint, Swagger docs, and GitHub Actions CI/CD.",
+        "interview_talk_track": "I focus on the entire lifecycle of applied models, building production-ready FastAPI endpoints with Docker, automated schema validation, and health monitoring."
+      },
+      "analysis_model": "openai/gpt-oss-20b",
+      "skill_match_rate": 0.45,
+      "multi_source_urls": {
+        "general_india": {
+          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Machine+Learning+Developer+Data+Eminence&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+          "Naukri": "https://www.naukri.com/machine-learning-developer-jobs-in-india?k=Machine+Learning+Developer+Data+Eminence",
+          "Indeed India": "https://in.indeed.com/jobs?q=Machine+Learning+Developer+Data+Eminence&l=India&fromage=1",
+          "Foundit": "https://www.foundit.in/srp/results?query=Machine+Learning+Developer+Data+Eminence&locations=India",
+          "Glassdoor": "https://www.glassdoor.co.in/Job/india-machine-learning-developer-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
+          "Shine": "https://www.shine.com/job-search/machine-learning-developer-jobs-in-india",
+          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Machine+Learning+Developer+Data+Eminence"
+        },
+        "tech_startup": {
+          "Wellfound": "https://wellfound.com/jobs?role=Machine+Learning+Developer&location=India",
+          "Instahyre": "https://www.instahyre.com/jobs-search?search=Machine+Learning+Developer+Data+Eminence",
+          "Cutshort": "https://cutshort.io/jobs?query=Machine+Learning+Developer",
+          "Hirist": "https://www.hirist.tech/search?keyword=Machine+Learning+Developer&exp=0-2",
+          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Machine+Learning+Developer"
+        },
+        "internships_freshers": {
+          "Internshala": "https://internshala.com/internships/machine-learning-developer-internship/",
+          "Unstop": "https://unstop.com/internships?keyword=Machine+Learning+Developer",
+          "LetsIntern": "https://www.letsintern.com/internships/machine-learning-developer-internships",
+          "Apna": "https://apna.co/jobs?q=Machine+Learning+Developer"
+        },
+        "data_analytics": {
+          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Machine+Learning+Developer",
+          "Kaggle Jobs": "https://www.kaggle.com/jobs",
+          "AIM Jobs": "https://analyticsindiamag.com/careers/",
+          "Data Elixir": "https://dataelixir.com/jobs"
+        },
+        "remote_global": {
+          "RemoteOK": "https://remoteok.com/remote-machine-learning-developer-jobs",
+          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Machine+Learning+Developer",
+          "Remotive": "https://remotive.com/remote-jobs?search=Machine+Learning+Developer",
+          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Machine+Learning+Developer",
+          "Otta": "https://app.otta.com/jobs"
+        },
+        "direct_company_portal": "https://www.google.com/search?q=Data+Eminence+careers"
+      }
+    },
+    {
       "role_type": "data analyst internship",
       "role_category": "Data Science",
       "seniority": "intern",
@@ -717,7 +887,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-05T18:08:12Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 29.3591,
+      "hours_ago": 34.5344,
       "relative_time": "1 days ago",
       "url": "https://unstop.com/internships/data-analyst-internship-kisan-udyog-1845210",
       "direct_job_url": "https://unstop.com/internships/data-analyst-internship-kisan-udyog-1845210",
@@ -853,7 +1023,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-04T19:00:23Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 52.4894,
+      "hours_ago": 57.6647,
       "relative_time": "2 days ago",
       "url": "https://unstop.com/internships/data-science-internship-vortizo-ai-1844077",
       "direct_job_url": "https://unstop.com/internships/data-science-internship-vortizo-ai-1844077",
@@ -992,7 +1162,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "9",
       "posted_at": "2026-12-04T14:16:53Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 57.2144,
+      "hours_ago": 62.3897,
       "relative_time": "2 days ago",
       "url": "https://unstop.com/internships/data-engineer-internship-flatuiux-1843162",
       "direct_job_url": "https://unstop.com/internships/data-engineer-internship-flatuiux-1843162",
@@ -1122,7 +1292,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-04T12:56:13Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 58.5588,
+      "hours_ago": 63.7342,
       "relative_time": "2 days ago",
       "url": "https://unstop.com/internships/data-analyst-internship-stackcart-1843741",
       "direct_job_url": "https://unstop.com/internships/data-analyst-internship-stackcart-1843741",
@@ -1254,7 +1424,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-04T11:44:16Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 59.758,
+      "hours_ago": 64.9333,
       "relative_time": "2 days ago",
       "url": "https://unstop.com/internships/data-analyst-internship-rigbuzz-1843606",
       "direct_job_url": "https://unstop.com/internships/data-analyst-internship-rigbuzz-1843606",
@@ -1357,6 +1527,134 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       }
     },
     {
+      "role_type": "data analyst intern",
+      "role_category": "data science",
+      "seniority": "intern",
+      "domain": "information_technology",
+      "min_years_experience": 0,
+      "max_years_experience": null,
+      "required_skills": [
+        "excel",
+        "sql"
+      ],
+      "nice_to_have": [
+        "python",
+        "power_bi",
+        "tableau",
+        "pandas",
+        "data_visualization",
+        "dashboards",
+        "data_cleaning"
+      ],
+      "analysis_method": "llm",
+      "analysis_model": "openai/gpt-oss-20b",
+      "analysis_cached": true,
+      "experience_source": null,
+      "title": "Data Analyst Intern (Freshers & College Students)",
+      "company": "Inspot IT",
+      "location": "India",
+      "score": 1.0,
+      "tier": 2,
+      "category": "Data Science",
+      "priority": "Primary",
+      "badge": "🥈",
+      "posted_at": "2026-12-04T04:39:48Z",
+      "posted_at_source": "relative_time",
+      "hours_ago": 72.0078,
+      "relative_time": "3 days ago",
+      "url": "https://in.linkedin.com/jobs/view/data-analyst-intern-freshers-college-students-at-inspot-it-4497109862",
+      "direct_job_url": "https://in.linkedin.com/jobs/view/data-analyst-intern-freshers-college-students-at-inspot-it-4497109862",
+      "linkedin_url": "https://in.linkedin.com/jobs/view/data-analyst-intern-freshers-college-students-at-inspot-it-4497109862",
+      "naukri_url": "https://www.naukri.com/data-analyst-intern-jobs-in-india",
+      "company_url": "https://in.linkedin.com/jobs/view/data-analyst-intern-freshers-college-students-at-inspot-it-4497109862",
+      "source_type": "LinkedIn",
+      "source_domain": "linkedin.com",
+      "company_job_verified": false,
+      "job_publisher": null,
+      "location_unverified": false,
+      "is_fresher": true,
+      "is_internship": true,
+      "matched_skills": [
+        "excel",
+        "sql"
+      ],
+      "missing_skills": [],
+      "description": "Data Analyst Intern (Freshers & College Students) Company: Inspot IT Work Mode: Remote Job Type: Internship Experience: Fresher / Entry-Level About the Role Inspot IT is looking for enthusiastic beginners interested in data analysis, data visualization, and business intelligence ...",
+      "raw_description": "Data Analyst Intern (Freshers & College Students) Company: Inspot IT Work Mode: Remote Job Type: Internship Experience: Fresher / Entry-Level About the Role Inspot IT is looking for enthusiastic beginners interested in data analysis, data visualization, and business intelligence to join as Data Analyst Interns. Key Responsibilities Learn data analysis fundamentals. Work with Excel and SQL for data handling. Perform basic data cleaning and analysis. Create reports and dashboards. Explore data visualization tools. Identify trends and insights from datasets. Complete assigned tasks and practical projects. Eligibility College students or recent graduates. Basic knowledge of Excel is preferred. Interest in data analysis and problem-solving. Basic understanding of SQL or Python is an advantage. Freshers are welcome to apply. Optional Skills: MS Excel, SQL, Python, Power BI, Tableau, Pandas. What You Will Gain Hands-on data analysis project experience. Practical knowledge of industry tools. Mentorship and industry exposure. Portfolio-building opportunities. Internship experience and career growth. No prior professional experience required.",
+      "contact_email": null,
+      "outreach_dm": null,
+      "is_post": false,
+      "post_author": null,
+      "deadline": null,
+      "end_date": null,
+      "semantic_skill_gap": {
+        "method": "template",
+        "fit_percentage": "95% Core Match",
+        "gap_percentage": "5% Skill Gap",
+        "gaps": [
+          {
+            "skill": "Causal Inference & Uplift Modeling",
+            "impact": "High Impact",
+            "category": "Experimentation",
+            "action": "Perform synthetic difference-in-differences or inverse probability weighting on a user churn dataset."
+          },
+          {
+            "skill": "A/B Testing Power Analysis & Sample Sizing",
+            "impact": "High Impact",
+            "category": "Product Analytics",
+            "action": "Simulate two-sample hypothesis testing in Python, calculating minimum detectable effect (MDE) and alpha/beta trade-offs."
+          },
+          {
+            "skill": "Advanced Feature Engineering & Imbalance",
+            "impact": "Medium Impact",
+            "category": "Modeling",
+            "action": "Implement SMOTE, Focal Loss, and Precision-Recall AUC curves for high-skew classification."
+          }
+        ],
+        "bridge_roadmap": "For Inspot IT's Data Analyst Intern (Freshers & College Students): Construct an end-to-end user behavioral experiment simulation notebook in Python & SQL with synthetic A/B test results and statistical significance testing.",
+        "interview_talk_track": "I bridge the gap between predictive modeling and business impact by designing controlled hypothesis tests and estimating counterfactual treatment effects beyond standard correlation."
+      },
+      "skill_match_rate": 1.0,
+      "multi_source_urls": {
+        "general_india": {
+          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Intern+Inspot+IT&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+          "Naukri": "https://www.naukri.com/data-analyst-intern-jobs-in-india?k=Data+Analyst+Intern+Inspot+IT",
+          "Indeed India": "https://in.indeed.com/jobs?q=Data+Analyst+Intern+Inspot+IT&l=India&fromage=1",
+          "Foundit": "https://www.foundit.in/srp/results?query=Data+Analyst+Intern+Inspot+IT&locations=India",
+          "Glassdoor": "https://www.glassdoor.co.in/Job/india-data-analyst-intern-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
+          "Shine": "https://www.shine.com/job-search/data-analyst-intern-jobs-in-india",
+          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Data+Analyst+Intern+Inspot+IT"
+        },
+        "tech_startup": {
+          "Wellfound": "https://wellfound.com/jobs?role=Data+Analyst+Intern&location=India",
+          "Instahyre": "https://www.instahyre.com/jobs-search?search=Data+Analyst+Intern+Inspot+IT",
+          "Cutshort": "https://cutshort.io/jobs?query=Data+Analyst+Intern",
+          "Hirist": "https://www.hirist.tech/search?keyword=Data+Analyst+Intern&exp=0-2",
+          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Data+Analyst+Intern"
+        },
+        "internships_freshers": {
+          "Internshala": "https://internshala.com/internships/data-analyst-intern-internship/",
+          "Unstop": "https://unstop.com/internships?keyword=Data+Analyst+Intern",
+          "LetsIntern": "https://www.letsintern.com/internships/data-analyst-intern-internships",
+          "Apna": "https://apna.co/jobs?q=Data+Analyst+Intern"
+        },
+        "data_analytics": {
+          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Data+Analyst+Intern",
+          "Kaggle Jobs": "https://www.kaggle.com/jobs",
+          "AIM Jobs": "https://analyticsindiamag.com/careers/",
+          "Data Elixir": "https://dataelixir.com/jobs"
+        },
+        "remote_global": {
+          "RemoteOK": "https://remoteok.com/remote-data-analyst-intern-jobs",
+          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Data+Analyst+Intern",
+          "Remotive": "https://remotive.com/remote-jobs?search=Data+Analyst+Intern",
+          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Data+Analyst+Intern",
+          "Otta": "https://app.otta.com/jobs"
+        },
+        "direct_company_portal": "https://www.google.com/search?q=Inspot+IT+careers"
+      }
+    },
+    {
       "role_type": "ai trainer internship",
       "role_category": "other",
       "seniority": "intern",
@@ -1385,7 +1683,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥇",
       "posted_at": "2026-12-03T11:54:30Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 83.5874,
+      "hours_ago": 88.7628,
       "relative_time": "3 days ago",
       "url": "https://unstop.com/internships/ai-trainer-internship-biforgence-private-limited-1842012",
       "direct_job_url": "https://unstop.com/internships/ai-trainer-internship-biforgence-private-limited-1842012",
@@ -1486,134 +1784,6 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       }
     },
     {
-      "role_type": "data analyst intern",
-      "role_category": "data science",
-      "seniority": "intern",
-      "domain": "information_technology",
-      "min_years_experience": 0,
-      "max_years_experience": null,
-      "required_skills": [
-        "excel",
-        "sql"
-      ],
-      "nice_to_have": [
-        "python",
-        "power_bi",
-        "tableau",
-        "pandas",
-        "data_visualization",
-        "dashboards",
-        "data_cleaning"
-      ],
-      "analysis_method": "llm",
-      "analysis_model": "openai/gpt-oss-20b",
-      "analysis_cached": true,
-      "experience_source": null,
-      "title": "Data Analyst Intern (Freshers & College Students)",
-      "company": "Inspot IT",
-      "location": "India",
-      "score": 1.0,
-      "tier": 2,
-      "category": "Data Science",
-      "priority": "Primary",
-      "badge": "🥈",
-      "posted_at": "2026-12-03T10:55:18Z",
-      "posted_at_source": "relative_time",
-      "hours_ago": 84.5741,
-      "relative_time": "3 days ago",
-      "url": "https://in.linkedin.com/jobs/view/data-analyst-intern-freshers-college-students-at-inspot-it-4497109862",
-      "direct_job_url": "https://in.linkedin.com/jobs/view/data-analyst-intern-freshers-college-students-at-inspot-it-4497109862",
-      "linkedin_url": "https://in.linkedin.com/jobs/view/data-analyst-intern-freshers-college-students-at-inspot-it-4497109862",
-      "naukri_url": "https://www.naukri.com/data-analyst-intern-jobs-in-india",
-      "company_url": "https://in.linkedin.com/jobs/view/data-analyst-intern-freshers-college-students-at-inspot-it-4497109862",
-      "source_type": "LinkedIn",
-      "source_domain": "linkedin.com",
-      "company_job_verified": false,
-      "job_publisher": null,
-      "location_unverified": false,
-      "is_fresher": true,
-      "is_internship": true,
-      "matched_skills": [
-        "excel",
-        "sql"
-      ],
-      "missing_skills": [],
-      "description": "Data Analyst Intern (Freshers & College Students) Company: Inspot IT Work Mode: Remote Job Type: Internship Experience: Fresher / Entry-Level About the Role Inspot IT is looking for enthusiastic beginners interested in data analysis, data visualization, and business intelligence ...",
-      "raw_description": "Data Analyst Intern (Freshers & College Students) Company: Inspot IT Work Mode: Remote Job Type: Internship Experience: Fresher / Entry-Level About the Role Inspot IT is looking for enthusiastic beginners interested in data analysis, data visualization, and business intelligence to join as Data Analyst Interns. Key Responsibilities Learn data analysis fundamentals. Work with Excel and SQL for data handling. Perform basic data cleaning and analysis. Create reports and dashboards. Explore data visualization tools. Identify trends and insights from datasets. Complete assigned tasks and practical projects. Eligibility College students or recent graduates. Basic knowledge of Excel is preferred. Interest in data analysis and problem-solving. Basic understanding of SQL or Python is an advantage. Freshers are welcome to apply. Optional Skills: MS Excel, SQL, Python, Power BI, Tableau, Pandas. What You Will Gain Hands-on data analysis project experience. Practical knowledge of industry tools. Mentorship and industry exposure. Portfolio-building opportunities. Internship experience and career growth. No prior professional experience required.",
-      "contact_email": null,
-      "outreach_dm": null,
-      "is_post": false,
-      "post_author": null,
-      "deadline": null,
-      "end_date": null,
-      "semantic_skill_gap": {
-        "method": "template",
-        "fit_percentage": "95% Core Match",
-        "gap_percentage": "5% Skill Gap",
-        "gaps": [
-          {
-            "skill": "Causal Inference & Uplift Modeling",
-            "impact": "High Impact",
-            "category": "Experimentation",
-            "action": "Perform synthetic difference-in-differences or inverse probability weighting on a user churn dataset."
-          },
-          {
-            "skill": "A/B Testing Power Analysis & Sample Sizing",
-            "impact": "High Impact",
-            "category": "Product Analytics",
-            "action": "Simulate two-sample hypothesis testing in Python, calculating minimum detectable effect (MDE) and alpha/beta trade-offs."
-          },
-          {
-            "skill": "Advanced Feature Engineering & Imbalance",
-            "impact": "Medium Impact",
-            "category": "Modeling",
-            "action": "Implement SMOTE, Focal Loss, and Precision-Recall AUC curves for high-skew classification."
-          }
-        ],
-        "bridge_roadmap": "For Inspot IT's Data Analyst Intern (Freshers & College Students): Construct an end-to-end user behavioral experiment simulation notebook in Python & SQL with synthetic A/B test results and statistical significance testing.",
-        "interview_talk_track": "I bridge the gap between predictive modeling and business impact by designing controlled hypothesis tests and estimating counterfactual treatment effects beyond standard correlation."
-      },
-      "skill_match_rate": 1.0,
-      "multi_source_urls": {
-        "general_india": {
-          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Intern+Inspot+IT&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-          "Naukri": "https://www.naukri.com/data-analyst-intern-jobs-in-india?k=Data+Analyst+Intern+Inspot+IT",
-          "Indeed India": "https://in.indeed.com/jobs?q=Data+Analyst+Intern+Inspot+IT&l=India&fromage=1",
-          "Foundit": "https://www.foundit.in/srp/results?query=Data+Analyst+Intern+Inspot+IT&locations=India",
-          "Glassdoor": "https://www.glassdoor.co.in/Job/india-data-analyst-intern-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
-          "Shine": "https://www.shine.com/job-search/data-analyst-intern-jobs-in-india",
-          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Data+Analyst+Intern+Inspot+IT"
-        },
-        "tech_startup": {
-          "Wellfound": "https://wellfound.com/jobs?role=Data+Analyst+Intern&location=India",
-          "Instahyre": "https://www.instahyre.com/jobs-search?search=Data+Analyst+Intern+Inspot+IT",
-          "Cutshort": "https://cutshort.io/jobs?query=Data+Analyst+Intern",
-          "Hirist": "https://www.hirist.tech/search?keyword=Data+Analyst+Intern&exp=0-2",
-          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Data+Analyst+Intern"
-        },
-        "internships_freshers": {
-          "Internshala": "https://internshala.com/internships/data-analyst-intern-internship/",
-          "Unstop": "https://unstop.com/internships?keyword=Data+Analyst+Intern",
-          "LetsIntern": "https://www.letsintern.com/internships/data-analyst-intern-internships",
-          "Apna": "https://apna.co/jobs?q=Data+Analyst+Intern"
-        },
-        "data_analytics": {
-          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Data+Analyst+Intern",
-          "Kaggle Jobs": "https://www.kaggle.com/jobs",
-          "AIM Jobs": "https://analyticsindiamag.com/careers/",
-          "Data Elixir": "https://dataelixir.com/jobs"
-        },
-        "remote_global": {
-          "RemoteOK": "https://remoteok.com/remote-data-analyst-intern-jobs",
-          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Data+Analyst+Intern",
-          "Remotive": "https://remotive.com/remote-jobs?search=Data+Analyst+Intern",
-          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Data+Analyst+Intern",
-          "Otta": "https://app.otta.com/jobs"
-        },
-        "direct_company_portal": "https://www.google.com/search?q=Inspot+IT+careers"
-      }
-    },
-    {
       "role_type": "financial analyst",
       "role_category": "Other",
       "seniority": "fresher",
@@ -1643,7 +1813,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥉",
       "posted_at": "2026-12-02T10:49:57Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 108.6633,
+      "hours_ago": 113.8386,
       "relative_time": "4 days ago",
       "url": "https://unstop.com/jobs/financial-analyst-neelam-enterprise-1839987",
       "direct_job_url": "https://unstop.com/jobs/financial-analyst-neelam-enterprise-1839987",
@@ -1745,20 +1915,20 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
     }
   ],
   "stats": {
-    "total_jobs_evaluated": 8,
+    "total_jobs_evaluated": 9,
     "primary_matches": 7,
-    "secondary_matches": 0,
+    "secondary_matches": 1,
     "adjacent_matches": 1,
-    "full_time_matches": 1,
+    "full_time_matches": 2,
     "internship_matches": 7,
-    "last_sync": "2026-12-06T23:29:44Z"
+    "last_sync": "2026-12-07T04:40:18Z"
   },
-  "total_jobs": 8,
-  "last_updated": "2026-12-06T23:29:44Z",
-  "last_remotive_sync": "2026-12-06T23:28Z",
-  "last_himalayas_sync": "2026-12-06T23:28Z",
+  "total_jobs": 9,
+  "last_updated": "2026-12-07T04:40:18Z",
+  "last_remotive_sync": "2026-12-07T04:39Z",
+  "last_himalayas_sync": "2026-12-07T04:39Z",
   "last_adzuna_sync": "2026-12-02T09:32Z",
   "last_jsearch_sync": "2026-12-02T09:32Z",
-  "last_linkedin_sync": "2026-12-06T23:28Z",
-  "last_unstop_sync": "2026-12-06T23:28Z"
+  "last_linkedin_sync": "2026-12-07T04:39Z",
+  "last_unstop_sync": "2026-12-07T04:39Z"
 };
