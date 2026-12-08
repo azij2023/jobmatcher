@@ -678,6 +678,142 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
   },
   "jobs": [
     {
+      "role_type": "AI Intern",
+      "role_category": "Data Science",
+      "seniority": "intern",
+      "domain": "Artificial Intelligence",
+      "min_years_experience": 0,
+      "max_years_experience": null,
+      "required_skills": [
+        "artificial_intelligence",
+        "data_preparation",
+        "model_evaluation",
+        "research_methods",
+        "problem_solving",
+        "communication",
+        "collaboration"
+      ],
+      "nice_to_have": [
+        "curiosity",
+        "analytical_thinking",
+        "willingness_to_learn",
+        "remote_collaboration"
+      ],
+      "analysis_method": "llm",
+      "analysis_model": "openai/gpt-oss-20b",
+      "analysis_cached": false,
+      "experience_source": "publisher",
+      "title": "AI Intern",
+      "company": "Vortizo AI",
+      "location": "Remote (verify location eligibility)",
+      "score": 0.716,
+      "tier": 2,
+      "category": "Data Science",
+      "priority": "Primary",
+      "badge": "🥈",
+      "posted_at": "2026-12-07T19:21:14Z",
+      "posted_at_source": "approved_date",
+      "hours_ago": 9.898,
+      "relative_time": "9 hours ago",
+      "url": "https://unstop.com/internships/ai-intern-vortizo-ai-1848656",
+      "direct_job_url": "https://unstop.com/internships/ai-intern-vortizo-ai-1848656",
+      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=AI+Intern+Vortizo+AI&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+      "naukri_url": "https://www.naukri.com/ai-intern-jobs-in-india",
+      "company_url": "https://unstop.com/internships/ai-intern-vortizo-ai-1848656",
+      "source_type": "Unstop",
+      "source_domain": "unstop.com",
+      "company_job_verified": false,
+      "job_publisher": null,
+      "location_unverified": true,
+      "is_fresher": true,
+      "is_internship": true,
+      "matched_skills": [
+        "problem_solving",
+        "communication"
+      ],
+      "missing_skills": [
+        "artificial_intelligence",
+        "data_preparation",
+        "model_evaluation",
+        "research_methods",
+        "collaboration"
+      ],
+      "description": "AI Intern at Vortizo AI. Vortizo AI is hiring for AI Intern About the Company Vortizo AI is seeking an AI Intern to contribute to practical artificial intelligence initiatives in a remote setting. The internship offers an opportunity to work on meaningful AI-related tasks, collab...",
+      "raw_description": "AI Intern at Vortizo AI. Vortizo AI is hiring for AI Intern About the Company Vortizo AI is seeking an AI Intern to contribute to practical artificial intelligence initiatives in a remote setting. The internship offers an opportunity to work on meaningful AI-related tasks, collaborate with colleagues, and build experience applying technical knowledge to real project needs. Responsibilities Support the development, testing, and improvement of AI solutions and related workflows. Assist with preparing, reviewing, and organizing data for experimentation and model evaluation. Document findings, share progress, and communicate technical observations with the team. Research relevant methods and tools, then help apply appropriate approaches to project requirements. Work collaboratively to troubleshoot issues and deliver assigned tasks during the internship. Requirements Open to freshers and candidates with prior experience who are interested in artificial intelligence. Demonstrate curiosity, analytical thinking, and a willingness to learn and solve problems. Be able to communicate clearly and collaborate effectively in a remote environment. Show responsibility in managing tasks, documenting work, and meeting agreed timelines. Relevant academic, project, or practical exposure to AI or related technical areas is useful. This is a six-month, paid, remote internship with a monthly stipend of ₹35,000. Fresher eligible (Unstop eligibility tag).",
+      "contact_email": null,
+      "outreach_dm": null,
+      "is_post": false,
+      "post_author": null,
+      "deadline": "2026-12-21T00:00:00+05:30",
+      "end_date": "2026-12-21T00:00:00+05:30",
+      "semantic_skill_gap": {
+        "method": "template",
+        "fit_percentage": "72% Core Match",
+        "gap_percentage": "28% Skill Gap",
+        "gaps": [
+          {
+            "skill": "Causal Inference & Uplift Modeling",
+            "impact": "High Impact",
+            "category": "Experimentation",
+            "action": "Perform synthetic difference-in-differences or inverse probability weighting on a user churn dataset."
+          },
+          {
+            "skill": "A/B Testing Power Analysis & Sample Sizing",
+            "impact": "High Impact",
+            "category": "Product Analytics",
+            "action": "Simulate two-sample hypothesis testing in Python, calculating minimum detectable effect (MDE) and alpha/beta trade-offs."
+          },
+          {
+            "skill": "Advanced Feature Engineering & Imbalance",
+            "impact": "Medium Impact",
+            "category": "Modeling",
+            "action": "Implement SMOTE, Focal Loss, and Precision-Recall AUC curves for high-skew classification."
+          }
+        ],
+        "bridge_roadmap": "For Vortizo AI's AI Intern: Construct an end-to-end user behavioral experiment simulation notebook in Python & SQL with synthetic A/B test results and statistical significance testing.",
+        "interview_talk_track": "I bridge the gap between predictive modeling and business impact by designing controlled hypothesis tests and estimating counterfactual treatment effects beyond standard correlation."
+      },
+      "skill_match_rate": 0.29,
+      "multi_source_urls": {
+        "general_india": {
+          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=AI+Intern+Vortizo+AI&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+          "Naukri": "https://www.naukri.com/ai-intern-jobs-in-india?k=AI+Intern+Vortizo+AI",
+          "Indeed India": "https://in.indeed.com/jobs?q=AI+Intern+Vortizo+AI&l=India&fromage=1",
+          "Foundit": "https://www.foundit.in/srp/results?query=AI+Intern+Vortizo+AI&locations=India",
+          "Glassdoor": "https://www.glassdoor.co.in/Job/india-ai-intern-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
+          "Shine": "https://www.shine.com/job-search/ai-intern-jobs-in-india",
+          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=AI+Intern+Vortizo+AI"
+        },
+        "tech_startup": {
+          "Wellfound": "https://wellfound.com/jobs?role=AI+Intern&location=India",
+          "Instahyre": "https://www.instahyre.com/jobs-search?search=AI+Intern+Vortizo+AI",
+          "Cutshort": "https://cutshort.io/jobs?query=AI+Intern",
+          "Hirist": "https://www.hirist.tech/search?keyword=AI+Intern&exp=0-2",
+          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=AI+Intern"
+        },
+        "internships_freshers": {
+          "Internshala": "https://internshala.com/internships/ai-intern-internship/",
+          "Unstop": "https://unstop.com/internships?keyword=AI+Intern",
+          "LetsIntern": "https://www.letsintern.com/internships/ai-intern-internships",
+          "Apna": "https://apna.co/jobs?q=AI+Intern"
+        },
+        "data_analytics": {
+          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=AI+Intern",
+          "Kaggle Jobs": "https://www.kaggle.com/jobs",
+          "AIM Jobs": "https://analyticsindiamag.com/careers/",
+          "Data Elixir": "https://dataelixir.com/jobs"
+        },
+        "remote_global": {
+          "RemoteOK": "https://remoteok.com/remote-ai-intern-jobs",
+          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=AI+Intern",
+          "Remotive": "https://remotive.com/remote-jobs?search=AI+Intern",
+          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=AI+Intern",
+          "Otta": "https://app.otta.com/jobs"
+        },
+        "direct_company_portal": "https://www.google.com/search?q=Vortizo+AI+careers"
+      }
+    },
+    {
       "role_type": "machine_learning_developer",
       "role_category": "ml_engineering",
       "seniority": "junior",
@@ -739,8 +875,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "8",
       "posted_at": "2026-12-06T16:39:54Z",
       "posted_at_source": "relative_time",
-      "hours_ago": 12.0061,
-      "relative_time": "12 hours ago",
+      "hours_ago": 36.5869,
+      "relative_time": "1 days ago",
       "url": "https://in.linkedin.com/jobs/view/machine-learning-developer-at-data-eminence-4497793797",
       "direct_job_url": "https://in.linkedin.com/jobs/view/machine-learning-developer-at-data-eminence-4497793797",
       "linkedin_url": "https://in.linkedin.com/jobs/view/machine-learning-developer-at-data-eminence-4497793797",
@@ -887,8 +1023,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-05T18:08:12Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 34.5344,
-      "relative_time": "1 days ago",
+      "hours_ago": 59.1152,
+      "relative_time": "2 days ago",
       "url": "https://unstop.com/internships/data-analyst-internship-kisan-udyog-1845210",
       "direct_job_url": "https://unstop.com/internships/data-analyst-internship-kisan-udyog-1845210",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Internship+Kisan+Udyog&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -991,6 +1127,140 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       }
     },
     {
+      "role_type": "AI Engineer Internship",
+      "role_category": "ML Engineering",
+      "seniority": "intern",
+      "domain": "Analytics",
+      "min_years_experience": 0,
+      "max_years_experience": null,
+      "required_skills": [
+        "python",
+        "programming_fundamentals",
+        "machine_learning_concepts"
+      ],
+      "nice_to_have": [
+        "numpy",
+        "pandas",
+        "ml_framework",
+        "artificial_intelligence_interest",
+        "deep_learning_interest",
+        "emerging_technologies_interest",
+        "problem_solving",
+        "willingness_to_learn",
+        "communication_skills",
+        "teamwork"
+      ],
+      "analysis_method": "llm",
+      "analysis_model": "openai/gpt-oss-20b",
+      "analysis_cached": true,
+      "experience_source": null,
+      "title": "AI Engineer Internship",
+      "company": "Fortune Analytics",
+      "location": "Remote (verify location eligibility)",
+      "score": 0.726,
+      "tier": 8,
+      "category": "ML Engineering",
+      "priority": "Secondary",
+      "badge": "8",
+      "posted_at": "2026-12-05T04:46:47Z",
+      "posted_at_source": "approved_date",
+      "hours_ago": 72.4722,
+      "relative_time": "3 days ago",
+      "url": "https://unstop.com/internships/ai-engineer-internship-fortune-analytics-1844073",
+      "direct_job_url": "https://unstop.com/internships/ai-engineer-internship-fortune-analytics-1844073",
+      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=AI+Engineer+Internship+Fortune+Analytics&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+      "naukri_url": "https://www.naukri.com/ai-engineer-internship-jobs-in-india",
+      "company_url": "https://unstop.com/internships/ai-engineer-internship-fortune-analytics-1844073",
+      "source_type": "Unstop",
+      "source_domain": "unstop.com",
+      "company_job_verified": false,
+      "job_publisher": null,
+      "location_unverified": true,
+      "is_fresher": true,
+      "is_internship": true,
+      "matched_skills": [
+        "python"
+      ],
+      "missing_skills": [
+        "programming_fundamentals",
+        "machine_learning_concepts"
+      ],
+      "description": "AI Engineer Internship at Fortune Analytics. Responsibilities: Design and develop AI-powered applications such as chatbots, recommendation systems, and automation tools Build, train, and optimize machine learning and deep learning models Work with large datasets including data co...",
+      "raw_description": "AI Engineer Internship at Fortune Analytics. Responsibilities: Design and develop AI-powered applications such as chatbots, recommendation systems, and automation tools Build, train, and optimize machine learning and deep learning models Work with large datasets including data collection, cleaning, preprocessing, and transformation Implement and integrate AI models using Python and relevant frameworks (e.g., TensorFlow, PyTorch) Work with APIs (OpenAI APIs, REST APIs) and integrate AI features into applications Collaborate with frontend/backend teams to deploy AI models into real-world systems Perform model evaluation, testing, and performance optimization Stay updated with latest trends in Artificial Intelligence and apply them to projects Requirements: Open to students from any branch (B.Tech, BCA, MCA, BSc, etc.) Basic knowledge of Python and programming fundamentals Understanding of Machine Learning concepts (supervised/unsupervised learning basics) Familiarity with libraries such as NumPy, Pandas, or any ML framework is a plus Strong interest in Artificial Intelligence, Deep Learning, and emerging technologies Problem-solving mindset and logical thinking ability Willingness to learn, experiment, and work on real-world AI projects Good communication skills and ability to work in a team",
+      "contact_email": null,
+      "outreach_dm": null,
+      "is_post": false,
+      "post_author": null,
+      "deadline": "2026-12-18T00:00:00+05:30",
+      "end_date": "2026-12-18T00:00:00+05:30",
+      "semantic_skill_gap": {
+        "method": "template",
+        "fit_percentage": "73% Core Match",
+        "gap_percentage": "27% Skill Gap",
+        "gaps": [
+          {
+            "skill": "FastAPI REST Serving & Latency Optimization",
+            "impact": "High Impact",
+            "category": "Model Serving",
+            "action": "Wrap a scikit-learn or ONNX model in an async FastAPI service with request validation & batching."
+          },
+          {
+            "skill": "Docker Containerization & Multi-Stage Builds",
+            "impact": "High Impact",
+            "category": "DevOps / Packaging",
+            "action": "Write an optimized Dockerfile with minimal image size and non-root security principles."
+          },
+          {
+            "skill": "Model Registry & Drift Monitoring (MLflow / Evidently)",
+            "impact": "Medium Impact",
+            "category": "MLOps",
+            "action": "Track model artifacts in MLflow and log data drift metrics on incoming inference batches."
+          }
+        ],
+        "bridge_roadmap": "For Fortune Analytics's AI Engineer Internship: Deploy a containerized model inference microservice on Render or AWS ECS with a health check endpoint, Swagger docs, and GitHub Actions CI/CD.",
+        "interview_talk_track": "I focus on the entire lifecycle of applied models, building production-ready FastAPI endpoints with Docker, automated schema validation, and health monitoring."
+      },
+      "skill_match_rate": 0.33,
+      "multi_source_urls": {
+        "general_india": {
+          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=AI+Engineer+Internship+Fortune+Analytics&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+          "Naukri": "https://www.naukri.com/ai-engineer-internship-jobs-in-india?k=AI+Engineer+Internship+Fortune+Analytics",
+          "Indeed India": "https://in.indeed.com/jobs?q=AI+Engineer+Internship+Fortune+Analytics&l=India&fromage=1",
+          "Foundit": "https://www.foundit.in/srp/results?query=AI+Engineer+Internship+Fortune+Analytics&locations=India",
+          "Glassdoor": "https://www.glassdoor.co.in/Job/india-ai-engineer-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
+          "Shine": "https://www.shine.com/job-search/ai-engineer-internship-jobs-in-india",
+          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=AI+Engineer+Internship+Fortune+Analytics"
+        },
+        "tech_startup": {
+          "Wellfound": "https://wellfound.com/jobs?role=AI+Engineer+Internship&location=India",
+          "Instahyre": "https://www.instahyre.com/jobs-search?search=AI+Engineer+Internship+Fortune+Analytics",
+          "Cutshort": "https://cutshort.io/jobs?query=AI+Engineer+Internship",
+          "Hirist": "https://www.hirist.tech/search?keyword=AI+Engineer+Internship&exp=0-2",
+          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=AI+Engineer+Internship"
+        },
+        "internships_freshers": {
+          "Internshala": "https://internshala.com/internships/ai-engineer-internship-internship/",
+          "Unstop": "https://unstop.com/internships?keyword=AI+Engineer+Internship",
+          "LetsIntern": "https://www.letsintern.com/internships/ai-engineer-internship-internships",
+          "Apna": "https://apna.co/jobs?q=AI+Engineer+Internship"
+        },
+        "data_analytics": {
+          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=AI+Engineer+Internship",
+          "Kaggle Jobs": "https://www.kaggle.com/jobs",
+          "AIM Jobs": "https://analyticsindiamag.com/careers/",
+          "Data Elixir": "https://dataelixir.com/jobs"
+        },
+        "remote_global": {
+          "RemoteOK": "https://remoteok.com/remote-ai-engineer-internship-jobs",
+          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=AI+Engineer+Internship",
+          "Remotive": "https://remotive.com/remote-jobs?search=AI+Engineer+Internship",
+          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=AI+Engineer+Internship",
+          "Otta": "https://app.otta.com/jobs"
+        },
+        "direct_company_portal": "https://www.google.com/search?q=Fortune+Analytics+careers"
+      }
+    },
+    {
       "role_type": "data science internship",
       "role_category": "Data Science",
       "seniority": "intern",
@@ -1023,8 +1293,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-04T19:00:23Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 57.6647,
-      "relative_time": "2 days ago",
+      "hours_ago": 82.2455,
+      "relative_time": "3 days ago",
       "url": "https://unstop.com/internships/data-science-internship-vortizo-ai-1844077",
       "direct_job_url": "https://unstop.com/internships/data-science-internship-vortizo-ai-1844077",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Science+Internship+Vortizo+AI&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -1056,8 +1326,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "outreach_dm": null,
       "is_post": false,
       "post_author": null,
-      "deadline": "2026-12-18T00:00:00+05:30",
-      "end_date": "2026-12-18T00:00:00+05:30",
+      "deadline": "2026-12-31T00:00:00+05:30",
+      "end_date": "2026-12-31T00:00:00+05:30",
       "semantic_skill_gap": {
         "method": "template",
         "fit_percentage": "70% Core Match",
@@ -1162,8 +1432,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "9",
       "posted_at": "2026-12-04T14:16:53Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 62.3897,
-      "relative_time": "2 days ago",
+      "hours_ago": 86.9705,
+      "relative_time": "3 days ago",
       "url": "https://unstop.com/internships/data-engineer-internship-flatuiux-1843162",
       "direct_job_url": "https://unstop.com/internships/data-engineer-internship-flatuiux-1843162",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Engineer+Internship+FlatUIUX&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -1264,8 +1534,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       }
     },
     {
-      "role_type": "data analyst internship",
-      "role_category": "data science",
+      "role_type": "data analyst intern",
+      "role_category": "Data Science",
       "seniority": "intern",
       "min_years_experience": 0,
       "max_years_experience": null,
@@ -1292,8 +1562,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-04T12:56:13Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 63.7342,
-      "relative_time": "2 days ago",
+      "hours_ago": 88.3149,
+      "relative_time": "3 days ago",
       "url": "https://unstop.com/internships/data-analyst-internship-stackcart-1843741",
       "direct_job_url": "https://unstop.com/internships/data-analyst-internship-stackcart-1843741",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Internship+StackCart&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -1316,8 +1586,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
         "reporting",
         "documentation"
       ],
-      "description": "Data Analyst Internship at StackCart. StackCart is hiring for Data Analyst Intern Form link - https://forms.gle/6RYkZhgk8oEx8tg29 About the Company StackCart is seeking a Data Analyst Intern to support data-informed decision-making across its business. This remote internship is d...",
-      "raw_description": "Data Analyst Internship at StackCart. StackCart is hiring for Data Analyst Intern Form link - https://forms.gle/6RYkZhgk8oEx8tg29 About the Company StackCart is seeking a Data Analyst Intern to support data-informed decision-making across its business. This remote internship is designed for college students interested in turning data into clear, useful insights. The intern will collaborate with team members to organize information, explore trends, and communicate findings that help stakeholders understand performance and opportunities. Responsibilities Collect, clean, and organize datasets from relevant business sources. Conduct exploratory analysis to identify patterns, changes, and potential anomalies. Prepare concise reports, summaries, and visualizations for internal stakeholders. Help maintain accurate documentation of data definitions and analytical work. Work with the team to clarify questions and translate them into practical analyses. Requirements Currently enrolled as a college student and interested in data analysis. Comfortable working with structured information and drawing careful conclusions. Clear written communication, attention to detail, and a willingness to learn. No specific prior years of professional experience have been stated for this opportunity. Available for a three-month remote internship. Fresher eligible (Unstop eligibility tag).",
+      "description": "Data Analyst Internship at StackCart. StackCart is hiring for Data Analyst Intern About the Company StackCart is seeking a Data Analyst Intern to support data-informed decision-making across its business. This remote internship is designed for college students interested in turni...",
+      "raw_description": "Data Analyst Internship at StackCart. StackCart is hiring for Data Analyst Intern About the Company StackCart is seeking a Data Analyst Intern to support data-informed decision-making across its business. This remote internship is designed for college students interested in turning data into clear, useful insights. The intern will collaborate with team members to organize information, explore trends, and communicate findings that help stakeholders understand performance and opportunities. Responsibilities Collect, clean, and organize datasets from relevant business sources. Conduct exploratory analysis to identify patterns, changes, and potential anomalies. Prepare concise reports, summaries, and visualizations for internal stakeholders. Help maintain accurate documentation of data definitions and analytical work. Work with the team to clarify questions and translate them into practical analyses. Requirements Currently enrolled as a college student and interested in data analysis. Comfortable working with structured information and drawing careful conclusions. Clear written communication, attention to detail, and a willingness to learn. No specific prior years of professional experience have been stated for this opportunity. Available for a three-month remote internship. Fresher eligible (Unstop eligibility tag).",
       "contact_email": null,
       "outreach_dm": null,
       "is_post": false,
@@ -1424,8 +1694,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-04T11:44:16Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 64.9333,
-      "relative_time": "2 days ago",
+      "hours_ago": 89.5141,
+      "relative_time": "3 days ago",
       "url": "https://unstop.com/internships/data-analyst-internship-rigbuzz-1843606",
       "direct_job_url": "https://unstop.com/internships/data-analyst-internship-rigbuzz-1843606",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Internship+Rigbuzz&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -1560,8 +1830,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-04T04:39:48Z",
       "posted_at_source": "relative_time",
-      "hours_ago": 72.0078,
-      "relative_time": "3 days ago",
+      "hours_ago": 96.5885,
+      "relative_time": "4 days ago",
       "url": "https://in.linkedin.com/jobs/view/data-analyst-intern-freshers-college-students-at-inspot-it-4497109862",
       "direct_job_url": "https://in.linkedin.com/jobs/view/data-analyst-intern-freshers-college-students-at-inspot-it-4497109862",
       "linkedin_url": "https://in.linkedin.com/jobs/view/data-analyst-intern-freshers-college-students-at-inspot-it-4497109862",
@@ -1683,8 +1953,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥇",
       "posted_at": "2026-12-03T11:54:30Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 88.7628,
-      "relative_time": "3 days ago",
+      "hours_ago": 113.3435,
+      "relative_time": "4 days ago",
       "url": "https://unstop.com/internships/ai-trainer-internship-biforgence-private-limited-1842012",
       "direct_job_url": "https://unstop.com/internships/ai-trainer-internship-biforgence-private-limited-1842012",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=AI+Trainer+Internship+Biforgence+Private+Limited&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -1782,153 +2052,23 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
         },
         "direct_company_portal": "https://www.google.com/search?q=Biforgence+Private+Limited+careers"
       }
-    },
-    {
-      "role_type": "financial analyst",
-      "role_category": "Other",
-      "seniority": "fresher",
-      "min_years_experience": 0,
-      "max_years_experience": null,
-      "required_skills": [
-        "analytical_skills",
-        "numerical_reasoning",
-        "attention_to_detail",
-        "spreadsheet_proficiency",
-        "presentation_skills",
-        "communication_skills",
-        "work_management"
-      ],
-      "nice_to_have": [],
-      "domain": "finance",
-      "analysis_method": "llm",
-      "analysis_cached": true,
-      "experience_source": "publisher",
-      "title": "Financial Analyst",
-      "company": "Neelam Enterprise",
-      "location": "Vadodara",
-      "score": 0.617,
-      "tier": 3,
-      "category": "Decision Science",
-      "priority": "Primary",
-      "badge": "🥉",
-      "posted_at": "2026-12-02T10:49:57Z",
-      "posted_at_source": "approved_date",
-      "hours_ago": 113.8386,
-      "relative_time": "4 days ago",
-      "url": "https://unstop.com/jobs/financial-analyst-neelam-enterprise-1839987",
-      "direct_job_url": "https://unstop.com/jobs/financial-analyst-neelam-enterprise-1839987",
-      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Financial+Analyst+Neelam+Enterprise&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-      "naukri_url": "https://www.naukri.com/financial-analyst-jobs-in-india",
-      "company_url": "https://unstop.com/jobs/financial-analyst-neelam-enterprise-1839987",
-      "source_type": "Unstop",
-      "source_domain": "unstop.com",
-      "company_job_verified": false,
-      "job_publisher": null,
-      "location_unverified": false,
-      "is_fresher": true,
-      "is_internship": false,
-      "matched_skills": [],
-      "missing_skills": [
-        "analytical_skills",
-        "numerical_reasoning",
-        "attention_to_detail",
-        "spreadsheet_proficiency",
-        "presentation_skills",
-        "communication_skills",
-        "work_management"
-      ],
-      "description": "Financial Analyst at Neelam Enterprise. Neelam Enterprise is hiring for Financial Analyst About the Company: Neelam Enterprise is seeking a financial analyst to support thoughtful, data-informed financial decisions. The role offers an opportunity to work with financial informatio...",
-      "raw_description": "Financial Analyst at Neelam Enterprise. Neelam Enterprise is hiring for Financial Analyst About the Company: Neelam Enterprise is seeking a financial analyst to support thoughtful, data-informed financial decisions. The role offers an opportunity to work with financial information, contribute to clear reporting, and help stakeholders understand business performance. Responsibilities: Review financial data and assist with periodic reporting, forecasts, and budget tracking. Analyze trends, variances, and key performance indicators, summarizing findings for relevant stakeholders. Prepare and maintain spreadsheets, financial models, and supporting documentation with attention to accuracy. Collaborate with internal teams to gather information and improve the clarity and reliability of financial insights. Support analysis of business performance and communicate conclusions in a concise, structured manner. Requirements: Experience requirement was not specified for this position. Applicants must be graduates in Commerce, with a B.Com qualification and Commerce specialization. Strong analytical skills, sound numerical reasoning, and careful attention to detail. Comfort working with spreadsheets and presenting information in a clear, organized format. Professional communication skills and the ability to manage assigned work responsibly. Interest in financial analysis and business reporting in the finance industry. This is a full-time, in-office role based in Vadodara, with a five-day workweek aligned to US shift hours. Saturdays and Sundays are weekly days off. Fresher eligible (Unstop eligibility tag).",
-      "contact_email": null,
-      "outreach_dm": null,
-      "is_post": false,
-      "post_author": null,
-      "deadline": "2026-12-16T00:00:00+05:30",
-      "end_date": "2026-12-16T00:00:00+05:30",
-      "semantic_skill_gap": {
-        "method": "template",
-        "fit_percentage": "70% Core Match",
-        "gap_percentage": "30% Skill Gap",
-        "gaps": [
-          {
-            "skill": "Bayesian Modeling & Uncertainty Estimation",
-            "impact": "High Impact",
-            "category": "Statistical Science",
-            "action": "Build a hierarchical Bayesian model in PyMC or Stan to estimate risk parameters with credible intervals."
-          },
-          {
-            "skill": "Multi-Armed Bandits & Dynamic Pricing",
-            "impact": "High Impact",
-            "category": "Decision Optimization",
-            "action": "Simulate Thompson Sampling vs Epsilon-Greedy allocation for conversion optimization in Python."
-          },
-          {
-            "skill": "Quasi-Experimentation & Synthetic Controls",
-            "impact": "Medium Impact",
-            "category": "Analytics",
-            "action": "Conduct an observational policy study using propensity score matching and regression discontinuity."
-          }
-        ],
-        "bridge_roadmap": "For Neelam Enterprise's Financial Analyst: Develop a decision-support dashboard evaluating trade-offs between false-positive risk and user retention with simulated ROI metrics.",
-        "interview_talk_track": "I focus on actionable decision analysis under uncertainty, using statistical hypothesis testing and trade-off matrices to translate raw numbers into executive recommendations."
-      },
-      "analysis_model": "openai/gpt-oss-20b",
-      "skill_match_rate": 0.0,
-      "multi_source_urls": {
-        "general_india": {
-          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Financial+Analyst+Neelam+Enterprise&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-          "Naukri": "https://www.naukri.com/financial-analyst-jobs-in-india?k=Financial+Analyst+Neelam+Enterprise",
-          "Indeed India": "https://in.indeed.com/jobs?q=Financial+Analyst+Neelam+Enterprise&l=India&fromage=1",
-          "Foundit": "https://www.foundit.in/srp/results?query=Financial+Analyst+Neelam+Enterprise&locations=India",
-          "Glassdoor": "https://www.glassdoor.co.in/Job/india-financial-analyst-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
-          "Shine": "https://www.shine.com/job-search/financial-analyst-jobs-in-india",
-          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Financial+Analyst+Neelam+Enterprise"
-        },
-        "tech_startup": {
-          "Wellfound": "https://wellfound.com/jobs?role=Financial+Analyst&location=India",
-          "Instahyre": "https://www.instahyre.com/jobs-search?search=Financial+Analyst+Neelam+Enterprise",
-          "Cutshort": "https://cutshort.io/jobs?query=Financial+Analyst",
-          "Hirist": "https://www.hirist.tech/search?keyword=Financial+Analyst&exp=0-2",
-          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Financial+Analyst"
-        },
-        "internships_freshers": {
-          "Internshala": "https://internshala.com/internships/financial-analyst-internship/",
-          "Unstop": "https://unstop.com/internships?keyword=Financial+Analyst",
-          "LetsIntern": "https://www.letsintern.com/internships/financial-analyst-internships",
-          "Apna": "https://apna.co/jobs?q=Financial+Analyst"
-        },
-        "data_analytics": {
-          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Financial+Analyst",
-          "Kaggle Jobs": "https://www.kaggle.com/jobs",
-          "AIM Jobs": "https://analyticsindiamag.com/careers/",
-          "Data Elixir": "https://dataelixir.com/jobs"
-        },
-        "remote_global": {
-          "RemoteOK": "https://remoteok.com/remote-financial-analyst-jobs",
-          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Financial+Analyst",
-          "Remotive": "https://remotive.com/remote-jobs?search=Financial+Analyst",
-          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Financial+Analyst",
-          "Otta": "https://app.otta.com/jobs"
-        },
-        "direct_company_portal": "https://www.google.com/search?q=Neelam+Enterprise+careers"
-      }
     }
   ],
   "stats": {
-    "total_jobs_evaluated": 9,
+    "total_jobs_evaluated": 10,
     "primary_matches": 7,
-    "secondary_matches": 1,
+    "secondary_matches": 2,
     "adjacent_matches": 1,
-    "full_time_matches": 2,
-    "internship_matches": 7,
-    "last_sync": "2026-12-07T04:40:18Z"
+    "full_time_matches": 1,
+    "internship_matches": 9,
+    "last_sync": "2026-12-08T05:15:06Z"
   },
-  "total_jobs": 9,
-  "last_updated": "2026-12-07T04:40:18Z",
-  "last_remotive_sync": "2026-12-07T04:39Z",
-  "last_himalayas_sync": "2026-12-07T04:39Z",
+  "total_jobs": 10,
+  "last_updated": "2026-12-08T05:15:06Z",
+  "last_remotive_sync": "2026-12-08T05:14Z",
+  "last_himalayas_sync": "2026-12-08T05:14Z",
   "last_adzuna_sync": "2026-12-02T09:32Z",
   "last_jsearch_sync": "2026-12-02T09:32Z",
-  "last_linkedin_sync": "2026-12-07T04:39Z",
-  "last_unstop_sync": "2026-12-07T04:39Z"
+  "last_linkedin_sync": "2026-12-08T05:14Z",
+  "last_unstop_sync": "2026-12-08T05:14Z"
 };
