@@ -678,6 +678,300 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
   },
   "jobs": [
     {
+      "role_type": "AI Agent Builder Intern",
+      "role_category": "ML Engineering",
+      "seniority": "intern",
+      "min_years_experience": 0,
+      "max_years_experience": null,
+      "required_skills": [
+        "python",
+        "n8n",
+        "zapier",
+        "make",
+        "ai_tools",
+        "problem_solving"
+      ],
+      "nice_to_have": [
+        "automation_tools",
+        "email_integration",
+        "api_integration",
+        "readme_writing",
+        "demo_video"
+      ],
+      "domain": "nonprofit",
+      "analysis_method": "llm",
+      "analysis_cached": false,
+      "experience_source": "publisher",
+      "title": "AI Agent Builder Internship",
+      "company": "Ofpeople Foundation",
+      "location": "Remote (verify location eligibility)",
+      "score": 0.66,
+      "tier": 8,
+      "category": "ML Engineering",
+      "priority": "Secondary",
+      "badge": "8",
+      "posted_at": "2026-12-09T14:29:17Z",
+      "posted_at_source": "approved_date",
+      "hours_ago": 1.0619,
+      "relative_time": "1 hours ago",
+      "url": "https://unstop.com/internships/ai-agent-builder-internship-ofpeople-foundation-1852435",
+      "direct_job_url": "https://unstop.com/internships/ai-agent-builder-internship-ofpeople-foundation-1852435",
+      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=AI+Agent+Builder+Internship+Ofpeople+Foundation&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+      "naukri_url": "https://www.naukri.com/ai-agent-builder-internship-jobs-in-india",
+      "company_url": "https://unstop.com/internships/ai-agent-builder-internship-ofpeople-foundation-1852435",
+      "source_type": "Unstop",
+      "source_domain": "unstop.com",
+      "company_job_verified": false,
+      "job_publisher": null,
+      "location_unverified": true,
+      "is_fresher": true,
+      "is_internship": true,
+      "matched_skills": [
+        "python",
+        "problem_solving"
+      ],
+      "missing_skills": [
+        "n8n",
+        "zapier",
+        "make",
+        "ai_tools"
+      ],
+      "description": "AI Agent Builder Internship at Ofpeople Foundation. OfPeople Foundation – AI Agent Builder Intern OfPeople Foundation (a nonprofit in India) is looking for remote interns to build working AI agents that automate real work tasks. Each agent you build is tested on real cases, revie...",
+      "raw_description": "AI Agent Builder Internship at Ofpeople Foundation. OfPeople Foundation – AI Agent Builder Intern OfPeople Foundation (a nonprofit in India) is looking for remote interns to build working AI agents that automate real work tasks. Each agent you build is tested on real cases, reviewed, and published under your name. Roles: AI Agent Builder: design and build AI agents in Python or with no-code tools such as n8n. Responsibilities: Build AI agents for real work tasks, such as sorting and answering enquiries, screening documents, preparing reports and automating follow-ups. Connect agents to the tools they need, such as email, spreadsheets, forms and APIs. Test each agent against test cases and fix issues found in review. Write a clear README and record a demo video of up to 3 minutes for each agent. Deliver at least one complete, working agent every 30 days and share progress at the day-15 checkpoint. Publish your verified work on your OfEd Passport and share it on LinkedIn. Requirements: Graduates, freshers, job seekers. Basic Python, or experience with a no-code automation tool such as n8n, Zapier or Make. Comfortable using AI tools and solving problems independently. About 5 to 7 hours a week, remote, with a flexible start date. What You Get: Certificate of completion and a letter of recommendation. A verified OfEd Passport with a public review report for each agent you deliver. Your agents published in the OfEd Library. Important: This is an unpaid, remote, part-time internship. No interview: shortlisted applicants receive their first task by email. Fresher eligible (Unstop eligibility tag).",
+      "contact_email": null,
+      "outreach_dm": null,
+      "is_post": false,
+      "post_author": null,
+      "deadline": "2026-12-23T00:00:00+05:30",
+      "end_date": "2026-12-23T00:00:00+05:30",
+      "semantic_skill_gap": {
+        "method": "template",
+        "fit_percentage": "95% Core Match",
+        "gap_percentage": "5% Skill Gap",
+        "gaps": [
+          {
+            "skill": "PyTorch Distributed Training & PEFT",
+            "impact": "High Impact",
+            "category": "Deep Learning",
+            "action": "Implement a modular LoRA / PEFT fine-tuning script in PyTorch on a Hugging Face dataset."
+          },
+          {
+            "skill": "Vector Search & Embeddings (FAISS / Chroma)",
+            "impact": "Medium Impact",
+            "category": "RAG & Retrieval",
+            "action": "Build a dense vector retrieval pipeline with cosine similarity & hybrid BM25 reranking."
+          },
+          {
+            "skill": "LLM Evaluation Benchmarks & Guardrails",
+            "impact": "High Impact",
+            "category": "LLM Systems",
+            "action": "Create an automated evaluation harness measuring BLEU/ROUGE, latency, and hallucination rates."
+          }
+        ],
+        "bridge_roadmap": "For Ofpeople Foundation's AI Agent Builder Internship: Build an end-to-end multimodal or domain-specific LLM fine-tuning project on Hugging Face Spaces with a documented GitHub README and evaluation metrics.",
+        "interview_talk_track": "While I haven't trained billion-parameter foundation models across large GPU clusters, I have designed custom PyTorch training loops with mixed-precision, LoRA adapters, and rigorous validation."
+      },
+      "analysis_model": "openai/gpt-oss-20b",
+      "skill_match_rate": 0.33,
+      "multi_source_urls": {
+        "general_india": {
+          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=AI+Agent+Builder+Internship+Ofpeople+Foundation&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+          "Naukri": "https://www.naukri.com/ai-agent-builder-internship-jobs-in-india?k=AI+Agent+Builder+Internship+Ofpeople+Foundation",
+          "Indeed India": "https://in.indeed.com/jobs?q=AI+Agent+Builder+Internship+Ofpeople+Foundation&l=India&fromage=1",
+          "Foundit": "https://www.foundit.in/srp/results?query=AI+Agent+Builder+Internship+Ofpeople+Foundation&locations=India",
+          "Glassdoor": "https://www.glassdoor.co.in/Job/india-ai-agent-builder-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
+          "Shine": "https://www.shine.com/job-search/ai-agent-builder-internship-jobs-in-india",
+          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=AI+Agent+Builder+Internship+Ofpeople+Foundation"
+        },
+        "tech_startup": {
+          "Wellfound": "https://wellfound.com/jobs?role=AI+Agent+Builder+Internship&location=India",
+          "Instahyre": "https://www.instahyre.com/jobs-search?search=AI+Agent+Builder+Internship+Ofpeople+Foundation",
+          "Cutshort": "https://cutshort.io/jobs?query=AI+Agent+Builder+Internship",
+          "Hirist": "https://www.hirist.tech/search?keyword=AI+Agent+Builder+Internship&exp=0-2",
+          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=AI+Agent+Builder+Internship"
+        },
+        "internships_freshers": {
+          "Internshala": "https://internshala.com/internships/ai-agent-builder-internship-internship/",
+          "Unstop": "https://unstop.com/internships?keyword=AI+Agent+Builder+Internship",
+          "LetsIntern": "https://www.letsintern.com/internships/ai-agent-builder-internship-internships",
+          "Apna": "https://apna.co/jobs?q=AI+Agent+Builder+Internship"
+        },
+        "data_analytics": {
+          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=AI+Agent+Builder+Internship",
+          "Kaggle Jobs": "https://www.kaggle.com/jobs",
+          "AIM Jobs": "https://analyticsindiamag.com/careers/",
+          "Data Elixir": "https://dataelixir.com/jobs"
+        },
+        "remote_global": {
+          "RemoteOK": "https://remoteok.com/remote-ai-agent-builder-internship-jobs",
+          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=AI+Agent+Builder+Internship",
+          "Remotive": "https://remotive.com/remote-jobs?search=AI+Agent+Builder+Internship",
+          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=AI+Agent+Builder+Internship",
+          "Otta": "https://app.otta.com/jobs"
+        },
+        "direct_company_portal": "https://www.google.com/search?q=Ofpeople+Foundation+careers"
+      }
+    },
+    {
+      "role_type": "product_operations_associate",
+      "role_category": "Product",
+      "seniority": "associate",
+      "min_years_experience": 0,
+      "max_years_experience": null,
+      "required_skills": [
+        "communication",
+        "coordination",
+        "organization",
+        "follow_up",
+        "attention_to_detail",
+        "problem_solving",
+        "digital_products_understanding",
+        "saas_platforms",
+        "product_workflows",
+        "operations",
+        "excel",
+        "google_sheets",
+        "multitasking",
+        "cross_team_collaboration",
+        "professional_communication",
+        "fast_paced_adaptation"
+      ],
+      "nice_to_have": [
+        "technology_interest",
+        "education_interest",
+        "upskilling_interest",
+        "ai_interest",
+        "digital_platforms_interest",
+        "product_operations_exposure",
+        "customer_support_exposure",
+        "project_tools_exposure",
+        "user_engagement_exposure"
+      ],
+      "domain": "education",
+      "analysis_method": "llm",
+      "analysis_cached": false,
+      "experience_source": "publisher",
+      "title": "Product Operations Associate",
+      "company": "Spark+ Technologies",
+      "location": "Remote (verify location eligibility)",
+      "score": 0.655,
+      "tier": 6,
+      "category": "Strategy / Programs",
+      "priority": "Primary",
+      "badge": "6",
+      "posted_at": "2026-12-09T04:59:18Z",
+      "posted_at_source": "approved_date",
+      "hours_ago": 10.5616,
+      "relative_time": "10 hours ago",
+      "url": "https://unstop.com/jobs/product-operations-associate-spark-technologies-1851280",
+      "direct_job_url": "https://unstop.com/jobs/product-operations-associate-spark-technologies-1851280",
+      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Product+Operations+Associate+Spark%2B+Technologies&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+      "naukri_url": "https://www.naukri.com/product-operations-associate-jobs-in-india",
+      "company_url": "https://unstop.com/jobs/product-operations-associate-spark-technologies-1851280",
+      "source_type": "Unstop",
+      "source_domain": "unstop.com",
+      "company_job_verified": false,
+      "job_publisher": null,
+      "location_unverified": true,
+      "is_fresher": true,
+      "is_internship": false,
+      "matched_skills": [
+        "communication",
+        "problem_solving",
+        "excel"
+      ],
+      "missing_skills": [
+        "coordination",
+        "organization",
+        "follow_up",
+        "attention_to_detail",
+        "digital_products_understanding",
+        "saas_platforms",
+        "product_workflows",
+        "operations",
+        "google_sheets",
+        "multitasking",
+        "cross_team_collaboration",
+        "professional_communication",
+        "fast_paced_adaptation"
+      ],
+      "description": "Product Operations Associate at Spark+ Technologies. Spark+ Technologies is hiring for Product Operations Associate About the Company Spark+ Technologies builds modern technology products and end-to-end solutions, including Web 3.0 offerings. Its flagship product, SOLO Network, i...",
+      "raw_description": "Product Operations Associate at Spark+ Technologies. Spark+ Technologies is hiring for Product Operations Associate About the Company Spark+ Technologies builds modern technology products and end-to-end solutions, including Web 3.0 offerings. Its flagship product, SOLO Network, is a skills-first workforce readiness platform connecting learners, academic institutions, employers, and ecosystem partners through verified skills and workforce opportunities. The platform serves B2B and B2C use cases and supports skills-based talent development and workforce mobility. As a Product Operations Associate, you will help keep product workflows organized and support a smooth experience for the communities using SOLO Network. Responsibilities Coordinate day-to-day product operations and follow up with product, operations, marketing, and support teams. Assist with user onboarding, engagement activities, webinars, product demos, and virtual events. Track feedback, reported issues, operational updates, and follow-up actions from learners, institutions, employers, and partners. Test platform features, document bugs, and share clear observations and improvement suggestions. Maintain operational trackers and records using Excel or Google Sheets, and support reports, documentation, and internal updates. Help manage workflows, coordinate tasks, conduct basic user experience and competitor research, and ensure timely completion of operational activities. Requirements Strong communication, coordination, organization, and follow-up skills, with attention to detail and a practical problem-solving mindset. Basic understanding of digital products, SaaS platforms, product workflows, or operations, and familiarity with Excel or Google Sheets. Ability to manage multiple tasks, collaborate across teams, communicate professionally, and adapt in a fast-paced environment. Interest in technology, education, upskilling, AI, or digital platforms is beneficial. Exposure to product operations, customer support, project tools, or user engagement is a plus. Experience requirement: not specified. Compensation for this full-time remote role is ₹3,00,000 per annum. Benefits include a flexible schedule, paid sick time, and paid time off. Fresher eligible (Unstop eligibility tag).",
+      "contact_email": null,
+      "outreach_dm": null,
+      "is_post": false,
+      "post_author": null,
+      "deadline": "2026-12-23T00:00:00+05:30",
+      "end_date": "2026-12-23T00:00:00+05:30",
+      "semantic_skill_gap": {
+        "method": "template",
+        "fit_percentage": "95% Core Match",
+        "gap_percentage": "5% Skill Gap",
+        "gaps": [
+          {
+            "skill": "3-Statement Financial & Unit Economics Modeling",
+            "impact": "High Impact",
+            "category": "Financial Analysis",
+            "action": "Build a dynamic Excel DCF / Unit Economics model tracking CAC, LTV, payback period, and contribution margin."
+          },
+          {
+            "skill": "Market Sizing & TAM Estimation (Top-Down/Bottom-Up)",
+            "impact": "Medium Impact",
+            "category": "Market Intelligence",
+            "action": "Calculate Total Addressable Market (TAM) for a new vertical with verifiable census and commerce benchmarks."
+          },
+          {
+            "skill": "Executive Board Deck & Memo Synthesis",
+            "impact": "High Impact",
+            "category": "Executive Communication",
+            "action": "Draft an executive 5-slide strategy proposal recommending a market expansion with risk mitigation scenarios."
+          }
+        ],
+        "bridge_roadmap": "For Spark+ Technologies's Product Operations Associate: Create an end-to-end merchant growth unit economics model in Excel with automated sensitivity tables and a 5-slide strategy synthesis deck.",
+        "interview_talk_track": "I bridge data pipelines and executive decision-making by distilling complex transactional metrics into clear unit economics, sensitivity curves, and strategic board presentations."
+      },
+      "analysis_model": "openai/gpt-oss-20b",
+      "skill_match_rate": 0.19,
+      "multi_source_urls": {
+        "general_india": {
+          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Product+Operations+Associate+Spark%2B+Technologies&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+          "Naukri": "https://www.naukri.com/product-operations-associate-jobs-in-india?k=Product+Operations+Associate+Spark%2B+Technologies",
+          "Indeed India": "https://in.indeed.com/jobs?q=Product+Operations+Associate+Spark%2B+Technologies&l=India&fromage=1",
+          "Foundit": "https://www.foundit.in/srp/results?query=Product+Operations+Associate+Spark%2B+Technologies&locations=India",
+          "Glassdoor": "https://www.glassdoor.co.in/Job/india-product-operations-associate-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
+          "Shine": "https://www.shine.com/job-search/product-operations-associate-jobs-in-india",
+          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Product+Operations+Associate+Spark%2B+Technologies"
+        },
+        "tech_startup": {
+          "Wellfound": "https://wellfound.com/jobs?role=Product+Operations+Associate&location=India",
+          "Instahyre": "https://www.instahyre.com/jobs-search?search=Product+Operations+Associate+Spark%2B+Technologies",
+          "Cutshort": "https://cutshort.io/jobs?query=Product+Operations+Associate",
+          "Hirist": "https://www.hirist.tech/search?keyword=Product+Operations+Associate&exp=0-2",
+          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Product+Operations+Associate"
+        },
+        "internships_freshers": {
+          "Internshala": "https://internshala.com/internships/product-operations-associate-internship/",
+          "Unstop": "https://unstop.com/internships?keyword=Product+Operations+Associate",
+          "LetsIntern": "https://www.letsintern.com/internships/product-operations-associate-internships",
+          "Apna": "https://apna.co/jobs?q=Product+Operations+Associate"
+        },
+        "data_analytics": {
+          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Product+Operations+Associate",
+          "Kaggle Jobs": "https://www.kaggle.com/jobs",
+          "AIM Jobs": "https://analyticsindiamag.com/careers/",
+          "Data Elixir": "https://dataelixir.com/jobs"
+        },
+        "remote_global": {
+          "RemoteOK": "https://remoteok.com/remote-product-operations-associate-jobs",
+          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Product+Operations+Associate",
+          "Remotive": "https://remotive.com/remote-jobs?search=Product+Operations+Associate",
+          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Product+Operations+Associate",
+          "Otta": "https://app.otta.com/jobs"
+        },
+        "direct_company_portal": "https://www.google.com/search?q=Spark%2B+Technologies+careers"
+      }
+    },
+    {
       "role_type": "data analytics intern",
       "role_category": "data science",
       "seniority": "intern",
@@ -699,7 +993,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       ],
       "analysis_method": "llm",
       "analysis_model": "openai/gpt-oss-20b",
-      "analysis_cached": false,
+      "analysis_cached": true,
       "experience_source": "publisher",
       "title": "Data Analytics Internship",
       "company": "Vortizo AI",
@@ -711,8 +1005,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-08T18:58:50Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 7.5255,
-      "relative_time": "7 hours ago",
+      "hours_ago": 20.5694,
+      "relative_time": "20 hours ago",
       "url": "https://unstop.com/internships/data-analytics-internship-vortizo-ai-1850804",
       "direct_job_url": "https://unstop.com/internships/data-analytics-internship-vortizo-ai-1850804",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Analytics+Internship+Vortizo+AI&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -857,8 +1151,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "9",
       "posted_at": "2026-12-08T16:42:55Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 9.7908,
-      "relative_time": "9 hours ago",
+      "hours_ago": 22.8347,
+      "relative_time": "22 hours ago",
       "url": "https://unstop.com/internships/data-mining-internship-gao-tech-inc-1850348",
       "direct_job_url": "https://unstop.com/internships/data-mining-internship-gao-tech-inc-1850348",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Mining+Internship+GAO+Tech+Inc.&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -1002,8 +1296,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-08T11:39:59Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 14.8397,
-      "relative_time": "14 hours ago",
+      "hours_ago": 27.8836,
+      "relative_time": "1 days ago",
       "url": "https://unstop.com/internships/data-analyst-internship-aalteon-1849682",
       "direct_job_url": "https://unstop.com/internships/data-analyst-internship-aalteon-1849682",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Internship+Aalteon&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -1139,8 +1433,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-08T10:43:15Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 15.7852,
-      "relative_time": "15 hours ago",
+      "hours_ago": 28.8291,
+      "relative_time": "1 days ago",
       "url": "https://unstop.com/internships/data-science-internship-codeatrix-1849404",
       "direct_job_url": "https://unstop.com/internships/data-science-internship-codeatrix-1849404",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Science+Internship+Codeatrix&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -1281,7 +1575,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       ],
       "domain": "Creator tools",
       "analysis_method": "llm",
-      "analysis_cached": false,
+      "analysis_cached": true,
       "experience_source": "publisher",
       "title": "AI Engineer Internship",
       "company": "Prysmiq India LLP",
@@ -1293,8 +1587,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "8",
       "posted_at": "2026-12-08T05:16:06Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 21.2377,
-      "relative_time": "21 hours ago",
+      "hours_ago": 34.2816,
+      "relative_time": "1 days ago",
       "url": "https://unstop.com/internships/ai-engineer-internship-prysmiq-india-llp-1848792",
       "direct_job_url": "https://unstop.com/internships/ai-engineer-internship-prysmiq-india-llp-1848792",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=AI+Engineer+Internship+Prysmiq+India+LLP&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -1346,9 +1640,15 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "end_date": "2026-12-21T00:00:00+05:30",
       "semantic_skill_gap": {
         "method": "template",
-        "fit_percentage": "87% Core Match",
-        "gap_percentage": "13% Skill Gap",
+        "fit_percentage": "70% Core Match",
+        "gap_percentage": "30% Skill Gap",
         "gaps": [
+          {
+            "skill": "FastAPI REST Serving & Latency Optimization",
+            "impact": "High Impact",
+            "category": "Model Serving",
+            "action": "Wrap a scikit-learn or ONNX model in an async FastAPI service with request validation & batching."
+          },
           {
             "skill": "Docker Containerization & Multi-Stage Builds",
             "impact": "High Impact",
@@ -1442,7 +1742,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-07T19:21:14Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 31.1522,
+      "hours_ago": 44.1961,
       "relative_time": "1 days ago",
       "url": "https://unstop.com/internships/ai-intern-vortizo-ai-1848656",
       "direct_job_url": "https://unstop.com/internships/ai-intern-vortizo-ai-1848656",
@@ -1604,7 +1904,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "8",
       "posted_at": "2026-12-06T16:39:54Z",
       "posted_at_source": "relative_time",
-      "hours_ago": 57.8411,
+      "hours_ago": 70.885,
       "relative_time": "2 days ago",
       "url": "https://in.linkedin.com/jobs/view/machine-learning-developer-at-data-eminence-4497793797",
       "direct_job_url": "https://in.linkedin.com/jobs/view/machine-learning-developer-at-data-eminence-4497793797",
@@ -1752,7 +2052,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-05T18:08:12Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 80.3694,
+      "hours_ago": 93.4133,
       "relative_time": "3 days ago",
       "url": "https://unstop.com/internships/data-analyst-internship-kisan-udyog-1845210",
       "direct_job_url": "https://unstop.com/internships/data-analyst-internship-kisan-udyog-1845210",
@@ -1856,6 +2156,134 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       }
     },
     {
+      "role_type": "ai_product_internship",
+      "role_category": "product",
+      "seniority": "intern",
+      "domain": "ai_product_evaluation",
+      "min_years_experience": 0,
+      "max_years_experience": null,
+      "required_skills": [
+        "attention_to_detail",
+        "clear_written_communication",
+        "thoughtful_review",
+        "remote_work",
+        "flexible_schedule",
+        "ai_product_evaluation"
+      ],
+      "nice_to_have": [],
+      "analysis_method": "llm",
+      "analysis_model": "openai/gpt-oss-20b",
+      "analysis_cached": false,
+      "experience_source": "publisher",
+      "title": "AI Product Internship",
+      "company": "Oxyzen",
+      "location": "Remote (verify location eligibility)",
+      "score": 0.596,
+      "tier": 5,
+      "category": "Product",
+      "priority": "Primary",
+      "badge": "5",
+      "posted_at": "2026-12-05T10:20:30Z",
+      "posted_at_source": "approved_date",
+      "hours_ago": 101.2083,
+      "relative_time": "4 days ago",
+      "url": "https://unstop.com/internships/ai-product-internship-oxyzen-1844802",
+      "direct_job_url": "https://unstop.com/internships/ai-product-internship-oxyzen-1844802",
+      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=AI+Product+Internship+Oxyzen&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+      "naukri_url": "https://www.naukri.com/ai-product-internship-jobs-in-india",
+      "company_url": "https://unstop.com/internships/ai-product-internship-oxyzen-1844802",
+      "source_type": "Unstop",
+      "source_domain": "unstop.com",
+      "company_job_verified": false,
+      "job_publisher": null,
+      "location_unverified": true,
+      "is_fresher": true,
+      "is_internship": true,
+      "matched_skills": [],
+      "missing_skills": [
+        "attention_to_detail",
+        "clear_written_communication",
+        "thoughtful_review",
+        "remote_work",
+        "flexible_schedule",
+        "ai_product_evaluation"
+      ],
+      "description": "AI Product Internship at Oxyzen. About the Company Co-founded by alumni of Bain, Stanford, and Prosper AI (YC, a16z) Oxyzen is building an opportunity for people to contribute to the evaluation of an AI product developed by an SF-based research lab. This is a remote, flexible opp...",
+      "raw_description": "AI Product Internship at Oxyzen. About the Company Co-founded by alumni of Bain, Stanford, and Prosper AI (YC, a16z) Oxyzen is building an opportunity for people to contribute to the evaluation of an AI product developed by an SF-based research lab. This is a remote, flexible opportunity suited to candidates who are curious about how AI products perform in real-world use. Responsibilities Review and evaluate AI product outputs using the guidance provided for each task. Provide clear, thoughtful feedback that helps assess product quality and user experience. Complete assigned evaluation work reliably within the expected weekly time commitment. Communicate observations and relevant issues in a concise, constructive manner. Requirements No prior professional experience is required; applicants should be ready to learn and follow evaluation guidelines. Strong attention to detail, clear written communication, and a thoughtful approach to reviewing AI-generated results are important. Ability to work remotely with a flexible schedule and contribute approximately 10–15 hours per week. Fresher eligible (Unstop eligibility tag).",
+      "contact_email": null,
+      "outreach_dm": null,
+      "is_post": false,
+      "post_author": null,
+      "deadline": "2026-12-19T00:00:00+05:30",
+      "end_date": "2026-12-19T00:00:00+05:30",
+      "semantic_skill_gap": {
+        "method": "template",
+        "fit_percentage": "70% Core Match",
+        "gap_percentage": "30% Skill Gap",
+        "gaps": [
+          {
+            "skill": "Product Teardown & PRD Documentation",
+            "impact": "High Impact",
+            "category": "Product Thinking",
+            "action": "Write a 3-page product requirements document (PRD) with user stories, acceptance criteria, and KPI definitions."
+          },
+          {
+            "skill": "Telemetry Schema Design & Event Tracking",
+            "impact": "High Impact",
+            "category": "Product Analytics",
+            "action": "Map out an event logging taxonomy (clickstream, funnel steps) and write SQL queries for conversion drop-offs."
+          },
+          {
+            "skill": "User Journey Mapping & Prioritization",
+            "impact": "Medium Impact",
+            "category": "Execution",
+            "action": "Score feature ideas using the RICE framework (Reach, Impact, Confidence, Effort) with explicit data justification."
+          }
+        ],
+        "bridge_roadmap": "For Oxyzen's AI Product Internship: Publish a comprehensive 2-page teardown of a core consumer flow (e.g. Swiggy Instamart checkout or Groww onboarding) detailing telemetry tracking and metric trade-offs.",
+        "interview_talk_track": "I combine analytical rigor in SQL and metric decomposition with first-principles customer empathy to ruthlessly prioritize high-impact feature experiments."
+      },
+      "skill_match_rate": 0.0,
+      "multi_source_urls": {
+        "general_india": {
+          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=AI+Product+Internship+Oxyzen&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+          "Naukri": "https://www.naukri.com/ai-product-internship-jobs-in-india?k=AI+Product+Internship+Oxyzen",
+          "Indeed India": "https://in.indeed.com/jobs?q=AI+Product+Internship+Oxyzen&l=India&fromage=1",
+          "Foundit": "https://www.foundit.in/srp/results?query=AI+Product+Internship+Oxyzen&locations=India",
+          "Glassdoor": "https://www.glassdoor.co.in/Job/india-ai-product-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
+          "Shine": "https://www.shine.com/job-search/ai-product-internship-jobs-in-india",
+          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=AI+Product+Internship+Oxyzen"
+        },
+        "tech_startup": {
+          "Wellfound": "https://wellfound.com/jobs?role=AI+Product+Internship&location=India",
+          "Instahyre": "https://www.instahyre.com/jobs-search?search=AI+Product+Internship+Oxyzen",
+          "Cutshort": "https://cutshort.io/jobs?query=AI+Product+Internship",
+          "Hirist": "https://www.hirist.tech/search?keyword=AI+Product+Internship&exp=0-2",
+          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=AI+Product+Internship"
+        },
+        "internships_freshers": {
+          "Internshala": "https://internshala.com/internships/ai-product-internship-internship/",
+          "Unstop": "https://unstop.com/internships?keyword=AI+Product+Internship",
+          "LetsIntern": "https://www.letsintern.com/internships/ai-product-internship-internships",
+          "Apna": "https://apna.co/jobs?q=AI+Product+Internship"
+        },
+        "data_analytics": {
+          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=AI+Product+Internship",
+          "Kaggle Jobs": "https://www.kaggle.com/jobs",
+          "AIM Jobs": "https://analyticsindiamag.com/careers/",
+          "Data Elixir": "https://dataelixir.com/jobs"
+        },
+        "remote_global": {
+          "RemoteOK": "https://remoteok.com/remote-ai-product-internship-jobs",
+          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=AI+Product+Internship",
+          "Remotive": "https://remotive.com/remote-jobs?search=AI+Product+Internship",
+          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=AI+Product+Internship",
+          "Otta": "https://app.otta.com/jobs"
+        },
+        "direct_company_portal": "https://www.google.com/search?q=Oxyzen+careers"
+      }
+    },
+    {
       "role_type": "AI Engineer Internship",
       "role_category": "ML Engineering",
       "seniority": "intern",
@@ -1893,8 +2321,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "8",
       "posted_at": "2026-12-05T04:46:47Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 93.7264,
-      "relative_time": "3 days ago",
+      "hours_ago": 106.7703,
+      "relative_time": "4 days ago",
       "url": "https://unstop.com/internships/ai-engineer-internship-fortune-analytics-1844073",
       "direct_job_url": "https://unstop.com/internships/ai-engineer-internship-fortune-analytics-1844073",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=AI+Engineer+Internship+Fortune+Analytics&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -2022,7 +2450,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-04T19:00:23Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 103.4997,
+      "hours_ago": 116.5436,
       "relative_time": "4 days ago",
       "url": "https://unstop.com/internships/data-science-internship-vortizo-ai-1844077",
       "direct_job_url": "https://unstop.com/internships/data-science-internship-vortizo-ai-1844077",
@@ -2123,552 +2551,23 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
         },
         "direct_company_portal": "https://www.google.com/search?q=Vortizo+AI+careers"
       }
-    },
-    {
-      "role_type": "data engineer intern",
-      "role_category": "data engineering adjacent",
-      "seniority": "intern",
-      "min_years_experience": 0,
-      "max_years_experience": null,
-      "required_skills": [
-        "python",
-        "sql",
-        "database_management",
-        "etl",
-        "data_warehousing",
-        "data_structures",
-        "git"
-      ],
-      "nice_to_have": [
-        "pandas",
-        "numpy",
-        "aws",
-        "azure",
-        "google_cloud",
-        "apache_spark"
-      ],
-      "domain": "technology",
-      "analysis_method": "llm",
-      "analysis_cached": true,
-      "experience_source": "publisher",
-      "title": "Data Engineer Internship",
-      "company": "FlatUIUX",
-      "location": "Remote (verify location eligibility)",
-      "score": 0.745,
-      "tier": 9,
-      "category": "Data Engineering Adjacent",
-      "priority": "Optional",
-      "badge": "9",
-      "posted_at": "2026-12-04T14:16:53Z",
-      "posted_at_source": "approved_date",
-      "hours_ago": 108.2247,
-      "relative_time": "4 days ago",
-      "url": "https://unstop.com/internships/data-engineer-internship-flatuiux-1843162",
-      "direct_job_url": "https://unstop.com/internships/data-engineer-internship-flatuiux-1843162",
-      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Engineer+Internship+FlatUIUX&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-      "naukri_url": "https://www.naukri.com/data-engineer-internship-jobs-in-india",
-      "company_url": "https://unstop.com/internships/data-engineer-internship-flatuiux-1843162",
-      "source_type": "Unstop",
-      "source_domain": "unstop.com",
-      "company_job_verified": false,
-      "job_publisher": null,
-      "location_unverified": true,
-      "is_fresher": true,
-      "is_internship": true,
-      "matched_skills": [
-        "python",
-        "sql",
-        "etl",
-        "git"
-      ],
-      "missing_skills": [
-        "database_management",
-        "data_warehousing",
-        "data_structures"
-      ],
-      "description": "Data Engineer Internship at FlatUIUX. FlatUIUX is hiring for Data Engineer Intern About This opportunity is ideal for students, fresh graduates, and aspiring data engineers who want to build practical skills in Python, SQL, ETL pipelines, database management, and data engineering...",
-      "raw_description": "Data Engineer Internship at FlatUIUX. FlatUIUX is hiring for Data Engineer Intern About This opportunity is ideal for students, fresh graduates, and aspiring data engineers who want to build practical skills in Python, SQL, ETL pipelines, database management, and data engineering technologies. Roles and Responsibilities Assist in developing and maintaining data pipelines. Collect, clean, process, and transform large datasets. Write and optimize SQL queries for data extraction and analysis. Develop data processing scripts using Python. Support ETL (Extract, Transform, Load) processes. Work with relational databases such as MySQL and PostgreSQL. Monitor data quality and troubleshoot pipeline issues. Collaborate with data engineers, data analysts, and development teams. Maintain technical documentation and data workflows. Learn and implement modern data engineering tools and technologies. Skills and Requirements Pursuing or recently completed a degree in Computer Science, Information Technology, Data Science, or a related field. Basic knowledge of Python programming. Understanding of SQL, database management, and data structures. Knowledge of ETL and data warehousing concepts. Familiarity with Pandas and NumPy is an advantage. Basic understanding of Git and GitHub. Knowledge of AWS, Azure, or Google Cloud is a plus. Strong analytical, communication, and problem-solving skills. Passion for learning data engineering and emerging technologies. Technical Skills to Learn Python Programming SQL and MySQL PostgreSQL ETL and Data Pipelines Data Cleaning and Transformation Pandas and NumPy Data Warehousing Apache Spark Cloud Computing (AWS, Azure, GCP) Git and GitHub Why Apply for a Data Engineer Internship? Data Engineer Internship provides hands-on experience in building data pipelines, managing databases, processing large datasets, and understanding real-world data infrastructure. It is an excellent starting point for careers in Data Engineering, Big Data, Cloud Engineering, and Analytics Engineering. Fresher eligible (Unstop eligibility tag).",
-      "contact_email": null,
-      "outreach_dm": null,
-      "is_post": false,
-      "post_author": null,
-      "deadline": "2027-01-02T23:57:00+05:30",
-      "end_date": "2027-01-02T23:57:00+05:30",
-      "semantic_skill_gap": {
-        "method": "template",
-        "fit_percentage": "74% Core Match",
-        "gap_percentage": "26% Skill Gap",
-        "gaps": [
-          {
-            "skill": "dbt Transformations & Data Modeling",
-            "impact": "High Impact",
-            "category": "Analytics Engineering",
-            "action": "Design a Kimball star-schema dimensional model with dbt staging, intermediate, and mart SQL models."
-          },
-          {
-            "skill": "Workflow Orchestration (Airflow / Prefect)",
-            "impact": "High Impact",
-            "category": "Data Pipelines",
-            "action": "Write an Airflow DAG that orchestrates data extraction, transformation, and automated schema tests."
-          },
-          {
-            "skill": "Automated Data Quality & Schema Testing",
-            "impact": "Medium Impact",
-            "category": "Data Reliability",
-            "action": "Implement dbt-expectations or Great Expectations tests verifying uniqueness, nullability, and referential integrity."
-          }
-        ],
-        "bridge_roadmap": "For FlatUIUX's Data Engineer Internship: Build a modular dbt-core repository transforming raw event streams into dimensional star schema marts with automated data quality schema tests.",
-        "interview_talk_track": "I treat data as a software product, writing tested, version-controlled SQL models in dbt with dimensional star schemas that serve reliable reporting."
-      },
-      "analysis_model": "openai/gpt-oss-20b",
-      "skill_match_rate": 0.57,
-      "multi_source_urls": {
-        "general_india": {
-          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Data+Engineer+Internship+FlatUIUX&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-          "Naukri": "https://www.naukri.com/data-engineer-internship-jobs-in-india?k=Data+Engineer+Internship+FlatUIUX",
-          "Indeed India": "https://in.indeed.com/jobs?q=Data+Engineer+Internship+FlatUIUX&l=India&fromage=1",
-          "Foundit": "https://www.foundit.in/srp/results?query=Data+Engineer+Internship+FlatUIUX&locations=India",
-          "Glassdoor": "https://www.glassdoor.co.in/Job/india-data-engineer-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
-          "Shine": "https://www.shine.com/job-search/data-engineer-internship-jobs-in-india",
-          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Data+Engineer+Internship+FlatUIUX"
-        },
-        "tech_startup": {
-          "Wellfound": "https://wellfound.com/jobs?role=Data+Engineer+Internship&location=India",
-          "Instahyre": "https://www.instahyre.com/jobs-search?search=Data+Engineer+Internship+FlatUIUX",
-          "Cutshort": "https://cutshort.io/jobs?query=Data+Engineer+Internship",
-          "Hirist": "https://www.hirist.tech/search?keyword=Data+Engineer+Internship&exp=0-2",
-          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Data+Engineer+Internship"
-        },
-        "internships_freshers": {
-          "Internshala": "https://internshala.com/internships/data-engineer-internship-internship/",
-          "Unstop": "https://unstop.com/internships?keyword=Data+Engineer+Internship",
-          "LetsIntern": "https://www.letsintern.com/internships/data-engineer-internship-internships",
-          "Apna": "https://apna.co/jobs?q=Data+Engineer+Internship"
-        },
-        "data_analytics": {
-          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Data+Engineer+Internship",
-          "Kaggle Jobs": "https://www.kaggle.com/jobs",
-          "AIM Jobs": "https://analyticsindiamag.com/careers/",
-          "Data Elixir": "https://dataelixir.com/jobs"
-        },
-        "remote_global": {
-          "RemoteOK": "https://remoteok.com/remote-data-engineer-internship-jobs",
-          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Data+Engineer+Internship",
-          "Remotive": "https://remotive.com/remote-jobs?search=Data+Engineer+Internship",
-          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Data+Engineer+Internship",
-          "Otta": "https://app.otta.com/jobs"
-        },
-        "direct_company_portal": "https://www.google.com/search?q=FlatUIUX+careers"
-      }
-    },
-    {
-      "role_type": "data analyst intern",
-      "role_category": "Data Science",
-      "seniority": "intern",
-      "min_years_experience": 0,
-      "max_years_experience": null,
-      "required_skills": [
-        "data_cleaning",
-        "exploratory_data_analysis",
-        "data_visualization",
-        "reporting",
-        "documentation",
-        "communication"
-      ],
-      "nice_to_have": [],
-      "domain": "e-commerce",
-      "analysis_method": "llm",
-      "analysis_cached": true,
-      "experience_source": "publisher",
-      "title": "Data Analyst Internship",
-      "company": "StackCart",
-      "location": "Remote (verify location eligibility)",
-      "score": 0.653,
-      "tier": 2,
-      "category": "Data Science",
-      "priority": "Primary",
-      "badge": "🥈",
-      "posted_at": "2026-12-04T12:56:13Z",
-      "posted_at_source": "approved_date",
-      "hours_ago": 109.5691,
-      "relative_time": "4 days ago",
-      "url": "https://unstop.com/internships/data-analyst-internship-stackcart-1843741",
-      "direct_job_url": "https://unstop.com/internships/data-analyst-internship-stackcart-1843741",
-      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Internship+StackCart&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-      "naukri_url": "https://www.naukri.com/data-analyst-internship-jobs-in-india",
-      "company_url": "https://unstop.com/internships/data-analyst-internship-stackcart-1843741",
-      "source_type": "Unstop",
-      "source_domain": "unstop.com",
-      "company_job_verified": false,
-      "job_publisher": null,
-      "location_unverified": true,
-      "is_fresher": true,
-      "is_internship": true,
-      "matched_skills": [
-        "communication"
-      ],
-      "missing_skills": [
-        "data_cleaning",
-        "exploratory_data_analysis",
-        "data_visualization",
-        "reporting",
-        "documentation"
-      ],
-      "description": "Data Analyst Internship at StackCart. StackCart is hiring for Data Analyst Intern About the Company StackCart is seeking a Data Analyst Intern to support data-informed decision-making across its business. This remote internship is designed for college students interested in turni...",
-      "raw_description": "Data Analyst Internship at StackCart. StackCart is hiring for Data Analyst Intern About the Company StackCart is seeking a Data Analyst Intern to support data-informed decision-making across its business. This remote internship is designed for college students interested in turning data into clear, useful insights. The intern will collaborate with team members to organize information, explore trends, and communicate findings that help stakeholders understand performance and opportunities. Responsibilities Collect, clean, and organize datasets from relevant business sources. Conduct exploratory analysis to identify patterns, changes, and potential anomalies. Prepare concise reports, summaries, and visualizations for internal stakeholders. Help maintain accurate documentation of data definitions and analytical work. Work with the team to clarify questions and translate them into practical analyses. Requirements Currently enrolled as a college student and interested in data analysis. Comfortable working with structured information and drawing careful conclusions. Clear written communication, attention to detail, and a willingness to learn. No specific prior years of professional experience have been stated for this opportunity. Available for a three-month remote internship. Fresher eligible (Unstop eligibility tag).",
-      "contact_email": null,
-      "outreach_dm": null,
-      "is_post": false,
-      "post_author": null,
-      "deadline": "2026-12-18T00:00:00+05:30",
-      "end_date": "2026-12-18T00:00:00+05:30",
-      "semantic_skill_gap": {
-        "method": "template",
-        "fit_percentage": "70% Core Match",
-        "gap_percentage": "30% Skill Gap",
-        "gaps": [
-          {
-            "skill": "Causal Inference & Uplift Modeling",
-            "impact": "High Impact",
-            "category": "Experimentation",
-            "action": "Perform synthetic difference-in-differences or inverse probability weighting on a user churn dataset."
-          },
-          {
-            "skill": "A/B Testing Power Analysis & Sample Sizing",
-            "impact": "High Impact",
-            "category": "Product Analytics",
-            "action": "Simulate two-sample hypothesis testing in Python, calculating minimum detectable effect (MDE) and alpha/beta trade-offs."
-          },
-          {
-            "skill": "Advanced Feature Engineering & Imbalance",
-            "impact": "Medium Impact",
-            "category": "Modeling",
-            "action": "Implement SMOTE, Focal Loss, and Precision-Recall AUC curves for high-skew classification."
-          }
-        ],
-        "bridge_roadmap": "For StackCart's Data Analyst Internship: Construct an end-to-end user behavioral experiment simulation notebook in Python & SQL with synthetic A/B test results and statistical significance testing.",
-        "interview_talk_track": "I bridge the gap between predictive modeling and business impact by designing controlled hypothesis tests and estimating counterfactual treatment effects beyond standard correlation."
-      },
-      "analysis_model": "openai/gpt-oss-20b",
-      "skill_match_rate": 0.17,
-      "multi_source_urls": {
-        "general_india": {
-          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Internship+StackCart&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-          "Naukri": "https://www.naukri.com/data-analyst-internship-jobs-in-india?k=Data+Analyst+Internship+StackCart",
-          "Indeed India": "https://in.indeed.com/jobs?q=Data+Analyst+Internship+StackCart&l=India&fromage=1",
-          "Foundit": "https://www.foundit.in/srp/results?query=Data+Analyst+Internship+StackCart&locations=India",
-          "Glassdoor": "https://www.glassdoor.co.in/Job/india-data-analyst-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
-          "Shine": "https://www.shine.com/job-search/data-analyst-internship-jobs-in-india",
-          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Data+Analyst+Internship+StackCart"
-        },
-        "tech_startup": {
-          "Wellfound": "https://wellfound.com/jobs?role=Data+Analyst+Internship&location=India",
-          "Instahyre": "https://www.instahyre.com/jobs-search?search=Data+Analyst+Internship+StackCart",
-          "Cutshort": "https://cutshort.io/jobs?query=Data+Analyst+Internship",
-          "Hirist": "https://www.hirist.tech/search?keyword=Data+Analyst+Internship&exp=0-2",
-          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Data+Analyst+Internship"
-        },
-        "internships_freshers": {
-          "Internshala": "https://internshala.com/internships/data-analyst-internship-internship/",
-          "Unstop": "https://unstop.com/internships?keyword=Data+Analyst+Internship",
-          "LetsIntern": "https://www.letsintern.com/internships/data-analyst-internship-internships",
-          "Apna": "https://apna.co/jobs?q=Data+Analyst+Internship"
-        },
-        "data_analytics": {
-          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Data+Analyst+Internship",
-          "Kaggle Jobs": "https://www.kaggle.com/jobs",
-          "AIM Jobs": "https://analyticsindiamag.com/careers/",
-          "Data Elixir": "https://dataelixir.com/jobs"
-        },
-        "remote_global": {
-          "RemoteOK": "https://remoteok.com/remote-data-analyst-internship-jobs",
-          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Data+Analyst+Internship",
-          "Remotive": "https://remotive.com/remote-jobs?search=Data+Analyst+Internship",
-          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Data+Analyst+Internship",
-          "Otta": "https://app.otta.com/jobs"
-        },
-        "direct_company_portal": "https://www.google.com/search?q=StackCart+careers"
-      }
-    },
-    {
-      "role_type": "data analyst internship",
-      "role_category": "data science",
-      "seniority": "intern",
-      "min_years_experience": 0,
-      "max_years_experience": null,
-      "required_skills": [
-        "microsoft_excel",
-        "google_sheets",
-        "google_drive",
-        "data_management",
-        "data_analysis",
-        "communication_skills",
-        "attention_to_detail",
-        "remote_work",
-        "team_collaboration"
-      ],
-      "nice_to_have": [],
-      "domain": "information technology",
-      "analysis_method": "llm",
-      "analysis_cached": true,
-      "experience_source": "publisher",
-      "title": "Data Analyst Internship",
-      "company": "Rigbuzz",
-      "location": "Remote (verify location eligibility)",
-      "score": 0.596,
-      "tier": 2,
-      "category": "Data Science",
-      "priority": "Primary",
-      "badge": "🥈",
-      "posted_at": "2026-12-04T11:44:16Z",
-      "posted_at_source": "approved_date",
-      "hours_ago": 110.7683,
-      "relative_time": "4 days ago",
-      "url": "https://unstop.com/internships/data-analyst-internship-rigbuzz-1843606",
-      "direct_job_url": "https://unstop.com/internships/data-analyst-internship-rigbuzz-1843606",
-      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Internship+Rigbuzz&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-      "naukri_url": "https://www.naukri.com/data-analyst-internship-jobs-in-india",
-      "company_url": "https://unstop.com/internships/data-analyst-internship-rigbuzz-1843606",
-      "source_type": "Unstop",
-      "source_domain": "unstop.com",
-      "company_job_verified": false,
-      "job_publisher": null,
-      "location_unverified": true,
-      "is_fresher": true,
-      "is_internship": true,
-      "matched_skills": [],
-      "missing_skills": [
-        "microsoft_excel",
-        "google_sheets",
-        "google_drive",
-        "data_management",
-        "data_analysis",
-        "communication_skills",
-        "attention_to_detail",
-        "remote_work",
-        "team_collaboration"
-      ],
-      "description": "Data Analyst Internship at Rigbuzz. Rigbuzz is hiring for Data Analyst Intern! About the Company: Rigbuzz is seeking a curious Data Analyst Intern to support its information technology work through careful data management, analysis, and communication. This unpaid, three-month rem...",
-      "raw_description": "Data Analyst Internship at Rigbuzz. Rigbuzz is hiring for Data Analyst Intern! About the Company: Rigbuzz is seeking a curious Data Analyst Intern to support its information technology work through careful data management, analysis, and communication. This unpaid, three-month remote internship is suitable for a fresher who is ready to build practical experience while helping the team keep information organized and turn data into clear, useful insights. Responsibilities: Organize, update, and maintain data using Microsoft Excel and Google Sheets. Manage data stored on Google Drive and other online or offline storage locations, keeping files structured, accurate, and accessible to the appropriate team members. Review datasets for inconsistencies, identify trends, and assist with data analysis and insight generation. Communicate and coordinate with the HR team to understand data needs, share findings, and support HR-related data insights and analysis. Prepare clear summaries, reports, and spreadsheet-based views of findings. Document data sources and processes, protect information appropriately, and provide timely updates on assigned work. Requirements: Suitable for a fresher; no prior professional experience is required. Working familiarity with Microsoft Excel and Google Sheets, including organizing and managing spreadsheet data. Ability to manage files and data on Google Drive and handle online and offline data records in an organized manner. Strong attention to detail, willingness to learn, and an interest in data analysis and information technology. Clear communication skills and the ability to collaborate with the HR team to discuss data requirements, insights, and analysis. Ability to work responsibly and communicate progress in a remote setting throughout the three-month internship. Fresher eligible (Unstop eligibility tag).",
-      "contact_email": null,
-      "outreach_dm": null,
-      "is_post": false,
-      "post_author": null,
-      "deadline": "2026-12-18T00:00:00+05:30",
-      "end_date": "2026-12-18T00:00:00+05:30",
-      "semantic_skill_gap": {
-        "method": "template",
-        "fit_percentage": "70% Core Match",
-        "gap_percentage": "30% Skill Gap",
-        "gaps": [
-          {
-            "skill": "Causal Inference & Uplift Modeling",
-            "impact": "High Impact",
-            "category": "Experimentation",
-            "action": "Perform synthetic difference-in-differences or inverse probability weighting on a user churn dataset."
-          },
-          {
-            "skill": "A/B Testing Power Analysis & Sample Sizing",
-            "impact": "High Impact",
-            "category": "Product Analytics",
-            "action": "Simulate two-sample hypothesis testing in Python, calculating minimum detectable effect (MDE) and alpha/beta trade-offs."
-          },
-          {
-            "skill": "Advanced Feature Engineering & Imbalance",
-            "impact": "Medium Impact",
-            "category": "Modeling",
-            "action": "Implement SMOTE, Focal Loss, and Precision-Recall AUC curves for high-skew classification."
-          }
-        ],
-        "bridge_roadmap": "For Rigbuzz's Data Analyst Internship: Construct an end-to-end user behavioral experiment simulation notebook in Python & SQL with synthetic A/B test results and statistical significance testing.",
-        "interview_talk_track": "I bridge the gap between predictive modeling and business impact by designing controlled hypothesis tests and estimating counterfactual treatment effects beyond standard correlation."
-      },
-      "analysis_model": "openai/gpt-oss-20b",
-      "skill_match_rate": 0.0,
-      "multi_source_urls": {
-        "general_india": {
-          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Internship+Rigbuzz&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-          "Naukri": "https://www.naukri.com/data-analyst-internship-jobs-in-india?k=Data+Analyst+Internship+Rigbuzz",
-          "Indeed India": "https://in.indeed.com/jobs?q=Data+Analyst+Internship+Rigbuzz&l=India&fromage=1",
-          "Foundit": "https://www.foundit.in/srp/results?query=Data+Analyst+Internship+Rigbuzz&locations=India",
-          "Glassdoor": "https://www.glassdoor.co.in/Job/india-data-analyst-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
-          "Shine": "https://www.shine.com/job-search/data-analyst-internship-jobs-in-india",
-          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Data+Analyst+Internship+Rigbuzz"
-        },
-        "tech_startup": {
-          "Wellfound": "https://wellfound.com/jobs?role=Data+Analyst+Internship&location=India",
-          "Instahyre": "https://www.instahyre.com/jobs-search?search=Data+Analyst+Internship+Rigbuzz",
-          "Cutshort": "https://cutshort.io/jobs?query=Data+Analyst+Internship",
-          "Hirist": "https://www.hirist.tech/search?keyword=Data+Analyst+Internship&exp=0-2",
-          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Data+Analyst+Internship"
-        },
-        "internships_freshers": {
-          "Internshala": "https://internshala.com/internships/data-analyst-internship-internship/",
-          "Unstop": "https://unstop.com/internships?keyword=Data+Analyst+Internship",
-          "LetsIntern": "https://www.letsintern.com/internships/data-analyst-internship-internships",
-          "Apna": "https://apna.co/jobs?q=Data+Analyst+Internship"
-        },
-        "data_analytics": {
-          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Data+Analyst+Internship",
-          "Kaggle Jobs": "https://www.kaggle.com/jobs",
-          "AIM Jobs": "https://analyticsindiamag.com/careers/",
-          "Data Elixir": "https://dataelixir.com/jobs"
-        },
-        "remote_global": {
-          "RemoteOK": "https://remoteok.com/remote-data-analyst-internship-jobs",
-          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Data+Analyst+Internship",
-          "Remotive": "https://remotive.com/remote-jobs?search=Data+Analyst+Internship",
-          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Data+Analyst+Internship",
-          "Otta": "https://app.otta.com/jobs"
-        },
-        "direct_company_portal": "https://www.google.com/search?q=Rigbuzz+careers"
-      }
-    },
-    {
-      "role_type": "data analyst intern",
-      "role_category": "data science",
-      "seniority": "intern",
-      "domain": "information_technology",
-      "min_years_experience": 0,
-      "max_years_experience": null,
-      "required_skills": [
-        "excel",
-        "sql"
-      ],
-      "nice_to_have": [
-        "python",
-        "power_bi",
-        "tableau",
-        "pandas",
-        "data_visualization",
-        "dashboards",
-        "data_cleaning"
-      ],
-      "analysis_method": "llm",
-      "analysis_model": "openai/gpt-oss-20b",
-      "analysis_cached": true,
-      "experience_source": null,
-      "title": "Data Analyst Intern (Freshers & College Students)",
-      "company": "Inspot IT",
-      "location": "India",
-      "score": 1.0,
-      "tier": 2,
-      "category": "Data Science",
-      "priority": "Primary",
-      "badge": "🥈",
-      "posted_at": "2026-12-04T04:39:48Z",
-      "posted_at_source": "relative_time",
-      "hours_ago": 117.8427,
-      "relative_time": "4 days ago",
-      "url": "https://in.linkedin.com/jobs/view/data-analyst-intern-freshers-college-students-at-inspot-it-4497109862",
-      "direct_job_url": "https://in.linkedin.com/jobs/view/data-analyst-intern-freshers-college-students-at-inspot-it-4497109862",
-      "linkedin_url": "https://in.linkedin.com/jobs/view/data-analyst-intern-freshers-college-students-at-inspot-it-4497109862",
-      "naukri_url": "https://www.naukri.com/data-analyst-intern-jobs-in-india",
-      "company_url": "https://in.linkedin.com/jobs/view/data-analyst-intern-freshers-college-students-at-inspot-it-4497109862",
-      "source_type": "LinkedIn",
-      "source_domain": "linkedin.com",
-      "company_job_verified": false,
-      "job_publisher": null,
-      "location_unverified": false,
-      "is_fresher": true,
-      "is_internship": true,
-      "matched_skills": [
-        "excel",
-        "sql"
-      ],
-      "missing_skills": [],
-      "description": "Data Analyst Intern (Freshers & College Students) Company: Inspot IT Work Mode: Remote Job Type: Internship Experience: Fresher / Entry-Level About the Role Inspot IT is looking for enthusiastic beginners interested in data analysis, data visualization, and business intelligence ...",
-      "raw_description": "Data Analyst Intern (Freshers & College Students) Company: Inspot IT Work Mode: Remote Job Type: Internship Experience: Fresher / Entry-Level About the Role Inspot IT is looking for enthusiastic beginners interested in data analysis, data visualization, and business intelligence to join as Data Analyst Interns. Key Responsibilities Learn data analysis fundamentals. Work with Excel and SQL for data handling. Perform basic data cleaning and analysis. Create reports and dashboards. Explore data visualization tools. Identify trends and insights from datasets. Complete assigned tasks and practical projects. Eligibility College students or recent graduates. Basic knowledge of Excel is preferred. Interest in data analysis and problem-solving. Basic understanding of SQL or Python is an advantage. Freshers are welcome to apply. Optional Skills: MS Excel, SQL, Python, Power BI, Tableau, Pandas. What You Will Gain Hands-on data analysis project experience. Practical knowledge of industry tools. Mentorship and industry exposure. Portfolio-building opportunities. Internship experience and career growth. No prior professional experience required.",
-      "contact_email": null,
-      "outreach_dm": null,
-      "is_post": false,
-      "post_author": null,
-      "deadline": null,
-      "end_date": null,
-      "semantic_skill_gap": {
-        "method": "template",
-        "fit_percentage": "95% Core Match",
-        "gap_percentage": "5% Skill Gap",
-        "gaps": [
-          {
-            "skill": "Causal Inference & Uplift Modeling",
-            "impact": "High Impact",
-            "category": "Experimentation",
-            "action": "Perform synthetic difference-in-differences or inverse probability weighting on a user churn dataset."
-          },
-          {
-            "skill": "A/B Testing Power Analysis & Sample Sizing",
-            "impact": "High Impact",
-            "category": "Product Analytics",
-            "action": "Simulate two-sample hypothesis testing in Python, calculating minimum detectable effect (MDE) and alpha/beta trade-offs."
-          },
-          {
-            "skill": "Advanced Feature Engineering & Imbalance",
-            "impact": "Medium Impact",
-            "category": "Modeling",
-            "action": "Implement SMOTE, Focal Loss, and Precision-Recall AUC curves for high-skew classification."
-          }
-        ],
-        "bridge_roadmap": "For Inspot IT's Data Analyst Intern (Freshers & College Students): Construct an end-to-end user behavioral experiment simulation notebook in Python & SQL with synthetic A/B test results and statistical significance testing.",
-        "interview_talk_track": "I bridge the gap between predictive modeling and business impact by designing controlled hypothesis tests and estimating counterfactual treatment effects beyond standard correlation."
-      },
-      "skill_match_rate": 1.0,
-      "multi_source_urls": {
-        "general_india": {
-          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Intern+Inspot+IT&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-          "Naukri": "https://www.naukri.com/data-analyst-intern-jobs-in-india?k=Data+Analyst+Intern+Inspot+IT",
-          "Indeed India": "https://in.indeed.com/jobs?q=Data+Analyst+Intern+Inspot+IT&l=India&fromage=1",
-          "Foundit": "https://www.foundit.in/srp/results?query=Data+Analyst+Intern+Inspot+IT&locations=India",
-          "Glassdoor": "https://www.glassdoor.co.in/Job/india-data-analyst-intern-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
-          "Shine": "https://www.shine.com/job-search/data-analyst-intern-jobs-in-india",
-          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Data+Analyst+Intern+Inspot+IT"
-        },
-        "tech_startup": {
-          "Wellfound": "https://wellfound.com/jobs?role=Data+Analyst+Intern&location=India",
-          "Instahyre": "https://www.instahyre.com/jobs-search?search=Data+Analyst+Intern+Inspot+IT",
-          "Cutshort": "https://cutshort.io/jobs?query=Data+Analyst+Intern",
-          "Hirist": "https://www.hirist.tech/search?keyword=Data+Analyst+Intern&exp=0-2",
-          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Data+Analyst+Intern"
-        },
-        "internships_freshers": {
-          "Internshala": "https://internshala.com/internships/data-analyst-intern-internship/",
-          "Unstop": "https://unstop.com/internships?keyword=Data+Analyst+Intern",
-          "LetsIntern": "https://www.letsintern.com/internships/data-analyst-intern-internships",
-          "Apna": "https://apna.co/jobs?q=Data+Analyst+Intern"
-        },
-        "data_analytics": {
-          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Data+Analyst+Intern",
-          "Kaggle Jobs": "https://www.kaggle.com/jobs",
-          "AIM Jobs": "https://analyticsindiamag.com/careers/",
-          "Data Elixir": "https://dataelixir.com/jobs"
-        },
-        "remote_global": {
-          "RemoteOK": "https://remoteok.com/remote-data-analyst-intern-jobs",
-          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Data+Analyst+Intern",
-          "Remotive": "https://remotive.com/remote-jobs?search=Data+Analyst+Intern",
-          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Data+Analyst+Intern",
-          "Otta": "https://app.otta.com/jobs"
-        },
-        "direct_company_portal": "https://www.google.com/search?q=Inspot+IT+careers"
-      }
     }
   ],
   "stats": {
-    "total_jobs_evaluated": 14,
-    "primary_matches": 9,
-    "secondary_matches": 3,
-    "adjacent_matches": 2,
-    "full_time_matches": 1,
-    "internship_matches": 13,
-    "last_sync": "2026-12-09T02:30:23Z"
+    "total_jobs_evaluated": 13,
+    "primary_matches": 8,
+    "secondary_matches": 4,
+    "adjacent_matches": 1,
+    "full_time_matches": 2,
+    "internship_matches": 11,
+    "last_sync": "2026-12-09T15:33:02Z"
   },
-  "total_jobs": 14,
-  "last_updated": "2026-12-09T02:30:23Z",
-  "last_remotive_sync": "2026-12-09T02:29Z",
-  "last_himalayas_sync": "2026-12-09T02:29Z",
+  "total_jobs": 13,
+  "last_updated": "2026-12-09T15:33:02Z",
+  "last_remotive_sync": "2026-12-09T15:31Z",
+  "last_himalayas_sync": "2026-12-09T15:31Z",
   "last_adzuna_sync": "2026-12-02T09:32Z",
   "last_jsearch_sync": "2026-12-02T09:32Z",
-  "last_linkedin_sync": "2026-12-09T02:29Z",
-  "last_unstop_sync": "2026-12-09T02:29Z"
+  "last_linkedin_sync": "2026-12-09T15:31Z",
+  "last_unstop_sync": "2026-12-09T15:31Z"
 };
