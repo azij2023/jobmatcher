@@ -31,7 +31,7 @@ if ROOT_DIR not in sys.path:
     sys.path.insert(0, ROOT_DIR)
 
 from matching.management_roles import has_excluded_title, is_entry_management_title
-from matching.experience import meets_fresher_experience_rule
+from matching.experience import meets_early_career_experience_rule, meets_fresher_experience_rule
 from matching.scoring import score_job
 from llm.analysis import JobAnalyzer
 from matching.semantic_gaps import enrich_job_semantic_gaps
@@ -42,6 +42,12 @@ HEADERS = {
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
     "Accept-Language": "en-US,en;q=0.9",
 }
+
+try:
+    with open(os.path.join(ROOT_DIR, "profile.json"), "r", encoding="utf-8") as profile_file:
+        PROFILE_JOB_FILTERS = json.load(profile_file).get("job_filters", {})
+except (OSError, ValueError):
+    PROFILE_JOB_FILTERS = {}
 
 EXCLUDE_TITLES = [
     "senior", "sr.", "lead", "principal", "manager", "director", "head of", "vp",
@@ -196,7 +202,11 @@ def _is_entry_level_listing(title: str, seniority: str, description: str = "") -
         return False
     if has_excluded_title(level_text, ("mid level", "mid-level", "senior", "lead", "principal", "director")) or ("manager" in level_text and not is_entry_management_title(title_text)):
         return False
-    if not meets_fresher_experience_rule(combined_text):
+    max_experience = int(PROFILE_JOB_FILTERS.get("max_experience_years", 2))
+    if PROFILE_JOB_FILTERS.get("pure_freshers_only", True):
+        if not meets_fresher_experience_rule(combined_text, max_years=max_experience):
+            return False
+    elif not meets_early_career_experience_rule(combined_text, max_years=max_experience):
         return False
 
     return True

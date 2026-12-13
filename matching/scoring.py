@@ -5,6 +5,7 @@ from matching.experience import (
     experience_requirement_ranges,
     has_explicit_fresher_signal,
     has_explicit_zero_experience_signal,
+    meets_early_career_experience_rule,
     meets_fresher_experience_rule,
 )
 
@@ -218,6 +219,20 @@ def score_job(job: dict, profile: dict) -> dict:
                     f"{max_allowed_exp} years with zero-year eligibility"
                 )
             }
+    elif not meets_early_career_experience_rule(
+        f"{full_text} {seniority}",
+        max_years=max_allowed_exp,
+        min_years_experience=min_exp,
+        max_years_experience=max_exp,
+    ):
+        return {
+            "rejected": True,
+            "final_score": 0.0,
+            "rejection_reason": (
+                f"Requires an early-career signal or a stated experience range within "
+                f"{max_allowed_exp} years"
+            )
+        }
 
     # 2. Enforce the configured experience cap.
     if min_exp is not None and min_exp > max_allowed_exp:

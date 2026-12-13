@@ -417,6 +417,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const FRESHER_SIGNAL = /\b(?:freshers?|fresh\s+graduates?|intern(?:ship)?|trainee|apprentice(?:ship)?|campus|new\s+grad(?:uate)?s?|graduate\s+trainee|entry[- _]level|early[- _]career)\b|\b(?:no|zero)\s+(?:prior\s+)?experience\b|\bzero\s+years?\b|\b0\s*(?:(?:-|–|to)\s*\d+\s*)?(?:years?|yrs?)\b/i;
   const ZERO_EXPERIENCE_SIGNAL = /\b(?:no|zero)\s+(?:prior\s+)?experience\b|\bzero\s+years?\b|\b0\s*(?:years?|yrs?)\b/i;
+  const EARLY_CAREER_SIGNAL = /\b(?:junior|jr\.?|associate|entry[- _]level|early[- _]career|graduate|new\s+grad(?:uate)?s?|freshers?|intern(?:ship)?|trainee|apprentice(?:ship)?|campus)\b/i;
 
   function getExperienceRequirementRanges(text) {
     const pattern = /\b(\d{1,2})\s*(?:\+|plus)?(?:\s*(?:-|–|to)\s*(\d{1,2}))?\s*(?:years?|yrs?)\b\s*(?:(?:of\s+)?|['’]\s*)(?:(?:relevant|work|professional)\s+)?(?:experience|exp)\b/gi;
@@ -443,6 +444,19 @@ document.addEventListener("DOMContentLoaded", () => {
     return true;
   }
 
+  function meetsEarlyCareerExperienceRule(text, minExperience = null, maxExperience = null) {
+    const normalizedText = String(text || '');
+    const maxAllowed = Number(profile.job_filters?.max_experience_years ?? 2);
+    const minExp = minExperience == null ? null : Number(minExperience);
+    const maxExp = maxExperience == null ? null : Number(maxExperience);
+    const ranges = getExperienceRequirementRanges(normalizedText);
+    if (minExp != null && (!Number.isFinite(minExp) || minExp > maxAllowed)) return false;
+    if (maxExp != null && (!Number.isFinite(maxExp) || maxExp > maxAllowed)) return false;
+    if (ranges.some(([lower, upper]) => lower > maxAllowed || upper > maxAllowed)) return false;
+    return ranges.length > 0 || minExp != null || maxExp != null ||
+      EARLY_CAREER_SIGNAL.test(normalizedText) || FRESHER_SIGNAL.test(normalizedText);
+  }
+
   const isZeroExpJob = j => {
     if (!j) return false;
     const title = (j.title || '').toLowerCase();
@@ -464,8 +478,22 @@ document.addEventListener("DOMContentLoaded", () => {
     );
   };
 
+  const isEarlyCareerEligibleJob = j => {
+    if (!j) return false;
+    const title = (j.title || '').toLowerCase();
+    const text = `${title} ${j.seniority || ''} ${j.description || ''} ${j.raw_description || ''}`;
+    if (/\b(?:senior|sr\b|sr\.|staff|principal|lead|head of|director|vp|manager|architect)\b/i.test(title)) {
+      if (!(isEntryManagementTitle(title) || /\b(?:intern|trainee)\b/i.test(title))) return false;
+    }
+    if (/\b(?:ii|iii|iv|v|2|3|4)\b/i.test(title) &&
+        /(?:scientist|engineer|analyst|specialist|researcher|consultant|developer)/i.test(title)) return false;
+    return meetsEarlyCareerExperienceRule(text, j.min_years_experience, j.max_years_experience);
+  };
+
   const filterEligibleJobs = jobList =>
-    profile.job_filters?.pure_freshers_only ? jobList.filter(isZeroExpJob) : jobList;
+    profile.job_filters?.pure_freshers_only
+      ? jobList.filter(isZeroExpJob)
+      : jobList.filter(isEarlyCareerEligibleJob);
 
   jobs = filterEligibleJobs(jobs);
 
@@ -1297,7 +1325,7 @@ document.addEventListener("DOMContentLoaded", () => {
       if (isZeroExpJob(job)) {
         fresherPill = `<span class="fresher-badge" title="Explicit zero-year fresher eligibility; up to 2 years allowed when the minimum is 0">🎓 Fresher • 0–2 Yrs</span>`;
       } else {
-        fresherPill = `<span class="fresher-badge badge-early-career" title="Requires a fresher signal and explicit zero-year eligibility">🌱 Fresher • 0–2 Yrs</span>`;
+        fresherPill = `<span class="fresher-badge badge-early-career" title="Early-career role within your configured experience limit">🌱 Early Career • up to ${Number(profile.job_filters?.max_experience_years ?? 2)} Yrs</span>`;
       }
       const internPill = isInternshipJob(job)
         ? `<span class="intern-badge" title="Internship / Traineeship position">🎓 Internship</span>`
@@ -2362,16 +2390,15 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     }
 
-    // 2. Require an explicit fresher signal and a zero-year minimum.
-    if (!FRESHER_SIGNAL.test(`${title} ${seniority}`) ||
-        minExp !== 0 ||
-        maxExp == null ||
-        !Number.isFinite(maxExp) ||
-        maxExp < minExp ||
-        maxExp > Number(profile.job_filters?.max_experience_years ?? 2)) {
+    const experienceEligible = profile.job_filters?.pure_freshers_only
+      ? meetsFresherExperienceRule(`${title} ${seniority}`, minExp, maxExp)
+      : meetsEarlyCareerExperienceRule(`${title} ${seniority}`, minExp, maxExp);
+    if (!experienceEligible) {
       return {
         rejected: true,
-        reason: "Requires an explicit fresher signal, a 0-year minimum, and a maximum of 2 years",
+        reason: profile.job_filters?.pure_freshers_only
+          ? "Requires an explicit fresher signal, a 0-year minimum, and a maximum of 2 years"
+          : "Requires an early-career signal or experience within your configured limit",
         score: 0
       };
     }
@@ -3244,12 +3271,14 @@ Best regards,
 
       const job = parseLinkedInPostClient(rawText, author, postUrl);
       lastParsedPostJob = job;
-      const eligibleFresherPost = isZeroExpJob(job);
+      const eligibleFresherPost = profile.job_filters?.pure_freshers_only
+        ? isZeroExpJob(job)
+        : isEarlyCareerEligibleJob(job);
       if (linkedinSaveJobBtn) {
         linkedinSaveJobBtn.disabled = !eligibleFresherPost;
         linkedinSaveJobBtn.title = eligibleFresherPost
-          ? "Save this eligible zero-to-two-year fresher role"
-          : "This post does not explicitly meet the fresher and zero-year requirements";
+          ? "Save this role; it meets your current early-career experience rules"
+          : "This post does not meet your configured experience limit or early-career criteria";
       }
 
       // Populate Evaluation Card
@@ -3278,11 +3307,9 @@ Best regards,
       if (evalScoreVal) evalScoreVal.textContent = `${Math.round(job.score * 100)}%`;
 
       if (evalFresherStatus) {
-        if (eligibleFresherPost) {
-          evalFresherStatus.innerHTML = `<span style="color:#10b981">✓ Fresher eligible: 0-year minimum, up to 2 years</span>`;
-        } else {
-          evalFresherStatus.innerHTML = `<span style="color:#f43f5e">✕ Not eligible: explicit fresher and zero-year eligibility required (0–2 years maximum)</span>`;
-        }
+        evalFresherStatus.innerHTML = eligibleFresherPost
+          ? `<span style="color:#10b981">✓ Eligible under your current early-career experience rules</span>`
+          : `<span style="color:#f43f5e">✕ Not eligible under your current early-career experience rules</span>`;
       }
 
       if (evalCategory) evalCategory.textContent = job.category;
@@ -3363,8 +3390,11 @@ Best regards,
         showToast("⚠️ Please parse a post first!");
         return;
       }
-      if (!isZeroExpJob(lastParsedPostJob)) {
-        showToast("⚠️ This post must explicitly indicate fresher eligibility and allow 0 years of experience (up to 2 years maximum).");
+      const eligiblePost = profile.job_filters?.pure_freshers_only
+        ? isZeroExpJob(lastParsedPostJob)
+        : isEarlyCareerEligibleJob(lastParsedPostJob);
+      if (!eligiblePost) {
+        showToast("⚠️ This post does not meet your configured early-career experience rules.");
         return;
       }
 

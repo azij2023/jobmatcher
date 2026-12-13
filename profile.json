@@ -2,7 +2,7 @@
   "target_level": "early_career",
   "job_filters": {
     "target_level": "early_career",
-    "pure_freshers_only": true,
+    "pure_freshers_only": false,
     "max_experience_years": 2,
     "strict_zero_experience": false,
     "reject_if_requires_any_experience": false,
