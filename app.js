@@ -165,6 +165,31 @@ document.addEventListener("DOMContentLoaded", () => {
     return normalizeJobUrl(stableUrl);
   }
 
+  function normalizeJobIdentityText(value) {
+    return String(value || '').normalize('NFKC').toLowerCase()
+      .replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, ' ').trim().replace(/\s+/g, ' ');
+  }
+
+  function getJobMatchKeys(job) {
+    if (!job) return [];
+    const keys = new Set();
+    for (const value of [job.direct_job_url, job.url, job.linkedin_url, job.company_url]) {
+      if (typeof value === 'string' && value.trim()) keys.add(normalizeJobUrl(value));
+    }
+    const title = normalizeJobIdentityText(job.title);
+    const company = normalizeJobIdentityText(job.company);
+    if (title && company) {
+      const location = normalizeJobIdentityText(job.location);
+      keys.add(`job:${company}|${title}|${location}`);
+    }
+    return [...keys];
+  }
+
+  function hasSameJobIdentity(job, savedJobs) {
+    const keys = new Set(getJobMatchKeys(job));
+    return savedJobs.some(saved => getJobMatchKeys(saved).some(key => keys.has(key)));
+  }
+
   function readAppliedJobs() {
     try {
       const stored = JSON.parse(localStorage.getItem(APPLIED_STORAGE_KEY) || '[]');
@@ -181,8 +206,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function isJobApplied(job) {
-    const key = getAppliedJobKey(job);
-    return appliedJobs.some(applied => getAppliedJobKey(applied) === key);
+    return hasSameJobIdentity(job, appliedJobs);
   }
 
   function getAvailableSavedJobIds() {
@@ -235,8 +259,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function isJobRejected(job) {
-    const key = getAppliedJobKey(job);
-    return rejectedJobs.some(rejected => getAppliedJobKey(rejected) === key);
+    return hasSameJobIdentity(job, rejectedJobs);
   }
 
   function storeRejectedJobs(next) {
@@ -283,7 +306,7 @@ document.addEventListener("DOMContentLoaded", () => {
       for (const job of records) {
         if (!job || typeof job.title !== 'string' || typeof job.company !== 'string' || typeof job.url !== 'string' || !job.url.trim()) continue;
         const key = getAppliedJobKey(job);
-        blocked.add(key);
+        getJobMatchKeys(job).forEach(matchKey => blocked.add(matchKey));
         const flaggedAt = Date.parse(job.flagged_at);
         const validTime = Number.isFinite(flaggedAt) && flaggedAt <= now ? flaggedAt : now;
         if (now - validTime < SPAM_RETENTION_MS) {
@@ -303,7 +326,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function isJobSpam(job) {
-    return blockedSpamJobKeys.has(getAppliedJobKey(job));
+    return getJobMatchKeys(job).some(key => blockedSpamJobKeys.has(key));
   }
 
   function storeSpamJobs(next, blocked = blockedSpamJobKeys) {
@@ -321,18 +344,20 @@ document.addEventListener("DOMContentLoaded", () => {
 
   function markJobSpam(job) {
     if (!job || isJobSpam(job) || isJobApplied(job) || isJobRejected(job)) return false;
-    const key = getAppliedJobKey(job);
+    const matchKeys = getJobMatchKeys(job);
     return storeSpamJobs([{ title: job.title, company: job.company,
       location: job.location, url: job.url || job.direct_job_url,
       direct_job_url: job.direct_job_url, description: job.description || '',
-      flagged_at: new Date().toISOString() }, ...spamJobs], new Set([...blockedSpamJobKeys, key]));
+      flagged_at: new Date().toISOString() }, ...spamJobs], new Set([...blockedSpamJobKeys, ...matchKeys]));
   }
 
   function restoreSpamJob(key) {
+    const restoredJob = spamJobs.find(job => getAppliedJobKey(job) === key);
+    const restoredKeys = new Set(restoredJob ? getJobMatchKeys(restoredJob) : [key]);
     const next = spamJobs.filter(job => getAppliedJobKey(job) !== key);
     if (next.length === spamJobs.length) return false;
     const blocked = new Set(blockedSpamJobKeys);
-    blocked.delete(key);
+    restoredKeys.forEach(matchKey => blocked.delete(matchKey));
     return storeSpamJobs(next, blocked);
   }
 
