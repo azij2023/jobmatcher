@@ -197,8 +197,8 @@ def run_hourly_sync():
         except Exception:
             return True
 
-    # Query LinkedIn on every pipeline run; its public endpoint may still return HTTP 429.
-    include_linkedin = True
+    # Keep requests to LinkedIn's public guest endpoint infrequent to reduce HTTP 429s.
+    include_linkedin = source_is_due(data.get("last_linkedin_sync"), "last_linkedin_sync", cooldown_hours=6)
     include_remotive = source_is_due(data.get("last_remotive_sync"), "last_remotive_sync", cooldown_hours=1)
     include_himalayas = source_is_due(data.get("last_himalayas_sync"), "last_himalayas_sync", cooldown_hours=1)
     include_adzuna = bool(os.getenv("ADZUNA_APP_ID") and os.getenv("ADZUNA_APP_KEY")) and source_is_due(data.get("last_adzuna_sync"), "last_adzuna_sync", cooldown_hours=float(os.getenv("ADZUNA_COOLDOWN_HOURS", "6")))
