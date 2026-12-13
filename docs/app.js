@@ -431,7 +431,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const normalizedText = String(text || '');
     const minExp = minExperience == null ? null : Number(minExperience);
     const maxExp = maxExperience == null ? null : Number(maxExperience);
-    const maxAllowed = Number(profile.job_filters?.max_experience_years ?? 2);
+    const maxAllowed = Number(profile.job_filters?.max_experience_years ?? 4);
     const ranges = getExperienceRequirementRanges(normalizedText);
     const hasZeroSignal = ZERO_EXPERIENCE_SIGNAL.test(normalizedText) ||
       ranges.some(([lower]) => lower === 0);
@@ -446,7 +446,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   function meetsEarlyCareerExperienceRule(text, minExperience = null, maxExperience = null) {
     const normalizedText = String(text || '');
-    const maxAllowed = Number(profile.job_filters?.max_experience_years ?? 2);
+    const maxAllowed = Number(profile.job_filters?.max_experience_years ?? 4);
     const minExp = minExperience == null ? null : Number(minExperience);
     const maxExp = maxExperience == null ? null : Number(maxExperience);
     const ranges = getExperienceRequirementRanges(normalizedText);
@@ -1323,9 +1323,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
       let fresherPill = '';
       if (isZeroExpJob(job)) {
-        fresherPill = `<span class="fresher-badge" title="Explicit zero-year fresher eligibility; up to 2 years allowed when the minimum is 0">🎓 Fresher • 0–2 Yrs</span>`;
+        fresherPill = `<span class="fresher-badge" title="Explicit zero-year fresher eligibility; up to 4 years allowed when the minimum is 0">🎓 Fresher • 0–4 Yrs</span>`;
       } else {
-        fresherPill = `<span class="fresher-badge badge-early-career" title="Early-career role within your configured experience limit">🌱 Early Career • up to ${Number(profile.job_filters?.max_experience_years ?? 2)} Yrs</span>`;
+        fresherPill = `<span class="fresher-badge badge-early-career" title="Early-career role within your configured experience limit">🌱 Early Career • up to ${Number(profile.job_filters?.max_experience_years ?? 4)} Yrs</span>`;
       }
       const internPill = isInternshipJob(job)
         ? `<span class="intern-badge" title="Internship / Traineeship position">🎓 Internship</span>`
@@ -2397,7 +2397,7 @@ document.addEventListener("DOMContentLoaded", () => {
       return {
         rejected: true,
         reason: profile.job_filters?.pure_freshers_only
-          ? "Requires an explicit fresher signal, a 0-year minimum, and a maximum of 2 years"
+          ? "Requires an explicit fresher signal, a 0-year minimum, and a maximum of 4 years"
           : "Requires an early-career signal or experience within your configured limit",
         score: 0
       };
@@ -2558,7 +2558,7 @@ document.addEventListener("DOMContentLoaded", () => {
       scoreNum.textContent = `${Math.round(res.score * 100)}%`;
       roleWeight.textContent = `${Math.round(res.tierWeight * 100)}%`;
       skillRate.textContent = `${res.skillRate}%`;
-      senStatus.textContent = "Passed (0–2 Yrs; 0 required)";
+      senStatus.textContent = "Passed (0–4 Yrs; 0 required)";
 
       const matchedHtml = res.matchedSkills.map(s => `<span class="skill-tag matched">✓ ${s}</span>`).join(" ") || "None listed";
       const missingHtml = res.missingSkills.map(s => `<span class="skill-tag missing">✗ ${s}</span>`).join(" ") || "None";
@@ -2653,7 +2653,7 @@ document.addEventListener("DOMContentLoaded", () => {
       skills: "python, pytorch, deep_learning, machine_learning, statistics"
     },
     {
-      title: "Data Scientist Fresher (0–2 Yrs)",
+      title: "Data Scientist Fresher (0–4 Yrs)",
       category: "Data Science",
       seniority: "fresher",
       exp: 0,

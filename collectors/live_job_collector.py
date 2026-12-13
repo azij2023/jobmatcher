@@ -202,7 +202,7 @@ def _is_entry_level_listing(title: str, seniority: str, description: str = "") -
         return False
     if has_excluded_title(level_text, ("mid level", "mid-level", "senior", "lead", "principal", "director")) or ("manager" in level_text and not is_entry_management_title(title_text)):
         return False
-    max_experience = int(PROFILE_JOB_FILTERS.get("max_experience_years", 2))
+    max_experience = int(PROFILE_JOB_FILTERS.get("max_experience_years", 4))
     if PROFILE_JOB_FILTERS.get("pure_freshers_only", True):
         if not meets_fresher_experience_rule(combined_text, max_years=max_experience):
             return False

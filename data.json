@@ -4,7 +4,7 @@
     "job_filters": {
       "target_level": "early_career",
       "pure_freshers_only": false,
-      "max_experience_years": 2,
+      "max_experience_years": 4,
       "strict_zero_experience": false,
       "reject_if_requires_any_experience": false,
       "minimum_match_score": 0.5,

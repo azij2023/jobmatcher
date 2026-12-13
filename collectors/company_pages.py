@@ -2,7 +2,7 @@
 Indian Companies Direct Career Sites & Official ATS Collector
 TargetMatch AI - Direct Requisition Engine
 
-Fetches employer requisitions with fresher signals and requirements up to two years from public
+Fetches employer requisitions with fresher signals and requirements up to four years from public
 Greenhouse, Lever, Ashby and SmartRecruiters feeds. Unavailable boards return
 no results. Dates, descriptions and application URLs come from employer records.
 """
