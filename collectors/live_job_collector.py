@@ -255,11 +255,9 @@ def fetch_live_linkedin_jobs(max_queries: int = 3) -> list:
     except ImportError:
         return []
 
-    priority_queries = ["data analyst intern India"] if max_queries > 0 else []
+    priority_queries = ["data analyst India", "data scientist India"][:max(0, max_queries)]
     rotating_limit = max(0, max_queries - len(priority_queries))
     available_queries = [
-        "data analyst India",
-        "data scientist India",
         "analytics India",
         "associate AI product manager",
         "data product management intern",

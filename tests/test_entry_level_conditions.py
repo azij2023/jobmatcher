@@ -254,7 +254,7 @@ class EntryLevelConditionsTests(unittest.TestCase):
             requests.append(request.full_url)
             return nullcontext(io.BytesIO(b''))
 
-        selected = ['machine learning intern', 'financial analyst India']
+        selected = ['machine learning intern']
         with patch('collectors.live_job_collector.select_queries_for_window', return_value=selected) as rotate:
             with patch('collectors.live_job_collector.urllib.request.urlopen', side_effect=open_page):
                 with patch('collectors.live_job_collector.time.sleep'):
@@ -264,10 +264,10 @@ class EntryLevelConditionsTests(unittest.TestCase):
 
         self.assertEqual(len(requests), 3)
         self.assertGreater(len(rotate.call_args.args[0]), 3)
-        self.assertEqual(rotate.call_args.args[1:], (2, 1))
+        self.assertEqual(rotate.call_args.args[1:], (1, 1))
         self.assertEqual(
             [parse_qs(urlsplit(url).query)['keywords'][0] for url in requests],
-            ['data analyst intern India', *selected],
+            ['data analyst India', 'data scientist India', selected[0]],
         )
         self.assertTrue(all('f_TPR=r432000' in url for url in requests))
 
@@ -283,7 +283,8 @@ class EntryLevelConditionsTests(unittest.TestCase):
                 self.assertEqual(fetch_live_linkedin_jobs(max_queries=1), [])
 
         self.assertEqual(len(requests), 1)
-        self.assertIn('keywords=data+analyst+intern+India', requests[0])
+        self.assertIn('keywords=data+analyst+India', requests[0])
+        self.assertNotIn('intern', requests[0])
 
     def test_linkedin_keeps_verified_jobs_through_five_days_only(self):
         now = datetime.datetime.now(datetime.timezone.utc)
