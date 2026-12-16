@@ -24,6 +24,13 @@ PROFILE = json.loads((Path(__file__).resolve().parents[1] / "profile.json").read
 
 
 class EntryLevelConditionsTests(unittest.TestCase):
+    def setUp(self):
+        self.linkedin_scraper_env = patch.dict(
+            os.environ, {"ENABLE_LINKEDIN_GUEST_SCRAPER": "true"}
+        )
+        self.linkedin_scraper_env.start()
+        self.addCleanup(self.linkedin_scraper_env.stop)
+
     def test_api_queries_rotate_without_exceeding_batch_limit(self):
         queries = ("data analyst", "data scientist", "ml engineer", "product analyst")
         first = datetime.datetime(2026, 12, 2, 0, tzinfo=datetime.timezone.utc)

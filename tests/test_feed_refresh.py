@@ -1,5 +1,6 @@
 import datetime
 import json
+import os
 import tempfile
 import unittest
 from pathlib import Path
@@ -15,6 +16,13 @@ from processing.feed_freshness import dated_jobs
 
 
 class FeedFreshnessTests(unittest.TestCase):
+    def setUp(self):
+        self.linkedin_scraper_env = patch.dict(
+            os.environ, {"ENABLE_LINKEDIN_GUEST_SCRAPER": "true"}
+        )
+        self.linkedin_scraper_env.start()
+        self.addCleanup(self.linkedin_scraper_env.stop)
+
     def test_source_dates_override_cached_age_and_sort_newest_first(self):
         now = datetime.datetime(2026, 11, 3, 12, tzinfo=datetime.timezone.utc)
         jobs = [
@@ -53,6 +61,32 @@ class FeedFreshnessTests(unittest.TestCase):
             self.assertEqual(fetch_live_linkedin_jobs(max_queries=3), [])
 
         self.assertEqual(request.call_count, 1)
+
+    def test_linkedin_guest_scraping_is_disabled_without_opt_in(self):
+        with patch.dict(os.environ, {}, clear=True):
+            with patch(
+                "collectors.live_job_collector.urllib.request.urlopen"
+            ) as request:
+                self.assertEqual(fetch_live_linkedin_jobs(), [])
+
+        request.assert_not_called()
+
+    def test_pipeline_skips_linkedin_without_opt_in(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root / "docs").mkdir()
+            (root / "data.json").write_text(json.dumps({"jobs": []}), encoding="utf-8")
+            (root / "profile.json").write_text("{}", encoding="utf-8")
+            with patch.dict(os.environ, {}, clear=True):
+                with patch.object(hourly_pipeline, "ROOT_DIR", folder), \
+                     patch.object(
+                         hourly_pipeline,
+                         "collect_and_score_all_live_jobs",
+                         return_value=[],
+                     ) as collect:
+                    hourly_pipeline.run_hourly_sync()
+
+        self.assertFalse(collect.call_args.kwargs["include_linkedin"])
 
     def test_pipeline_respects_linkedin_hourly_cooldown(self):
         last_sync = datetime.datetime.now(datetime.timezone.utc).isoformat()

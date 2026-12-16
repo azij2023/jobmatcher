@@ -60,6 +60,7 @@ jobs:
           ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
           ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
           RAPIDAPI_KEY: ${{ secrets.RAPIDAPI_KEY }}
+          ENABLE_LINKEDIN_GUEST_SCRAPER: ${{ vars.ENABLE_LINKEDIN_GUEST_SCRAPER }}
         run: |
           python hourly_pipeline.py
 

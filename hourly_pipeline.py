@@ -16,7 +16,10 @@ import tempfile
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 ROOT_DIR = SCRIPT_DIR
 
-from collectors.live_job_collector import collect_and_score_all_live_jobs
+from collectors.live_job_collector import (
+    collect_and_score_all_live_jobs,
+    linkedin_guest_scraping_enabled,
+)
 from matching.semantic_gaps import enrich_job_semantic_gaps
 
 def parse_any_datetime(dt_str):
@@ -197,8 +200,9 @@ def run_hourly_sync():
         except Exception:
             return True
 
-    # Keep requests to LinkedIn's public guest endpoint infrequent to reduce HTTP 429s.
-    include_linkedin = source_is_due(data.get("last_linkedin_sync"), "last_linkedin_sync", cooldown_hours=6)
+    include_linkedin = linkedin_guest_scraping_enabled() and source_is_due(
+        data.get("last_linkedin_sync"), "last_linkedin_sync", cooldown_hours=6
+    )
     include_remotive = source_is_due(data.get("last_remotive_sync"), "last_remotive_sync", cooldown_hours=1)
     include_himalayas = source_is_due(data.get("last_himalayas_sync"), "last_himalayas_sync", cooldown_hours=1)
     include_adzuna = bool(os.getenv("ADZUNA_APP_ID") and os.getenv("ADZUNA_APP_KEY")) and source_is_due(data.get("last_adzuna_sync"), "last_adzuna_sync", cooldown_hours=float(os.getenv("ADZUNA_COOLDOWN_HOURS", "6")))

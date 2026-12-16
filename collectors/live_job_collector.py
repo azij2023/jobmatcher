@@ -245,11 +245,21 @@ def get_remote_location_label(location: str) -> str:
         return "Remote (APAC)"
     return "Remote (Worldwide)"
 
+
+def linkedin_guest_scraping_enabled() -> bool:
+    return os.getenv("ENABLE_LINKEDIN_GUEST_SCRAPER", "").strip().lower() in {
+        "1", "true", "yes",
+    }
+
+
 def fetch_live_linkedin_jobs(max_queries: int = 3) -> list:
     """
-    Fetches live verified early-career job postings from LinkedIn's public guest endpoint.
-    Filters: India location, past five days, and the configured experience cap.
+    Fetch verified early-career LinkedIn jobs only when guest scraping is explicitly enabled.
     """
+    if not linkedin_guest_scraping_enabled():
+        print("[LiveCollector] LinkedIn guest scraping disabled; no request made.")
+        return []
+
     try:
         from bs4 import BeautifulSoup
     except ImportError:
