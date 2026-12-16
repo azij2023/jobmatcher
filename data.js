@@ -678,6 +678,145 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
   },
   "jobs": [
     {
+      "role_type": "data automation intern",
+      "role_category": "data engineering adjacent",
+      "seniority": "intern",
+      "domain": "financial services",
+      "min_years_experience": 0,
+      "max_years_experience": null,
+      "required_skills": [
+        "python",
+        "sql",
+        "excel",
+        "data_cleaning",
+        "data_processing",
+        "data_validation",
+        "workflow_automation",
+        "process_improvement"
+      ],
+      "nice_to_have": [
+        "apis",
+        "json",
+        "automation_tools",
+        "pandas",
+        "numpy"
+      ],
+      "analysis_method": "llm",
+      "analysis_model": "openai/gpt-oss-20b",
+      "analysis_cached": false,
+      "experience_source": null,
+      "title": "Data Automation Internship",
+      "company": "Springer Capital",
+      "location": "Remote (verify location eligibility)",
+      "score": 0.667,
+      "tier": 9,
+      "category": "Data Engineering Adjacent",
+      "priority": "Optional",
+      "badge": "9",
+      "posted_at": "2026-12-16T12:03:12Z",
+      "posted_at_source": "approved_date",
+      "hours_ago": 1.4472,
+      "relative_time": "1 hours ago",
+      "url": "https://unstop.com/internships/data-automation-internship-springer-capital-1868079",
+      "direct_job_url": "https://unstop.com/internships/data-automation-internship-springer-capital-1868079",
+      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Automation+Internship+Springer+Capital&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+      "naukri_url": "https://www.naukri.com/data-automation-internship-jobs-in-india",
+      "company_url": "https://unstop.com/internships/data-automation-internship-springer-capital-1868079",
+      "source_type": "Unstop",
+      "source_domain": "unstop.com",
+      "company_job_verified": false,
+      "job_publisher": null,
+      "location_unverified": true,
+      "is_fresher": true,
+      "is_internship": true,
+      "matched_skills": [
+        "python",
+        "sql",
+        "excel"
+      ],
+      "missing_skills": [
+        "data_cleaning",
+        "data_processing",
+        "data_validation",
+        "workflow_automation",
+        "process_improvement"
+      ],
+      "description": "Data Automation Internship at Springer Capital. About the Role Are you interested in using technology to eliminate repetitive tasks, streamline data processes, and improve operational efficiency? We're looking for curious, analytical, and motivated Data Automation Interns to join...",
+      "raw_description": "Data Automation Internship at Springer Capital. About the Role Are you interested in using technology to eliminate repetitive tasks, streamline data processes, and improve operational efficiency? We're looking for curious, analytical, and motivated Data Automation Interns to join our remote team for a three-month internship. This opportunity offers practical experience in data processing, workflow automation, and scripting. You'll have the opportunity to work with Python, SQL, APIs, and other data tools while contributing to projects that improve the accuracy, efficiency, and reliability of recurring data operations. Whether you're a final-year student or a graduate looking to build a career in data automation, data engineering, or process improvement, this internship provides an opportunity to develop valuable technical skills through practical projects. Responsibilities Assist in automating recurring data collection, cleaning, processing, and reporting tasks. Develop and maintain basic automation scripts using Python. Work with structured datasets, spreadsheets, and databases to organise and process information. Use SQL to retrieve, filter, and manipulate data from databases. Assist in integrating data from different sources using APIs and other available tools. Identify repetitive manual processes and recommend opportunities for automation. Perform data validation and quality checks to ensure accuracy and consistency. Support the development of automated reports and dashboards. Document automation workflows, scripts, and technical processes. Collaborate with team members to improve existing data workflows. Requirements Educational Qualification: Bachelor's degree or equivalent qualification in Computer Science, Data Engineering, Information Technology, Software Engineering, Statistics, Mathematics, or a related field. Applicants must either have graduated or be in their final year of study. Fresh graduates and previously graduated candidates are welcome to apply. Basic knowledge of Python programming and scripting. Understanding of SQL and database fundamentals. Familiarity with Microsoft Excel or Google Sheets. Basic understanding of data cleaning, data processing, and data validation. Interest in workflow automation and process improvement. Familiarity with APIs, JSON, or automation tools is an advantage. Knowledge of Python libraries such as Pandas and NumPy is a plus. Strong analytical and problem-solving skills. Good attention to detail and organisational abilities. Ability to work independently in a remote environment. Good communication skills and willingness to learn. What You'll Gain Hands-on experience in data processing and workflow automation. Practical exposure to Python, SQL, APIs, and spreadsheet-based automation. Experience identifying and improving repetitive business processes. Mentorship and guidance from experienced professionals. Opportunities to strengthen your technical and problem-solving skills. Practical projects to help build and strengthen your technical portfolio. Completion Certificate upon successful completion of the internship. Letter of Recommendation based on performance. Internship Details Duration: 3 months Location: Remote (Work from Home) Stipend: Unpaid Perks: Completion Certificate and Letter of Recommendation",
+      "contact_email": null,
+      "outreach_dm": null,
+      "is_post": false,
+      "post_author": null,
+      "deadline": "2026-12-30T16:36:58+05:30",
+      "end_date": "2026-12-30T16:36:58+05:30",
+      "semantic_skill_gap": {
+        "method": "template",
+        "fit_percentage": "70% Core Match",
+        "gap_percentage": "30% Skill Gap",
+        "gaps": [
+          {
+            "skill": "dbt Transformations & Data Modeling",
+            "impact": "High Impact",
+            "category": "Analytics Engineering",
+            "action": "Design a Kimball star-schema dimensional model with dbt staging, intermediate, and mart SQL models."
+          },
+          {
+            "skill": "Workflow Orchestration (Airflow / Prefect)",
+            "impact": "High Impact",
+            "category": "Data Pipelines",
+            "action": "Write an Airflow DAG that orchestrates data extraction, transformation, and automated schema tests."
+          },
+          {
+            "skill": "Automated Data Quality & Schema Testing",
+            "impact": "Medium Impact",
+            "category": "Data Reliability",
+            "action": "Implement dbt-expectations or Great Expectations tests verifying uniqueness, nullability, and referential integrity."
+          }
+        ],
+        "bridge_roadmap": "For Springer Capital's Data Automation Internship: Build a modular dbt-core repository transforming raw event streams into dimensional star schema marts with automated data quality schema tests.",
+        "interview_talk_track": "I treat data as a software product, writing tested, version-controlled SQL models in dbt with dimensional star schemas that serve reliable reporting."
+      },
+      "skill_match_rate": 0.38,
+      "multi_source_urls": {
+        "general_india": {
+          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Data+Automation+Internship+Springer+Capital&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+          "Naukri": "https://www.naukri.com/data-automation-internship-jobs-in-india?k=Data+Automation+Internship+Springer+Capital",
+          "Indeed India": "https://in.indeed.com/jobs?q=Data+Automation+Internship+Springer+Capital&l=India&fromage=1",
+          "Foundit": "https://www.foundit.in/srp/results?query=Data+Automation+Internship+Springer+Capital&locations=India",
+          "Glassdoor": "https://www.glassdoor.co.in/Job/india-data-automation-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
+          "Shine": "https://www.shine.com/job-search/data-automation-internship-jobs-in-india",
+          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Data+Automation+Internship+Springer+Capital"
+        },
+        "tech_startup": {
+          "Wellfound": "https://wellfound.com/jobs?role=Data+Automation+Internship&location=India",
+          "Instahyre": "https://www.instahyre.com/jobs-search?search=Data+Automation+Internship+Springer+Capital",
+          "Cutshort": "https://cutshort.io/jobs?query=Data+Automation+Internship",
+          "Hirist": "https://www.hirist.tech/search?keyword=Data+Automation+Internship&exp=0-2",
+          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Data+Automation+Internship"
+        },
+        "internships_freshers": {
+          "Internshala": "https://internshala.com/internships/data-automation-internship-internship/",
+          "Unstop": "https://unstop.com/internships?keyword=Data+Automation+Internship",
+          "LetsIntern": "https://www.letsintern.com/internships/data-automation-internship-internships",
+          "Apna": "https://apna.co/jobs?q=Data+Automation+Internship"
+        },
+        "data_analytics": {
+          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Data+Automation+Internship",
+          "Kaggle Jobs": "https://www.kaggle.com/jobs",
+          "AIM Jobs": "https://analyticsindiamag.com/careers/",
+          "Data Elixir": "https://dataelixir.com/jobs"
+        },
+        "remote_global": {
+          "RemoteOK": "https://remoteok.com/remote-data-automation-internship-jobs",
+          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Data+Automation+Internship",
+          "Remotive": "https://remotive.com/remote-jobs?search=Data+Automation+Internship",
+          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Data+Automation+Internship",
+          "Otta": "https://app.otta.com/jobs"
+        },
+        "direct_company_portal": "https://www.google.com/search?q=Springer+Capital+careers"
+      }
+    },
+    {
       "role_type": "business strategy & operations intern",
       "role_category": "strategy / programs",
       "seniority": "intern",
@@ -699,7 +838,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       ],
       "domain": "agriculture",
       "analysis_method": "llm",
-      "analysis_cached": false,
+      "analysis_cached": true,
       "experience_source": "publisher",
       "title": "Business Strategy & Operations Internship",
       "company": "Doodhvale Farms",
@@ -711,8 +850,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "6",
       "posted_at": "2026-12-15T13:46:34Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 12.9127,
-      "relative_time": "12 hours ago",
+      "hours_ago": 23.7244,
+      "relative_time": "23 hours ago",
       "url": "https://unstop.com/internships/business-strategy-operations-internship-doodhvale-farms-1865745",
       "direct_job_url": "https://unstop.com/internships/business-strategy-operations-internship-doodhvale-farms-1865745",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Business+Strategy+%26+Operations+Internship+Doodhvale+Farms&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -747,8 +886,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "end_date": "2026-12-29T00:00:00+05:30",
       "semantic_skill_gap": {
         "method": "template",
-        "fit_percentage": "95% Core Match",
-        "gap_percentage": "5% Skill Gap",
+        "fit_percentage": "70% Core Match",
+        "gap_percentage": "30% Skill Gap",
         "gaps": [
           {
             "skill": "3-Statement Financial & Unit Economics Modeling",
@@ -842,7 +981,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-14T17:19:53Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 33.3574,
+      "hours_ago": 44.1691,
       "relative_time": "1 days ago",
       "url": "https://unstop.com/internships/data-science-internship-zenotalent-1863488",
       "direct_job_url": "https://unstop.com/internships/data-science-internship-zenotalent-1863488",
@@ -964,8 +1103,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "8",
       "posted_at": "2026-12-14T03:19:15Z",
       "posted_at_source": "published_at",
-      "hours_ago": 47.368,
-      "relative_time": "1 days ago",
+      "hours_ago": 58.1797,
+      "relative_time": "2 days ago",
       "url": "https://jobicy.com/jobs/153014-binance-accelerator-program-applied-ai-application-engineer",
       "direct_job_url": "https://jobicy.com/jobs/153014-binance-accelerator-program-applied-ai-application-engineer",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Binance+Accelerator+Program+-+Applied+AI+Application+Engineer+Binance&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -1113,8 +1252,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥇",
       "posted_at": "2026-12-13T12:06:14Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 62.5849,
-      "relative_time": "2 days ago",
+      "hours_ago": 73.3966,
+      "relative_time": "3 days ago",
       "url": "https://unstop.com/internships/ai-agent-engineer-internship-goaified-1860675",
       "direct_job_url": "https://unstop.com/internships/ai-agent-engineer-internship-goaified-1860675",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=AI+Agent+Engineer+Internship+GoAified&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -1268,8 +1407,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-13T10:50:51Z",
       "posted_at_source": "relative_time",
-      "hours_ago": 63.8413,
-      "relative_time": "2 days ago",
+      "hours_ago": 74.653,
+      "relative_time": "3 days ago",
       "url": "https://in.linkedin.com/jobs/view/data-analyst-intern-at-thinknovaa-4500917121",
       "direct_job_url": "https://in.linkedin.com/jobs/view/data-analyst-intern-at-thinknovaa-4500917121",
       "linkedin_url": "https://in.linkedin.com/jobs/view/data-analyst-intern-at-thinknovaa-4500917121",
@@ -1405,8 +1544,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-13T09:50:51Z",
       "posted_at_source": "relative_time",
-      "hours_ago": 64.8413,
-      "relative_time": "2 days ago",
+      "hours_ago": 75.653,
+      "relative_time": "3 days ago",
       "url": "https://in.linkedin.com/jobs/view/data-analyst-at-jobsphere-4500912395",
       "direct_job_url": "https://in.linkedin.com/jobs/view/data-analyst-at-jobsphere-4500912395",
       "linkedin_url": "https://in.linkedin.com/jobs/view/data-analyst-at-jobsphere-4500912395",
@@ -1548,8 +1687,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-13T04:50:51Z",
       "posted_at_source": "relative_time",
-      "hours_ago": 69.8413,
-      "relative_time": "2 days ago",
+      "hours_ago": 80.653,
+      "relative_time": "3 days ago",
       "url": "https://in.linkedin.com/jobs/view/data-analyst-intern-at-dexterz-technology-4500906291",
       "direct_job_url": "https://in.linkedin.com/jobs/view/data-analyst-intern-at-dexterz-technology-4500906291",
       "linkedin_url": "https://in.linkedin.com/jobs/view/data-analyst-intern-at-dexterz-technology-4500906291",
@@ -1678,7 +1817,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-12T18:35:15Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 80.1013,
+      "hours_ago": 90.913,
       "relative_time": "3 days ago",
       "url": "https://unstop.com/internships/data-science-internship-sclaria-1859333",
       "direct_job_url": "https://unstop.com/internships/data-science-internship-sclaria-1859333",
@@ -1814,8 +1953,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-12T12:50:51Z",
       "posted_at_source": "relative_time",
-      "hours_ago": 85.8413,
-      "relative_time": "3 days ago",
+      "hours_ago": 96.653,
+      "relative_time": "4 days ago",
       "url": "https://in.linkedin.com/jobs/view/healthcare-data-analyst-intern-at-medinex-workforce-4500581177",
       "direct_job_url": "https://in.linkedin.com/jobs/view/healthcare-data-analyst-intern-at-medinex-workforce-4500581177",
       "linkedin_url": "https://in.linkedin.com/jobs/view/healthcare-data-analyst-intern-at-medinex-workforce-4500581177",
@@ -1952,8 +2091,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-12T11:50:51Z",
       "posted_at_source": "relative_time",
-      "hours_ago": 86.8413,
-      "relative_time": "3 days ago",
+      "hours_ago": 97.653,
+      "relative_time": "4 days ago",
       "url": "https://in.linkedin.com/jobs/view/data-analyst-intern-at-v-cube-marketing-4500148119",
       "direct_job_url": "https://in.linkedin.com/jobs/view/data-analyst-intern-at-v-cube-marketing-4500148119",
       "linkedin_url": "https://in.linkedin.com/jobs/view/data-analyst-intern-at-v-cube-marketing-4500148119",
@@ -2087,8 +2226,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-12T04:55:36Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 93.7621,
-      "relative_time": "3 days ago",
+      "hours_ago": 104.5738,
+      "relative_time": "4 days ago",
       "url": "https://unstop.com/internships/data-analyst-internship-spyrexo-1855890",
       "direct_job_url": "https://unstop.com/internships/data-analyst-internship-spyrexo-1855890",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Internship+Spyrexo&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -2216,7 +2355,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-11T17:05:45Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 105.593,
+      "hours_ago": 116.4047,
       "relative_time": "4 days ago",
       "url": "https://unstop.com/internships/ai-intern-zenotalent-1857235",
       "direct_job_url": "https://unstop.com/internships/ai-intern-zenotalent-1857235",
@@ -2348,7 +2487,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "8",
       "posted_at": "2026-12-11T16:29:40Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 106.1943,
+      "hours_ago": 117.0061,
       "relative_time": "4 days ago",
       "url": "https://unstop.com/internships/ai-developer-internship-codeatrix-1856929",
       "direct_job_url": "https://unstop.com/internships/ai-developer-internship-codeatrix-1856929",
@@ -2489,7 +2628,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-11T16:29:19Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 106.2002,
+      "hours_ago": 117.0119,
       "relative_time": "4 days ago",
       "url": "https://unstop.com/internships/aiml-internship-codeatrix-1856932",
       "direct_job_url": "https://unstop.com/internships/aiml-internship-codeatrix-1856932",
@@ -2589,465 +2728,23 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
         },
         "direct_company_portal": "https://www.google.com/search?q=Codeatrix+careers"
       }
-    },
-    {
-      "role_type": "AI Software Developer Internship",
-      "role_category": "ML Engineering",
-      "seniority": "intern",
-      "domain": "AI",
-      "min_years_experience": 0,
-      "max_years_experience": null,
-      "required_skills": [
-        "ai_software_development",
-        "ai_model_integration",
-        "code_review",
-        "testing",
-        "research",
-        "documentation",
-        "problem_solving"
-      ],
-      "nice_to_have": [],
-      "analysis_method": "llm",
-      "analysis_model": "openai/gpt-oss-20b",
-      "analysis_cached": true,
-      "experience_source": "publisher",
-      "title": "AI Software Developer Internship",
-      "company": "Acemagick",
-      "location": "Remote (verify location eligibility)",
-      "score": 0.584,
-      "tier": 8,
-      "category": "ML Engineering",
-      "priority": "Secondary",
-      "badge": "8",
-      "posted_at": "2026-12-11T11:51:47Z",
-      "posted_at_source": "approved_date",
-      "hours_ago": 110.8257,
-      "relative_time": "4 days ago",
-      "url": "https://unstop.com/internships/ai-software-developer-internship-acemagick-1856540",
-      "direct_job_url": "https://unstop.com/internships/ai-software-developer-internship-acemagick-1856540",
-      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=AI+Software+Developer+Internship+Acemagick&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-      "naukri_url": "https://www.naukri.com/ai-software-developer-internship-jobs-in-india",
-      "company_url": "https://unstop.com/internships/ai-software-developer-internship-acemagick-1856540",
-      "source_type": "Unstop",
-      "source_domain": "unstop.com",
-      "company_job_verified": false,
-      "job_publisher": null,
-      "location_unverified": true,
-      "is_fresher": true,
-      "is_internship": true,
-      "matched_skills": [
-        "problem_solving"
-      ],
-      "missing_skills": [
-        "ai_software_development",
-        "ai_model_integration",
-        "code_review",
-        "testing",
-        "research",
-        "documentation"
-      ],
-      "description": "AI Software Developer Internship at Acemagick. About the Company Acemagick is seeking an AI Software Developer Intern. We are looking for a passionate individual to join our team and contribute to exciting AI projects. This is an excellent opportunity to gain hands-on experience ...",
-      "raw_description": "AI Software Developer Internship at Acemagick. About the Company Acemagick is seeking an AI Software Developer Intern. We are looking for a passionate individual to join our team and contribute to exciting AI projects. This is an excellent opportunity to gain hands-on experience in the AI software development field within a dynamic environment. Responsibilities Assist in the design, development, and testing of AI software solutions. Collaborate with the development team to integrate AI models into applications. Participate in code reviews and contribute to improving code quality. Research and experiment with new AI technologies and tools. Document technical specifications and project progress. We will give the idea and the guidence they need to build the app Requirements We are looking for candidates with preferred experience in AI software development. Strong problem-solving skills and a willingness to learn are essential. While this is an unpaid remote internship, it offers valuable experience and mentorship in the AI domain. Fresher eligible (Unstop eligibility tag).",
-      "contact_email": null,
-      "outreach_dm": null,
-      "is_post": false,
-      "post_author": null,
-      "deadline": "2026-12-24T04:10:48+05:30",
-      "end_date": "2026-12-24T04:10:48+05:30",
-      "semantic_skill_gap": {
-        "method": "template",
-        "fit_percentage": "70% Core Match",
-        "gap_percentage": "30% Skill Gap",
-        "gaps": [
-          {
-            "skill": "FastAPI REST Serving & Latency Optimization",
-            "impact": "High Impact",
-            "category": "Model Serving",
-            "action": "Wrap a scikit-learn or ONNX model in an async FastAPI service with request validation & batching."
-          },
-          {
-            "skill": "Docker Containerization & Multi-Stage Builds",
-            "impact": "High Impact",
-            "category": "DevOps / Packaging",
-            "action": "Write an optimized Dockerfile with minimal image size and non-root security principles."
-          },
-          {
-            "skill": "Model Registry & Drift Monitoring (MLflow / Evidently)",
-            "impact": "Medium Impact",
-            "category": "MLOps",
-            "action": "Track model artifacts in MLflow and log data drift metrics on incoming inference batches."
-          }
-        ],
-        "bridge_roadmap": "For Acemagick's AI Software Developer Internship: Deploy a containerized model inference microservice on Render or AWS ECS with a health check endpoint, Swagger docs, and GitHub Actions CI/CD.",
-        "interview_talk_track": "I focus on the entire lifecycle of applied models, building production-ready FastAPI endpoints with Docker, automated schema validation, and health monitoring."
-      },
-      "skill_match_rate": 0.14,
-      "multi_source_urls": {
-        "general_india": {
-          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=AI+Software+Developer+Internship+Acemagick&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-          "Naukri": "https://www.naukri.com/ai-software-developer-internship-jobs-in-india?k=AI+Software+Developer+Internship+Acemagick",
-          "Indeed India": "https://in.indeed.com/jobs?q=AI+Software+Developer+Internship+Acemagick&l=India&fromage=1",
-          "Foundit": "https://www.foundit.in/srp/results?query=AI+Software+Developer+Internship+Acemagick&locations=India",
-          "Glassdoor": "https://www.glassdoor.co.in/Job/india-ai-software-developer-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
-          "Shine": "https://www.shine.com/job-search/ai-software-developer-internship-jobs-in-india",
-          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=AI+Software+Developer+Internship+Acemagick"
-        },
-        "tech_startup": {
-          "Wellfound": "https://wellfound.com/jobs?role=AI+Software+Developer+Internship&location=India",
-          "Instahyre": "https://www.instahyre.com/jobs-search?search=AI+Software+Developer+Internship+Acemagick",
-          "Cutshort": "https://cutshort.io/jobs?query=AI+Software+Developer+Internship",
-          "Hirist": "https://www.hirist.tech/search?keyword=AI+Software+Developer+Internship&exp=0-2",
-          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=AI+Software+Developer+Internship"
-        },
-        "internships_freshers": {
-          "Internshala": "https://internshala.com/internships/ai-software-developer-internship-internship/",
-          "Unstop": "https://unstop.com/internships?keyword=AI+Software+Developer+Internship",
-          "LetsIntern": "https://www.letsintern.com/internships/ai-software-developer-internship-internships",
-          "Apna": "https://apna.co/jobs?q=AI+Software+Developer+Internship"
-        },
-        "data_analytics": {
-          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=AI+Software+Developer+Internship",
-          "Kaggle Jobs": "https://www.kaggle.com/jobs",
-          "AIM Jobs": "https://analyticsindiamag.com/careers/",
-          "Data Elixir": "https://dataelixir.com/jobs"
-        },
-        "remote_global": {
-          "RemoteOK": "https://remoteok.com/remote-ai-software-developer-internship-jobs",
-          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=AI+Software+Developer+Internship",
-          "Remotive": "https://remotive.com/remote-jobs?search=AI+Software+Developer+Internship",
-          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=AI+Software+Developer+Internship",
-          "Otta": "https://app.otta.com/jobs"
-        },
-        "direct_company_portal": "https://www.google.com/search?q=Acemagick+careers"
-      }
-    },
-    {
-      "role_type": "AI Engineer Internship",
-      "role_category": "ML Engineering",
-      "seniority": "intern",
-      "domain": "Artificial Intelligence",
-      "min_years_experience": 0,
-      "max_years_experience": null,
-      "required_skills": [
-        "python",
-        "machine_learning",
-        "deep_learning",
-        "generative_ai",
-        "large_language_models",
-        "prompt_engineering",
-        "apis",
-        "data_structures",
-        "algorithms",
-        "software_development_principles",
-        "analytical_thinking",
-        "problem_solving",
-        "research_skills"
-      ],
-      "nice_to_have": [
-        "tensorflow",
-        "pytorch",
-        "scikit_learn",
-        "langchain",
-        "llamaindex",
-        "rag",
-        "vector_databases",
-        "embeddings",
-        "ai_agent_frameworks",
-        "openai_api",
-        "gemini",
-        "claude",
-        "open_source_llms",
-        "agentic_ai",
-        "ai_automation",
-        "multi_agent_systems",
-        "hugging_face",
-        "langgraph",
-        "crewai",
-        "cloud_platforms",
-        "git",
-        "github",
-        "deployment_workflows",
-        "personal_ai_projects",
-        "github_repositories",
-        "hackathon_participation",
-        "certifications"
-      ],
-      "analysis_method": "llm",
-      "analysis_model": "openai/gpt-oss-20b",
-      "analysis_cached": true,
-      "experience_source": "publisher",
-      "title": "AI Engineer Internship",
-      "company": "TalentCV",
-      "location": "Remote (verify location eligibility)",
-      "score": 0.751,
-      "tier": 8,
-      "category": "ML Engineering",
-      "priority": "Secondary",
-      "badge": "8",
-      "posted_at": "2026-12-11T11:47:33Z",
-      "posted_at_source": "approved_date",
-      "hours_ago": 110.8963,
-      "relative_time": "4 days ago",
-      "url": "https://unstop.com/internships/ai-engineer-internship-talentcv-1856548",
-      "direct_job_url": "https://unstop.com/internships/ai-engineer-internship-talentcv-1856548",
-      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=AI+Engineer+Internship+TalentCV&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-      "naukri_url": "https://www.naukri.com/ai-engineer-internship-jobs-in-india",
-      "company_url": "https://unstop.com/internships/ai-engineer-internship-talentcv-1856548",
-      "source_type": "Unstop",
-      "source_domain": "unstop.com",
-      "company_job_verified": false,
-      "job_publisher": null,
-      "location_unverified": true,
-      "is_fresher": true,
-      "is_internship": true,
-      "matched_skills": [
-        "python",
-        "machine_learning",
-        "deep_learning",
-        "analytical_thinking",
-        "problem_solving"
-      ],
-      "missing_skills": [
-        "generative_ai",
-        "large_language_models",
-        "prompt_engineering",
-        "apis",
-        "data_structures",
-        "algorithms",
-        "software_development_principles",
-        "research_skills"
-      ],
-      "description": "AI Engineer Internship at TalentCV. Job Description Role: AI Engineer Intern We are looking for a passionate and driven AI Engineer Intern who is excited about Artificial Intelligence, Machine Learning, Generative AI, and Agentic AI. This internship offers an opportunity to work ...",
-      "raw_description": "AI Engineer Internship at TalentCV. Job Description Role: AI Engineer Intern We are looking for a passionate and driven AI Engineer Intern who is excited about Artificial Intelligence, Machine Learning, Generative AI, and Agentic AI. This internship offers an opportunity to work on real-world AI projects, develop intelligent applications, build AI-powered automation solutions, and explore emerging technologies shaping the future of AI. As an AI Engineer Intern, you will collaborate with our technical team to research, develop, test, and implement AI-driven solutions while gaining hands-on experience with modern AI frameworks, Large Language Models (LLMs), and AI agents. Roles & Responsibilities Design, develop, and implement AI-powered applications using Machine Learning, Deep Learning, and Generative AI technologies. Explore and work with Large Language Models (LLMs), including prompt engineering, fine-tuning, and model integration. Develop AI agents and Agentic AI workflows to automate tasks and solve real-world problems. Build applications using Retrieval-Augmented Generation (RAG), vector databases, embeddings, and semantic search. Integrate AI models and APIs into web applications, software platforms, and business solutions. Work with Python and popular AI/ML frameworks to develop and optimize intelligent solutions. Conduct research on emerging AI technologies, tools, frameworks, and industry trends. Test, debug, evaluate, and optimize AI models and applications for accuracy, performance, and reliability. Collaborate with developers and cross-functional teams to build scalable AI-driven products. Document technical workflows, experiments, project progress, and implementation approaches. Requirements & Qualifications Pursuing or recently completed a Bachelor's or Master's degree in Computer Science, Information Technology, Artificial Intelligence, Data Science, or a related field. Strong programming knowledge in Python. Understanding of Artificial Intelligence, Machine Learning, and Deep Learning fundamentals. Familiarity with Generative AI, Large Language Models (LLMs), and prompt engineering. Basic knowledge of APIs, data structures, algorithms, and software development principles. Familiarity with frameworks and libraries such as TensorFlow, PyTorch, Scikit-learn, LangChain, or LlamaIndex is an advantage. Understanding of RAG pipelines, vector databases, embeddings, and AI agent frameworks is a plus. Strong analytical thinking, problem-solving, and research skills. Ability to learn new technologies quickly and work in a collaborative environment. Passion for building innovative AI solutions and experimenting with emerging technologies. Preferred Skills Hands-on experience with OpenAI APIs, Gemini, Claude, or open-source LLMs. Knowledge of Agentic AI, AI automation, and multi-agent systems. Familiarity with Hugging Face, LangGraph, CrewAI, or similar AI development frameworks. Basic understanding of cloud platforms, Git, GitHub, and deployment workflows. Personal AI projects, GitHub repositories, hackathon participation, or relevant certifications. Internship Learning Opportunities Hands-on experience in real-world Artificial Intelligence projects. Practical exposure to Generative AI, Agentic AI, and LLM application development. Opportunity to build AI-powered products and intelligent automation systems. Mentorship and guidance from experienced technical professionals. Experience working with modern AI tools, frameworks, and technologies. Fresher eligible (Unstop eligibility tag).",
-      "contact_email": null,
-      "outreach_dm": null,
-      "is_post": false,
-      "post_author": null,
-      "deadline": "2026-12-25T00:00:00+05:30",
-      "end_date": "2026-12-25T00:00:00+05:30",
-      "semantic_skill_gap": {
-        "method": "template",
-        "fit_percentage": "75% Core Match",
-        "gap_percentage": "25% Skill Gap",
-        "gaps": [
-          {
-            "skill": "FastAPI REST Serving & Latency Optimization",
-            "impact": "High Impact",
-            "category": "Model Serving",
-            "action": "Wrap a scikit-learn or ONNX model in an async FastAPI service with request validation & batching."
-          },
-          {
-            "skill": "Docker Containerization & Multi-Stage Builds",
-            "impact": "High Impact",
-            "category": "DevOps / Packaging",
-            "action": "Write an optimized Dockerfile with minimal image size and non-root security principles."
-          },
-          {
-            "skill": "Model Registry & Drift Monitoring (MLflow / Evidently)",
-            "impact": "Medium Impact",
-            "category": "MLOps",
-            "action": "Track model artifacts in MLflow and log data drift metrics on incoming inference batches."
-          }
-        ],
-        "bridge_roadmap": "For TalentCV's AI Engineer Internship: Deploy a containerized model inference microservice on Render or AWS ECS with a health check endpoint, Swagger docs, and GitHub Actions CI/CD.",
-        "interview_talk_track": "I focus on the entire lifecycle of applied models, building production-ready FastAPI endpoints with Docker, automated schema validation, and health monitoring."
-      },
-      "skill_match_rate": 0.38,
-      "multi_source_urls": {
-        "general_india": {
-          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=AI+Engineer+Internship+TalentCV&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-          "Naukri": "https://www.naukri.com/ai-engineer-internship-jobs-in-india?k=AI+Engineer+Internship+TalentCV",
-          "Indeed India": "https://in.indeed.com/jobs?q=AI+Engineer+Internship+TalentCV&l=India&fromage=1",
-          "Foundit": "https://www.foundit.in/srp/results?query=AI+Engineer+Internship+TalentCV&locations=India",
-          "Glassdoor": "https://www.glassdoor.co.in/Job/india-ai-engineer-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
-          "Shine": "https://www.shine.com/job-search/ai-engineer-internship-jobs-in-india",
-          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=AI+Engineer+Internship+TalentCV"
-        },
-        "tech_startup": {
-          "Wellfound": "https://wellfound.com/jobs?role=AI+Engineer+Internship&location=India",
-          "Instahyre": "https://www.instahyre.com/jobs-search?search=AI+Engineer+Internship+TalentCV",
-          "Cutshort": "https://cutshort.io/jobs?query=AI+Engineer+Internship",
-          "Hirist": "https://www.hirist.tech/search?keyword=AI+Engineer+Internship&exp=0-2",
-          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=AI+Engineer+Internship"
-        },
-        "internships_freshers": {
-          "Internshala": "https://internshala.com/internships/ai-engineer-internship-internship/",
-          "Unstop": "https://unstop.com/internships?keyword=AI+Engineer+Internship",
-          "LetsIntern": "https://www.letsintern.com/internships/ai-engineer-internship-internships",
-          "Apna": "https://apna.co/jobs?q=AI+Engineer+Internship"
-        },
-        "data_analytics": {
-          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=AI+Engineer+Internship",
-          "Kaggle Jobs": "https://www.kaggle.com/jobs",
-          "AIM Jobs": "https://analyticsindiamag.com/careers/",
-          "Data Elixir": "https://dataelixir.com/jobs"
-        },
-        "remote_global": {
-          "RemoteOK": "https://remoteok.com/remote-ai-engineer-internship-jobs",
-          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=AI+Engineer+Internship",
-          "Remotive": "https://remotive.com/remote-jobs?search=AI+Engineer+Internship",
-          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=AI+Engineer+Internship",
-          "Otta": "https://app.otta.com/jobs"
-        },
-        "direct_company_portal": "https://www.google.com/search?q=TalentCV+careers"
-      }
-    },
-    {
-      "role_type": "internship",
-      "role_category": "ML Engineering",
-      "seniority": "intern",
-      "domain": "artificial intelligence",
-      "min_years_experience": 0,
-      "max_years_experience": null,
-      "required_skills": [
-        "python",
-        "llm_api",
-        "langgraph",
-        "rag_pipeline",
-        "git",
-        "rest_api",
-        "json",
-        "evaluation_tests",
-        "api_connector"
-      ],
-      "nice_to_have": [
-        "chatbot_project",
-        "llm_project",
-        "sql",
-        "cloud_exposure"
-      ],
-      "analysis_method": "llm",
-      "analysis_model": "openai/gpt-oss-20b",
-      "analysis_cached": true,
-      "experience_source": "publisher",
-      "title": "Agentic AI Internship",
-      "company": "eightplabs",
-      "location": "Pune",
-      "score": 0.673,
-      "tier": 8,
-      "category": "ML Engineering",
-      "priority": "Secondary",
-      "badge": "8",
-      "posted_at": "2026-12-11T07:49:49Z",
-      "posted_at_source": "approved_date",
-      "hours_ago": 114.8585,
-      "relative_time": "4 days ago",
-      "url": "https://unstop.com/internships/agentic-ai-internship-eightplabs-1855819",
-      "direct_job_url": "https://unstop.com/internships/agentic-ai-internship-eightplabs-1855819",
-      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Agentic+AI+Internship+eightplabs&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-      "naukri_url": "https://www.naukri.com/agentic-ai-internship-jobs-in-india",
-      "company_url": "https://unstop.com/internships/agentic-ai-internship-eightplabs-1855819",
-      "source_type": "Unstop",
-      "source_domain": "unstop.com",
-      "company_job_verified": false,
-      "job_publisher": null,
-      "location_unverified": false,
-      "is_fresher": true,
-      "is_internship": true,
-      "matched_skills": [
-        "python",
-        "git"
-      ],
-      "missing_skills": [
-        "llm_api",
-        "langgraph",
-        "rag_pipeline",
-        "rest_api",
-        "json",
-        "evaluation_tests",
-        "api_connector"
-      ],
-      "description": "Agentic AI Internship at eightplabs. About eightplabs eightplabs is a startup incubator: we build and launch our own products and the startups we incubate. As an intern you work on our own products, not on placements with other companies. You will help build agentic AI: software ...",
-      "raw_description": "Agentic AI Internship at eightplabs. About eightplabs eightplabs is a startup incubator: we build and launch our own products and the startups we incubate. As an intern you work on our own products, not on placements with other companies. You will help build agentic AI: software agents that plan, use tools, call APIs and finish multi-step tasks. Internship details: Duration: 3 months, part time, fully remote (India) Stipend: ₹4,000 to ₹10,000 per month, based on your work Certificate of completion and a letter of recommendation for good work What you will do? Learn to build AI agents with Python, LLM APIs (Claude, OpenAI, Gemini) and frameworks such as LangGraph Write the tools and API connectors that agents call, and test them Help build RAG (retrieval) pipelines over documents Write evaluation tests that check whether an agent did its task correctly You should have: Pursuing or completed a degree or diploma in CS/IT or a related field, or equivalent self-taught projects Working Python: functions, classes, calling REST APIs, reading JSON Basic Git and comfort on the command line Curiosity about how LLMs work, and at least one small project of any kind Good to have: a chatbot or LLM project, SQL basics, any cloud exposure (AWS, Azure or GCP). How to apply: apply with your résumé and a link to something you have built (GitHub, a demo or a college project). Shortlisted candidates get a short technical conversation with eightplabs. No fee is charged to candidates at any stage. Fresher eligible (Unstop eligibility tag).",
-      "contact_email": null,
-      "outreach_dm": null,
-      "is_post": false,
-      "post_author": null,
-      "deadline": "2026-12-25T00:00:00+05:30",
-      "end_date": "2026-12-25T00:00:00+05:30",
-      "semantic_skill_gap": {
-        "method": "template",
-        "fit_percentage": "70% Core Match",
-        "gap_percentage": "30% Skill Gap",
-        "gaps": [
-          {
-            "skill": "FastAPI REST Serving & Latency Optimization",
-            "impact": "High Impact",
-            "category": "Model Serving",
-            "action": "Wrap a scikit-learn or ONNX model in an async FastAPI service with request validation & batching."
-          },
-          {
-            "skill": "Docker Containerization & Multi-Stage Builds",
-            "impact": "High Impact",
-            "category": "DevOps / Packaging",
-            "action": "Write an optimized Dockerfile with minimal image size and non-root security principles."
-          },
-          {
-            "skill": "Model Registry & Drift Monitoring (MLflow / Evidently)",
-            "impact": "Medium Impact",
-            "category": "MLOps",
-            "action": "Track model artifacts in MLflow and log data drift metrics on incoming inference batches."
-          }
-        ],
-        "bridge_roadmap": "For eightplabs's Agentic AI Internship: Deploy a containerized model inference microservice on Render or AWS ECS with a health check endpoint, Swagger docs, and GitHub Actions CI/CD.",
-        "interview_talk_track": "I focus on the entire lifecycle of applied models, building production-ready FastAPI endpoints with Docker, automated schema validation, and health monitoring."
-      },
-      "skill_match_rate": 0.22,
-      "multi_source_urls": {
-        "general_india": {
-          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Agentic+AI+Internship+eightplabs&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-          "Naukri": "https://www.naukri.com/agentic-ai-internship-jobs-in-india?k=Agentic+AI+Internship+eightplabs",
-          "Indeed India": "https://in.indeed.com/jobs?q=Agentic+AI+Internship+eightplabs&l=India&fromage=1",
-          "Foundit": "https://www.foundit.in/srp/results?query=Agentic+AI+Internship+eightplabs&locations=India",
-          "Glassdoor": "https://www.glassdoor.co.in/Job/india-agentic-ai-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
-          "Shine": "https://www.shine.com/job-search/agentic-ai-internship-jobs-in-india",
-          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Agentic+AI+Internship+eightplabs"
-        },
-        "tech_startup": {
-          "Wellfound": "https://wellfound.com/jobs?role=Agentic+AI+Internship&location=India",
-          "Instahyre": "https://www.instahyre.com/jobs-search?search=Agentic+AI+Internship+eightplabs",
-          "Cutshort": "https://cutshort.io/jobs?query=Agentic+AI+Internship",
-          "Hirist": "https://www.hirist.tech/search?keyword=Agentic+AI+Internship&exp=0-2",
-          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Agentic+AI+Internship"
-        },
-        "internships_freshers": {
-          "Internshala": "https://internshala.com/internships/agentic-ai-internship-internship/",
-          "Unstop": "https://unstop.com/internships?keyword=Agentic+AI+Internship",
-          "LetsIntern": "https://www.letsintern.com/internships/agentic-ai-internship-internships",
-          "Apna": "https://apna.co/jobs?q=Agentic+AI+Internship"
-        },
-        "data_analytics": {
-          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Agentic+AI+Internship",
-          "Kaggle Jobs": "https://www.kaggle.com/jobs",
-          "AIM Jobs": "https://analyticsindiamag.com/careers/",
-          "Data Elixir": "https://dataelixir.com/jobs"
-        },
-        "remote_global": {
-          "RemoteOK": "https://remoteok.com/remote-agentic-ai-internship-jobs",
-          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Agentic+AI+Internship",
-          "Remotive": "https://remotive.com/remote-jobs?search=Agentic+AI+Internship",
-          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Agentic+AI+Internship",
-          "Otta": "https://app.otta.com/jobs"
-        },
-        "direct_company_portal": "https://www.google.com/search?q=eightplabs+careers"
-      }
     }
   ],
   "stats": {
-    "total_jobs_evaluated": 17,
+    "total_jobs_evaluated": 15,
     "primary_matches": 12,
-    "secondary_matches": 5,
-    "adjacent_matches": 0,
+    "secondary_matches": 2,
+    "adjacent_matches": 1,
     "full_time_matches": 1,
-    "internship_matches": 16,
-    "last_sync": "2026-12-16T02:41:20Z"
+    "internship_matches": 14,
+    "last_sync": "2026-12-16T13:30:01Z"
   },
-  "total_jobs": 17,
-  "last_updated": "2026-12-16T02:41:20Z",
-  "last_remotive_sync": "2026-12-16T02:40Z",
-  "last_himalayas_sync": "2026-12-16T02:40Z",
+  "total_jobs": 15,
+  "last_updated": "2026-12-16T13:30:01Z",
+  "last_remotive_sync": "2026-12-16T13:29Z",
+  "last_himalayas_sync": "2026-12-16T13:29Z",
   "last_adzuna_sync": "2026-12-02T09:32Z",
   "last_jsearch_sync": "2026-12-02T09:32Z",
-  "last_linkedin_sync": "2026-12-16T02:40Z",
-  "last_unstop_sync": "2026-12-16T02:40Z"
+  "last_linkedin_sync": "2026-12-16T13:29Z",
+  "last_unstop_sync": "2026-12-16T13:29Z"
 };
