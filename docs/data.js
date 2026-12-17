@@ -678,6 +678,160 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
   },
   "jobs": [
     {
+      "role_type": "AI Engineer Internship",
+      "role_category": "ML Engineering",
+      "seniority": "intern",
+      "domain": "Computer Vision",
+      "min_years_experience": 0,
+      "max_years_experience": null,
+      "required_skills": [
+        "python",
+        "opencv",
+        "yolo",
+        "dataset_preparation",
+        "annotation_tools",
+        "git",
+        "computer_vision",
+        "machine_learning",
+        "image_processing",
+        "model_training",
+        "model_evaluation"
+      ],
+      "nice_to_have": [
+        "pytorch",
+        "tensorflow",
+        "ultralytics",
+        "tracking",
+        "ocr",
+        "apis",
+        "databases",
+        "docker",
+        "linux",
+        "cloud",
+        "cuda",
+        "onnx",
+        "tensorrt",
+        "rtsp"
+      ],
+      "analysis_method": "llm",
+      "analysis_model": "openai/gpt-oss-20b",
+      "analysis_cached": false,
+      "experience_source": "publisher",
+      "title": "AI Engineer Internship",
+      "company": "Toplens AI Solutions Private Limited",
+      "location": "Remote (verify location eligibility)",
+      "score": 0.691,
+      "tier": 8,
+      "category": "ML Engineering",
+      "priority": "Secondary",
+      "badge": "8",
+      "posted_at": "2026-12-17T05:39:17Z",
+      "posted_at_source": "approved_date",
+      "hours_ago": 2.8253,
+      "relative_time": "2 hours ago",
+      "url": "https://unstop.com/internships/ai-engineer-internship-toplens-ai-solutions-private-limited-1843319",
+      "direct_job_url": "https://unstop.com/internships/ai-engineer-internship-toplens-ai-solutions-private-limited-1843319",
+      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=AI+Engineer+Internship+Toplens+AI+Solutions+Private+Limited&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+      "naukri_url": "https://www.naukri.com/ai-engineer-internship-jobs-in-india",
+      "company_url": "https://unstop.com/internships/ai-engineer-internship-toplens-ai-solutions-private-limited-1843319",
+      "source_type": "Unstop",
+      "source_domain": "unstop.com",
+      "company_job_verified": false,
+      "job_publisher": null,
+      "location_unverified": true,
+      "is_fresher": true,
+      "is_internship": true,
+      "matched_skills": [
+        "python",
+        "git",
+        "machine_learning"
+      ],
+      "missing_skills": [
+        "opencv",
+        "yolo",
+        "dataset_preparation",
+        "annotation_tools",
+        "computer_vision",
+        "image_processing",
+        "model_training",
+        "model_evaluation"
+      ],
+      "description": "AI Engineer Internship at Toplens AI Solutions Private Limited. Top force is hiring for AI Engineer Intern (Computer Vision) About the Company Top force is an organization working on practical technology solutions. The team develops AI and computer vision capabilities for real-wo...",
+      "raw_description": "AI Engineer Internship at Toplens AI Solutions Private Limited. Top force is hiring for AI Engineer Intern (Computer Vision) About the Company Top force is an organization working on practical technology solutions. The team develops AI and computer vision capabilities for real-world applications, including video analytics, safety, security, industrial automation, and intelligent workflows. Interns will contribute to applied engineering work and learn how research and experimentation translate into dependable solutions. Responsibilities Develop computer vision components using Python, OpenCV, and object-detection frameworks such as YOLO or Ultralytics. Prepare and annotate image and video datasets, then train, fine-tune, validate, and evaluate models for detection, classification, tracking, recognition, OCR, and video analytics. Build and test image/video processing pipelines, including work with CCTV footage, RTSP streams, and real-time inference where relevant. Measure model quality using precision, recall, mAP, F1, and IoU; investigate errors and improve results through dataset, augmentation, model, and inference experiments. Integrate models into Python applications or APIs, help debug and deploy pipelines, and document experiments, findings, and technical decisions. Research documentation, papers, and open-source approaches independently, create small proofs of concept, and communicate trade-offs and progress clearly. Requirements Suitable for freshers, current students, and recent graduates in relevant technical fields; previous internship experience is not required. Strong Python fundamentals, a basic understanding of computer vision, machine learning, image processing, and model training/evaluation, plus familiarity with OpenCV, YOLO/object detection, dataset preparation, annotation tools, and Git/GitHub. Analytical problem-solving skills, curiosity, systematic debugging habits, ownership, and willingness to learn unfamiliar technologies. Exposure to PyTorch or TensorFlow, Ultralytics, tracking, OCR, APIs, databases, Docker, Linux, cloud, CUDA, ONNX, TensorRT, or RTSP is useful but not required. This is a three-month, unpaid, fully remote internship. Exceptional performance may lead to consideration for an early or post-internship full-time opportunity, subject to performance and business needs. Fresher eligible (Unstop eligibility tag).",
+      "contact_email": null,
+      "outreach_dm": null,
+      "is_post": false,
+      "post_author": null,
+      "deadline": "2026-12-18T00:00:00+05:30",
+      "end_date": "2026-12-18T00:00:00+05:30",
+      "semantic_skill_gap": {
+        "method": "template",
+        "fit_percentage": "70% Core Match",
+        "gap_percentage": "30% Skill Gap",
+        "gaps": [
+          {
+            "skill": "FastAPI REST Serving & Latency Optimization",
+            "impact": "High Impact",
+            "category": "Model Serving",
+            "action": "Wrap a scikit-learn or ONNX model in an async FastAPI service with request validation & batching."
+          },
+          {
+            "skill": "Docker Containerization & Multi-Stage Builds",
+            "impact": "High Impact",
+            "category": "DevOps / Packaging",
+            "action": "Write an optimized Dockerfile with minimal image size and non-root security principles."
+          },
+          {
+            "skill": "Model Registry & Drift Monitoring (MLflow / Evidently)",
+            "impact": "Medium Impact",
+            "category": "MLOps",
+            "action": "Track model artifacts in MLflow and log data drift metrics on incoming inference batches."
+          }
+        ],
+        "bridge_roadmap": "For Toplens AI Solutions Private Limited's AI Engineer Internship: Deploy a containerized model inference microservice on Render or AWS ECS with a health check endpoint, Swagger docs, and GitHub Actions CI/CD.",
+        "interview_talk_track": "I focus on the entire lifecycle of applied models, building production-ready FastAPI endpoints with Docker, automated schema validation, and health monitoring."
+      },
+      "skill_match_rate": 0.27,
+      "multi_source_urls": {
+        "general_india": {
+          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=AI+Engineer+Internship+Toplens+AI+Solutions+Private+Limited&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+          "Naukri": "https://www.naukri.com/ai-engineer-internship-jobs-in-india?k=AI+Engineer+Internship+Toplens+AI+Solutions+Private+Limited",
+          "Indeed India": "https://in.indeed.com/jobs?q=AI+Engineer+Internship+Toplens+AI+Solutions+Private+Limited&l=India&fromage=1",
+          "Foundit": "https://www.foundit.in/srp/results?query=AI+Engineer+Internship+Toplens+AI+Solutions+Private+Limited&locations=India",
+          "Glassdoor": "https://www.glassdoor.co.in/Job/india-ai-engineer-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
+          "Shine": "https://www.shine.com/job-search/ai-engineer-internship-jobs-in-india",
+          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=AI+Engineer+Internship+Toplens+AI+Solutions+Private+Limited"
+        },
+        "tech_startup": {
+          "Wellfound": "https://wellfound.com/jobs?role=AI+Engineer+Internship&location=India",
+          "Instahyre": "https://www.instahyre.com/jobs-search?search=AI+Engineer+Internship+Toplens+AI+Solutions+Private+Limited",
+          "Cutshort": "https://cutshort.io/jobs?query=AI+Engineer+Internship",
+          "Hirist": "https://www.hirist.tech/search?keyword=AI+Engineer+Internship&exp=0-2",
+          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=AI+Engineer+Internship"
+        },
+        "internships_freshers": {
+          "Internshala": "https://internshala.com/internships/ai-engineer-internship-internship/",
+          "Unstop": "https://unstop.com/internships?keyword=AI+Engineer+Internship",
+          "LetsIntern": "https://www.letsintern.com/internships/ai-engineer-internship-internships",
+          "Apna": "https://apna.co/jobs?q=AI+Engineer+Internship"
+        },
+        "data_analytics": {
+          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=AI+Engineer+Internship",
+          "Kaggle Jobs": "https://www.kaggle.com/jobs",
+          "AIM Jobs": "https://analyticsindiamag.com/careers/",
+          "Data Elixir": "https://dataelixir.com/jobs"
+        },
+        "remote_global": {
+          "RemoteOK": "https://remoteok.com/remote-ai-engineer-internship-jobs",
+          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=AI+Engineer+Internship",
+          "Remotive": "https://remotive.com/remote-jobs?search=AI+Engineer+Internship",
+          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=AI+Engineer+Internship",
+          "Otta": "https://app.otta.com/jobs"
+        },
+        "direct_company_portal": "https://www.google.com/search?q=Toplens+AI+Solutions+Private+Limited+careers"
+      }
+    },
+    {
       "role_type": "Data Science Intern",
       "role_category": "Data Science",
       "seniority": "intern",
@@ -700,7 +854,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "nice_to_have": [],
       "domain": "cloud consulting",
       "analysis_method": "llm",
-      "analysis_cached": false,
+      "analysis_cached": true,
       "experience_source": null,
       "title": "Data Science Intern",
       "company": "Cloud Counselage Pvt Ltd",
@@ -712,8 +866,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-16T19:32:39Z",
       "posted_at_source": "updated_at",
-      "hours_ago": 6.5533,
-      "relative_time": "6 hours ago",
+      "hours_ago": 12.9359,
+      "relative_time": "12 hours ago",
       "url": "https://himalayas.app/companies/cloud-counselage-pvt-ltd/jobs/data-science-intern?utm_source=api",
       "direct_job_url": "https://himalayas.app/companies/cloud-counselage-pvt-ltd/jobs/data-science-intern?utm_source=api",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Science+Intern+Cloud+Counselage+Pvt+Ltd&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -752,8 +906,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "end_date": null,
       "semantic_skill_gap": {
         "method": "template",
-        "fit_percentage": "95% Core Match",
-        "gap_percentage": "5% Skill Gap",
+        "fit_percentage": "70% Core Match",
+        "gap_percentage": "30% Skill Gap",
         "gaps": [
           {
             "skill": "Causal Inference & Uplift Modeling",
@@ -851,8 +1005,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "8",
       "posted_at": "2026-12-16T18:53:46Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 7.2014,
-      "relative_time": "7 hours ago",
+      "hours_ago": 13.584,
+      "relative_time": "13 hours ago",
       "url": "https://unstop.com/internships/ai-engineer-internship-prexora-media-1868608",
       "direct_job_url": "https://unstop.com/internships/ai-engineer-internship-prexora-media-1868608",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=AI+Engineer+Internship+Prexora+Media&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -984,8 +1138,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-16T17:20:32Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 8.7552,
-      "relative_time": "8 hours ago",
+      "hours_ago": 15.1378,
+      "relative_time": "15 hours ago",
       "url": "https://unstop.com/internships/data-analytics-internship-naismith-innovations-1868498",
       "direct_job_url": "https://unstop.com/internships/data-analytics-internship-naismith-innovations-1868498",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Analytics+Internship+Naismith+Innovations&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -1136,8 +1290,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-16T17:15:06Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 8.8458,
-      "relative_time": "8 hours ago",
+      "hours_ago": 15.2284,
+      "relative_time": "15 hours ago",
       "url": "https://unstop.com/internships/data-analytics-internship-springer-capital-1868461",
       "direct_job_url": "https://unstop.com/internships/data-analytics-internship-springer-capital-1868461",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Analytics+Internship+Springer+Capital&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -1278,8 +1432,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "9",
       "posted_at": "2026-12-16T12:32:55Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 13.5489,
-      "relative_time": "13 hours ago",
+      "hours_ago": 19.9315,
+      "relative_time": "19 hours ago",
       "url": "https://unstop.com/jobs/data-associate-systematizeha-1867967",
       "direct_job_url": "https://unstop.com/jobs/data-associate-systematizeha-1867967",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Associate+SystematizeHA&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -1413,8 +1567,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "9",
       "posted_at": "2026-12-16T12:03:12Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 14.0441,
-      "relative_time": "14 hours ago",
+      "hours_ago": 20.4267,
+      "relative_time": "20 hours ago",
       "url": "https://unstop.com/internships/data-automation-internship-springer-capital-1868079",
       "direct_job_url": "https://unstop.com/internships/data-automation-internship-springer-capital-1868079",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Automation+Internship+Springer+Capital&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -1515,6 +1669,137 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       }
     },
     {
+      "role_type": "machine learning intern",
+      "role_category": "Data Science",
+      "seniority": "intern",
+      "domain": "business analytics",
+      "min_years_experience": 0,
+      "max_years_experience": null,
+      "required_skills": [
+        "python",
+        "r",
+        "sql",
+        "machine_learning",
+        "data_visualization",
+        "problem_solving",
+        "analytical_skills",
+        "communication",
+        "interpersonal_skills"
+      ],
+      "nice_to_have": [
+        "ml_trends"
+      ],
+      "analysis_method": "llm",
+      "analysis_model": "openai/gpt-oss-20b",
+      "analysis_cached": false,
+      "experience_source": "publisher",
+      "title": "Machine Learning Internship",
+      "company": "Kukbit SL",
+      "location": "Remote (verify location eligibility)",
+      "score": 0.834,
+      "tier": 2,
+      "category": "Data Science",
+      "priority": "Primary",
+      "badge": "🥈",
+      "posted_at": "2026-12-15T15:08:35Z",
+      "posted_at_source": "approved_date",
+      "hours_ago": 41.337,
+      "relative_time": "1 days ago",
+      "url": "https://unstop.com/internships/machine-learning-internship-kukbit-sl-1866131",
+      "direct_job_url": "https://unstop.com/internships/machine-learning-internship-kukbit-sl-1866131",
+      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Machine+Learning+Internship+Kukbit+SL&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+      "naukri_url": "https://www.naukri.com/machine-learning-internship-jobs-in-india",
+      "company_url": "https://unstop.com/internships/machine-learning-internship-kukbit-sl-1866131",
+      "source_type": "Unstop",
+      "source_domain": "unstop.com",
+      "company_job_verified": false,
+      "job_publisher": null,
+      "location_unverified": true,
+      "is_fresher": true,
+      "is_internship": true,
+      "matched_skills": [
+        "python",
+        "r",
+        "sql",
+        "machine_learning",
+        "problem_solving",
+        "communication"
+      ],
+      "missing_skills": [
+        "data_visualization",
+        "analytical_skills",
+        "interpersonal_skills"
+      ],
+      "description": "Machine Learning Internship at Kukbit SL. Kukbit SL is hiring for Machine Learning Intern! Responsibilities: Work on machine learning algorithms. Develop and implement data-driven solutions to business problems. Analyze large datasets to identify trends, patterns, and correlation...",
+      "raw_description": "Machine Learning Internship at Kukbit SL. Kukbit SL is hiring for Machine Learning Intern! Responsibilities: Work on machine learning algorithms. Develop and implement data-driven solutions to business problems. Analyze large datasets to identify trends, patterns, and correlations. Develop predictive models and algorithms to optimize business processes. Design and develop data visualizations to communicate insights. Collaborate with other teams to ensure data accuracy and integrity. Monitor and analyze system performance and suggest improvements. Requirements: Proficiency in programming languages such as Python, R, and SQL Knowledge of machine learning algorithms and techniques Excellent problem-solving and analytical skills Strong communication and interpersonal skills Stay up-to-date with the latest machine learning technologies and trends. Fresher eligible (Unstop eligibility tag).",
+      "contact_email": null,
+      "outreach_dm": null,
+      "is_post": false,
+      "post_author": null,
+      "deadline": "2026-12-17T18:49:16+05:30",
+      "end_date": "2026-12-17T18:49:16+05:30",
+      "semantic_skill_gap": {
+        "method": "template",
+        "fit_percentage": "83% Core Match",
+        "gap_percentage": "17% Skill Gap",
+        "gaps": [
+          {
+            "skill": "Causal Inference & Uplift Modeling",
+            "impact": "High Impact",
+            "category": "Experimentation",
+            "action": "Perform synthetic difference-in-differences or inverse probability weighting on a user churn dataset."
+          },
+          {
+            "skill": "A/B Testing Power Analysis & Sample Sizing",
+            "impact": "High Impact",
+            "category": "Product Analytics",
+            "action": "Simulate two-sample hypothesis testing in Python, calculating minimum detectable effect (MDE) and alpha/beta trade-offs."
+          }
+        ],
+        "bridge_roadmap": "For Kukbit SL's Machine Learning Internship: Construct an end-to-end user behavioral experiment simulation notebook in Python & SQL with synthetic A/B test results and statistical significance testing.",
+        "interview_talk_track": "I bridge the gap between predictive modeling and business impact by designing controlled hypothesis tests and estimating counterfactual treatment effects beyond standard correlation."
+      },
+      "skill_match_rate": 0.67,
+      "multi_source_urls": {
+        "general_india": {
+          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Machine+Learning+Internship+Kukbit+SL&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+          "Naukri": "https://www.naukri.com/machine-learning-internship-jobs-in-india?k=Machine+Learning+Internship+Kukbit+SL",
+          "Indeed India": "https://in.indeed.com/jobs?q=Machine+Learning+Internship+Kukbit+SL&l=India&fromage=1",
+          "Foundit": "https://www.foundit.in/srp/results?query=Machine+Learning+Internship+Kukbit+SL&locations=India",
+          "Glassdoor": "https://www.glassdoor.co.in/Job/india-machine-learning-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
+          "Shine": "https://www.shine.com/job-search/machine-learning-internship-jobs-in-india",
+          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Machine+Learning+Internship+Kukbit+SL"
+        },
+        "tech_startup": {
+          "Wellfound": "https://wellfound.com/jobs?role=Machine+Learning+Internship&location=India",
+          "Instahyre": "https://www.instahyre.com/jobs-search?search=Machine+Learning+Internship+Kukbit+SL",
+          "Cutshort": "https://cutshort.io/jobs?query=Machine+Learning+Internship",
+          "Hirist": "https://www.hirist.tech/search?keyword=Machine+Learning+Internship&exp=0-2",
+          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Machine+Learning+Internship"
+        },
+        "internships_freshers": {
+          "Internshala": "https://internshala.com/internships/machine-learning-internship-internship/",
+          "Unstop": "https://unstop.com/internships?keyword=Machine+Learning+Internship",
+          "LetsIntern": "https://www.letsintern.com/internships/machine-learning-internship-internships",
+          "Apna": "https://apna.co/jobs?q=Machine+Learning+Internship"
+        },
+        "data_analytics": {
+          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Machine+Learning+Internship",
+          "Kaggle Jobs": "https://www.kaggle.com/jobs",
+          "AIM Jobs": "https://analyticsindiamag.com/careers/",
+          "Data Elixir": "https://dataelixir.com/jobs"
+        },
+        "remote_global": {
+          "RemoteOK": "https://remoteok.com/remote-machine-learning-internship-jobs",
+          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Machine+Learning+Internship",
+          "Remotive": "https://remotive.com/remote-jobs?search=Machine+Learning+Internship",
+          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Machine+Learning+Internship",
+          "Otta": "https://app.otta.com/jobs"
+        },
+        "direct_company_portal": "https://www.google.com/search?q=Kukbit+SL+careers"
+      }
+    },
+    {
       "role_type": "business strategy & operations intern",
       "role_category": "strategy / programs",
       "seniority": "intern",
@@ -1548,7 +1833,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "6",
       "posted_at": "2026-12-15T13:46:34Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 36.3214,
+      "hours_ago": 42.704,
       "relative_time": "1 days ago",
       "url": "https://unstop.com/internships/business-strategy-operations-internship-doodhvale-farms-1865745",
       "direct_job_url": "https://unstop.com/internships/business-strategy-operations-internship-doodhvale-farms-1865745",
@@ -1679,7 +1964,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-14T17:19:53Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 56.7661,
+      "hours_ago": 63.1487,
       "relative_time": "2 days ago",
       "url": "https://unstop.com/internships/data-science-internship-zenotalent-1863488",
       "direct_job_url": "https://unstop.com/internships/data-science-internship-zenotalent-1863488",
@@ -1801,8 +2086,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "8",
       "posted_at": "2026-12-14T03:19:15Z",
       "posted_at_source": "published_at",
-      "hours_ago": 70.7766,
-      "relative_time": "2 days ago",
+      "hours_ago": 77.1592,
+      "relative_time": "3 days ago",
       "url": "https://jobicy.com/jobs/153014-binance-accelerator-program-applied-ai-application-engineer",
       "direct_job_url": "https://jobicy.com/jobs/153014-binance-accelerator-program-applied-ai-application-engineer",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Binance+Accelerator+Program+-+Applied+AI+Application+Engineer+Binance&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -1950,7 +2235,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥇",
       "posted_at": "2026-12-13T12:06:14Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 85.9936,
+      "hours_ago": 92.3762,
       "relative_time": "3 days ago",
       "url": "https://unstop.com/internships/ai-agent-engineer-internship-goaified-1860675",
       "direct_job_url": "https://unstop.com/internships/ai-agent-engineer-internship-goaified-1860675",
@@ -2105,7 +2390,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-13T10:50:51Z",
       "posted_at_source": "relative_time",
-      "hours_ago": 87.25,
+      "hours_ago": 93.6326,
       "relative_time": "3 days ago",
       "url": "https://in.linkedin.com/jobs/view/data-analyst-intern-at-thinknovaa-4500917121",
       "direct_job_url": "https://in.linkedin.com/jobs/view/data-analyst-intern-at-thinknovaa-4500917121",
@@ -2242,7 +2527,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-13T09:50:51Z",
       "posted_at_source": "relative_time",
-      "hours_ago": 88.25,
+      "hours_ago": 94.6326,
       "relative_time": "3 days ago",
       "url": "https://in.linkedin.com/jobs/view/data-analyst-at-jobsphere-4500912395",
       "direct_job_url": "https://in.linkedin.com/jobs/view/data-analyst-at-jobsphere-4500912395",
@@ -2385,8 +2670,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-13T04:50:51Z",
       "posted_at_source": "relative_time",
-      "hours_ago": 93.25,
-      "relative_time": "3 days ago",
+      "hours_ago": 99.6326,
+      "relative_time": "4 days ago",
       "url": "https://in.linkedin.com/jobs/view/data-analyst-intern-at-dexterz-technology-4500906291",
       "direct_job_url": "https://in.linkedin.com/jobs/view/data-analyst-intern-at-dexterz-technology-4500906291",
       "linkedin_url": "https://in.linkedin.com/jobs/view/data-analyst-intern-at-dexterz-technology-4500906291",
@@ -2515,7 +2800,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-12T18:35:15Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 103.51,
+      "hours_ago": 109.8926,
       "relative_time": "4 days ago",
       "url": "https://unstop.com/internships/data-science-internship-sclaria-1859333",
       "direct_job_url": "https://unstop.com/internships/data-science-internship-sclaria-1859333",
@@ -2651,7 +2936,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-12T12:50:51Z",
       "posted_at_source": "relative_time",
-      "hours_ago": 109.25,
+      "hours_ago": 115.6326,
       "relative_time": "4 days ago",
       "url": "https://in.linkedin.com/jobs/view/healthcare-data-analyst-intern-at-medinex-workforce-4500581177",
       "direct_job_url": "https://in.linkedin.com/jobs/view/healthcare-data-analyst-intern-at-medinex-workforce-4500581177",
@@ -2789,7 +3074,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-12T11:50:51Z",
       "posted_at_source": "relative_time",
-      "hours_ago": 110.25,
+      "hours_ago": 116.6326,
       "relative_time": "4 days ago",
       "url": "https://in.linkedin.com/jobs/view/data-analyst-intern-at-v-cube-marketing-4500148119",
       "direct_job_url": "https://in.linkedin.com/jobs/view/data-analyst-intern-at-v-cube-marketing-4500148119",
@@ -2893,152 +3178,23 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
         "direct_company_portal": "https://www.google.com/search?q=V+Cube+Marketing+careers"
       },
       "analysis_model": "openai/gpt-oss-20b"
-    },
-    {
-      "role_type": "data analyst internship",
-      "role_category": "Data Science",
-      "seniority": "intern",
-      "domain": "technology",
-      "min_years_experience": 0,
-      "max_years_experience": null,
-      "required_skills": [
-        "excel",
-        "sql",
-        "python",
-        "power_bi",
-        "tableau",
-        "cloud_concepts"
-      ],
-      "nice_to_have": [],
-      "analysis_method": "llm",
-      "analysis_model": "openai/gpt-oss-20b",
-      "analysis_cached": true,
-      "experience_source": null,
-      "title": "Data Analyst Internship",
-      "company": "Spyrexo",
-      "location": "Remote (verify location eligibility)",
-      "score": 0.839,
-      "tier": 2,
-      "category": "Data Science",
-      "priority": "Primary",
-      "badge": "🥈",
-      "posted_at": "2026-12-12T04:55:36Z",
-      "posted_at_source": "approved_date",
-      "hours_ago": 117.1708,
-      "relative_time": "4 days ago",
-      "url": "https://unstop.com/internships/data-analyst-internship-spyrexo-1855890",
-      "direct_job_url": "https://unstop.com/internships/data-analyst-internship-spyrexo-1855890",
-      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Internship+Spyrexo&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-      "naukri_url": "https://www.naukri.com/data-analyst-internship-jobs-in-india",
-      "company_url": "https://unstop.com/internships/data-analyst-internship-spyrexo-1855890",
-      "source_type": "Unstop",
-      "source_domain": "unstop.com",
-      "company_job_verified": false,
-      "job_publisher": null,
-      "location_unverified": true,
-      "is_fresher": true,
-      "is_internship": true,
-      "matched_skills": [
-        "excel",
-        "sql",
-        "python",
-        "power_bi"
-      ],
-      "missing_skills": [
-        "tableau",
-        "cloud_concepts"
-      ],
-      "description": "Data Analyst Internship at Spyrexo. SPYREXO is hiring for Data Analyst Intern About the Company SPYREXO is seeking a Data Analyst Intern to support data-informed decisions through careful analysis, clear reporting, and practical insights. The internship offers an opportunity to w...",
-      "raw_description": "Data Analyst Internship at Spyrexo. SPYREXO is hiring for Data Analyst Intern About the Company SPYREXO is seeking a Data Analyst Intern to support data-informed decisions through careful analysis, clear reporting, and practical insights. The internship offers an opportunity to work with business data and contribute to analytical projects in a collaborative environment. This is a remote internship designed for engineering students graduating in 2027 or 2028. Responsibilities Collect, clean, validate, and organize datasets from relevant sources. Use Excel and SQL to explore data, answer business questions, and prepare reliable analyses. Build and maintain dashboards and visual reports using Power BI or Tableau. Use Python and cloud-based tools where appropriate to support analysis and data workflows. Summarize findings, identify trends, and communicate insights clearly to stakeholders. Requirements Currently pursuing an engineering degree and graduating in 2027 or 2028. Working knowledge of Excel, SQL, and Python, with familiarity in Power BI or Tableau and cloud concepts. Strong analytical thinking, attention to detail, and clear communication skills. Availability for a three-month internship.",
-      "contact_email": null,
-      "outreach_dm": null,
-      "is_post": false,
-      "post_author": null,
-      "deadline": "2026-12-25T00:00:00+05:30",
-      "end_date": "2026-12-25T00:00:00+05:30",
-      "semantic_skill_gap": {
-        "method": "template",
-        "fit_percentage": "84% Core Match",
-        "gap_percentage": "16% Skill Gap",
-        "gaps": [
-          {
-            "skill": "Causal Inference & Uplift Modeling",
-            "impact": "High Impact",
-            "category": "Experimentation",
-            "action": "Perform synthetic difference-in-differences or inverse probability weighting on a user churn dataset."
-          },
-          {
-            "skill": "A/B Testing Power Analysis & Sample Sizing",
-            "impact": "High Impact",
-            "category": "Product Analytics",
-            "action": "Simulate two-sample hypothesis testing in Python, calculating minimum detectable effect (MDE) and alpha/beta trade-offs."
-          },
-          {
-            "skill": "Advanced Feature Engineering & Imbalance",
-            "impact": "Medium Impact",
-            "category": "Modeling",
-            "action": "Implement SMOTE, Focal Loss, and Precision-Recall AUC curves for high-skew classification."
-          }
-        ],
-        "bridge_roadmap": "For Spyrexo's Data Analyst Internship: Construct an end-to-end user behavioral experiment simulation notebook in Python & SQL with synthetic A/B test results and statistical significance testing.",
-        "interview_talk_track": "I bridge the gap between predictive modeling and business impact by designing controlled hypothesis tests and estimating counterfactual treatment effects beyond standard correlation."
-      },
-      "skill_match_rate": 0.67,
-      "multi_source_urls": {
-        "general_india": {
-          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Internship+Spyrexo&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-          "Naukri": "https://www.naukri.com/data-analyst-internship-jobs-in-india?k=Data+Analyst+Internship+Spyrexo",
-          "Indeed India": "https://in.indeed.com/jobs?q=Data+Analyst+Internship+Spyrexo&l=India&fromage=1",
-          "Foundit": "https://www.foundit.in/srp/results?query=Data+Analyst+Internship+Spyrexo&locations=India",
-          "Glassdoor": "https://www.glassdoor.co.in/Job/india-data-analyst-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
-          "Shine": "https://www.shine.com/job-search/data-analyst-internship-jobs-in-india",
-          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Data+Analyst+Internship+Spyrexo"
-        },
-        "tech_startup": {
-          "Wellfound": "https://wellfound.com/jobs?role=Data+Analyst+Internship&location=India",
-          "Instahyre": "https://www.instahyre.com/jobs-search?search=Data+Analyst+Internship+Spyrexo",
-          "Cutshort": "https://cutshort.io/jobs?query=Data+Analyst+Internship",
-          "Hirist": "https://www.hirist.tech/search?keyword=Data+Analyst+Internship&exp=0-2",
-          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Data+Analyst+Internship"
-        },
-        "internships_freshers": {
-          "Internshala": "https://internshala.com/internships/data-analyst-internship-internship/",
-          "Unstop": "https://unstop.com/internships?keyword=Data+Analyst+Internship",
-          "LetsIntern": "https://www.letsintern.com/internships/data-analyst-internship-internships",
-          "Apna": "https://apna.co/jobs?q=Data+Analyst+Internship"
-        },
-        "data_analytics": {
-          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Data+Analyst+Internship",
-          "Kaggle Jobs": "https://www.kaggle.com/jobs",
-          "AIM Jobs": "https://analyticsindiamag.com/careers/",
-          "Data Elixir": "https://dataelixir.com/jobs"
-        },
-        "remote_global": {
-          "RemoteOK": "https://remoteok.com/remote-data-analyst-internship-jobs",
-          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Data+Analyst+Internship",
-          "Remotive": "https://remotive.com/remote-jobs?search=Data+Analyst+Internship",
-          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Data+Analyst+Internship",
-          "Otta": "https://app.otta.com/jobs"
-        },
-        "direct_company_portal": "https://www.google.com/search?q=Spyrexo+careers"
-      }
     }
   ],
   "stats": {
-    "total_jobs_evaluated": 17,
+    "total_jobs_evaluated": 18,
     "primary_matches": 13,
-    "secondary_matches": 2,
+    "secondary_matches": 3,
     "adjacent_matches": 2,
     "full_time_matches": 1,
-    "internship_matches": 16,
-    "last_sync": "2026-12-17T02:05:51Z"
+    "internship_matches": 17,
+    "last_sync": "2026-12-17T08:28:48Z"
   },
-  "total_jobs": 17,
-  "last_updated": "2026-12-17T02:05:51Z",
-  "last_remotive_sync": "2026-12-17T02:05Z",
-  "last_himalayas_sync": "2026-12-17T02:05Z",
+  "total_jobs": 18,
+  "last_updated": "2026-12-17T08:28:48Z",
+  "last_remotive_sync": "2026-12-17T08:27Z",
+  "last_himalayas_sync": "2026-12-17T08:27Z",
   "last_adzuna_sync": "2026-12-02T09:32Z",
   "last_jsearch_sync": "2026-12-02T09:32Z",
   "last_linkedin_sync": "2026-12-16T13:29Z",
-  "last_unstop_sync": "2026-12-17T02:05Z"
+  "last_unstop_sync": "2026-12-17T08:27Z"
 };
