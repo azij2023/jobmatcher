@@ -678,6 +678,148 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
   },
   "jobs": [
     {
+      "role_type": "data analyst internship",
+      "role_category": "Data Science",
+      "seniority": "intern",
+      "domain": "financial services",
+      "min_years_experience": 0,
+      "max_years_experience": null,
+      "required_skills": [
+        "excel",
+        "google_sheets",
+        "sql",
+        "basic_statistics",
+        "descriptive_analysis",
+        "data_visualization",
+        "power_bi",
+        "tableau",
+        "python",
+        "pandas"
+      ],
+      "nice_to_have": [
+        "power_query",
+        "dax",
+        "data_modeling",
+        "financial_reconciliation"
+      ],
+      "analysis_method": "llm",
+      "analysis_model": "openai/gpt-oss-20b",
+      "analysis_cached": false,
+      "experience_source": "publisher",
+      "title": "Data Analyst Internship",
+      "company": "ZeroNetPay",
+      "location": "Pune",
+      "score": 0.84,
+      "tier": 2,
+      "category": "Data Science",
+      "priority": "Primary",
+      "badge": "🥈",
+      "posted_at": "2026-12-20T14:26:44Z",
+      "posted_at_source": "approved_date",
+      "hours_ago": 1.3355,
+      "relative_time": "1 hours ago",
+      "url": "https://unstop.com/internships/data-analyst-internship-zeronetpay-1876255",
+      "direct_job_url": "https://unstop.com/internships/data-analyst-internship-zeronetpay-1876255",
+      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Internship+ZeroNetPay&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+      "naukri_url": "https://www.naukri.com/data-analyst-internship-jobs-in-india",
+      "company_url": "https://unstop.com/internships/data-analyst-internship-zeronetpay-1876255",
+      "source_type": "Unstop",
+      "source_domain": "unstop.com",
+      "company_job_verified": false,
+      "job_publisher": null,
+      "location_unverified": false,
+      "is_fresher": true,
+      "is_internship": true,
+      "matched_skills": [
+        "excel",
+        "sql",
+        "power_bi",
+        "python",
+        "pandas"
+      ],
+      "missing_skills": [
+        "google_sheets",
+        "basic_statistics",
+        "descriptive_analysis",
+        "data_visualization",
+        "tableau"
+      ],
+      "description": "Data Analyst Internship at ZeroNetPay. ZeroNetPay is hiring for Data Analyst Intern Internship Details: Unpaid internship (no stipend or salary). No application or training fees. Hybrid, primarily online/remote; in-person participation only by prior mutual agreement. Duration: 2 ...",
+      "raw_description": "Data Analyst Internship at ZeroNetPay. ZeroNetPay is hiring for Data Analyst Intern Internship Details: Unpaid internship (no stipend or salary). No application or training fees. Hybrid, primarily online/remote; in-person participation only by prior mutual agreement. Duration: 2 months. Role Overview: Turn transaction, merchant and operational datasets into reliable business insights. Work with public or synthetic financial data to identify performance trends, reconcile metrics and present clear recommendations through reports and dashboards. Key Responsibilities: Clean, validate and transform tabular datasets; document duplicates, missing values and data quality rules. Write SQL queries using joins, grouping, CTEs and window functions to produce reliable summaries. Define payment success rate, volume, failure reasons, retention or reconciliation KPIs with clear denominators and grain. Build interactive Power BI, Tableau or spreadsheet dashboards with filters, drill-downs and meaningful visualizations. Investigate trends and anomalies, distinguish evidence from assumptions and present actionable findings. Required Skills: Foundational Excel or Google Sheets and SQL; ability to validate totals and manipulate structured data. Basic statistics, percentages, descriptive analysis and data visualization. Knowledge of at least one BI tool or Python/pandas for data analysis. Ability to communicate findings clearly and document reproducible calculations. Preferred Qualifications: Power Query, DAX, Python, Tableau, data modeling or financial reconciliation knowledge. A dashboard, SQL project, notebook or case study backed by a dataset. Expected Deliverable: A reproducible dataset preparation workflow, SQL analysis, interactive dashboard and concise findings report with verified KPIs. Eligibility and Application: Freshers, students, graduates may apply. Academic and personal projects are accepted. Engagement Terms: No stipend or salary is offered; future employment is not guaranteed. In-person participation, if required, will be mutually agreed in advance. Fresher eligible (Unstop eligibility tag).",
+      "contact_email": null,
+      "outreach_dm": null,
+      "is_post": false,
+      "post_author": null,
+      "deadline": "2027-01-03T12:00:24+05:30",
+      "end_date": "2027-01-03T12:00:24+05:30",
+      "semantic_skill_gap": {
+        "method": "template",
+        "fit_percentage": "84% Core Match",
+        "gap_percentage": "16% Skill Gap",
+        "gaps": [
+          {
+            "skill": "Causal Inference & Uplift Modeling",
+            "impact": "High Impact",
+            "category": "Experimentation",
+            "action": "Perform synthetic difference-in-differences or inverse probability weighting on a user churn dataset."
+          },
+          {
+            "skill": "A/B Testing Power Analysis & Sample Sizing",
+            "impact": "High Impact",
+            "category": "Product Analytics",
+            "action": "Simulate two-sample hypothesis testing in Python, calculating minimum detectable effect (MDE) and alpha/beta trade-offs."
+          },
+          {
+            "skill": "Advanced Feature Engineering & Imbalance",
+            "impact": "Medium Impact",
+            "category": "Modeling",
+            "action": "Implement SMOTE, Focal Loss, and Precision-Recall AUC curves for high-skew classification."
+          }
+        ],
+        "bridge_roadmap": "For ZeroNetPay's Data Analyst Internship: Construct an end-to-end user behavioral experiment simulation notebook in Python & SQL with synthetic A/B test results and statistical significance testing.",
+        "interview_talk_track": "I bridge the gap between predictive modeling and business impact by designing controlled hypothesis tests and estimating counterfactual treatment effects beyond standard correlation."
+      },
+      "skill_match_rate": 0.5,
+      "multi_source_urls": {
+        "general_india": {
+          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Internship+ZeroNetPay&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+          "Naukri": "https://www.naukri.com/data-analyst-internship-jobs-in-india?k=Data+Analyst+Internship+ZeroNetPay",
+          "Indeed India": "https://in.indeed.com/jobs?q=Data+Analyst+Internship+ZeroNetPay&l=India&fromage=1",
+          "Foundit": "https://www.foundit.in/srp/results?query=Data+Analyst+Internship+ZeroNetPay&locations=India",
+          "Glassdoor": "https://www.glassdoor.co.in/Job/india-data-analyst-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
+          "Shine": "https://www.shine.com/job-search/data-analyst-internship-jobs-in-india",
+          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Data+Analyst+Internship+ZeroNetPay"
+        },
+        "tech_startup": {
+          "Wellfound": "https://wellfound.com/jobs?role=Data+Analyst+Internship&location=India",
+          "Instahyre": "https://www.instahyre.com/jobs-search?search=Data+Analyst+Internship+ZeroNetPay",
+          "Cutshort": "https://cutshort.io/jobs?query=Data+Analyst+Internship",
+          "Hirist": "https://www.hirist.tech/search?keyword=Data+Analyst+Internship&exp=0-2",
+          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Data+Analyst+Internship"
+        },
+        "internships_freshers": {
+          "Internshala": "https://internshala.com/internships/data-analyst-internship-internship/",
+          "Unstop": "https://unstop.com/internships?keyword=Data+Analyst+Internship",
+          "LetsIntern": "https://www.letsintern.com/internships/data-analyst-internship-internships",
+          "Apna": "https://apna.co/jobs?q=Data+Analyst+Internship"
+        },
+        "data_analytics": {
+          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Data+Analyst+Internship",
+          "Kaggle Jobs": "https://www.kaggle.com/jobs",
+          "AIM Jobs": "https://analyticsindiamag.com/careers/",
+          "Data Elixir": "https://dataelixir.com/jobs"
+        },
+        "remote_global": {
+          "RemoteOK": "https://remoteok.com/remote-data-analyst-internship-jobs",
+          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Data+Analyst+Internship",
+          "Remotive": "https://remotive.com/remote-jobs?search=Data+Analyst+Internship",
+          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Data+Analyst+Internship",
+          "Otta": "https://app.otta.com/jobs"
+        },
+        "direct_company_portal": "https://www.google.com/search?q=ZeroNetPay+careers"
+      }
+    },
+    {
       "role_type": "data analyst",
       "role_category": "data science",
       "seniority": "junior",
@@ -697,7 +839,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       ],
       "analysis_method": "llm",
       "analysis_model": "openai/gpt-oss-20b",
-      "analysis_cached": false,
+      "analysis_cached": true,
       "experience_source": "publisher",
       "title": "Data Analyst",
       "company": "Vitrina.AI",
@@ -709,8 +851,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-20T10:00:19Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 0.4545,
-      "relative_time": "27 minutes ago",
+      "hours_ago": 5.7758,
+      "relative_time": "5 hours ago",
       "url": "https://unstop.com/jobs/data-analyst-vitrinaai-1875538",
       "direct_job_url": "https://unstop.com/jobs/data-analyst-vitrinaai-1875538",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Vitrina.AI&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -845,8 +987,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-19T15:18:25Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 19.1528,
-      "relative_time": "19 hours ago",
+      "hours_ago": 24.4741,
+      "relative_time": "1 days ago",
       "url": "https://unstop.com/internships/data-analyst-internship-talentcv-1874596",
       "direct_job_url": "https://unstop.com/internships/data-analyst-internship-talentcv-1874596",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Internship+TalentCV&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -948,35 +1090,44 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       }
     },
     {
-      "role_type": "data science and machine learning intern",
+      "role_type": "data_science_and_machine_learning_intern",
       "role_category": "Data Science",
       "seniority": "intern",
-      "domain": "information technology",
+      "domain": "Information Technology / Data Science",
       "min_years_experience": 0,
-      "max_years_experience": null,
+      "max_years_experience": 0,
       "required_skills": [
         "python",
         "statistics",
         "data_analysis",
-        "machine_learning"
+        "machine_learning",
+        "data_cleaning",
+        "data_preparation",
+        "model_evaluation",
+        "logical_thinking",
+        "problem_solving",
+        "attention_to_detail",
+        "willingness_to_learn",
+        "communication",
+        "collaboration"
       ],
       "nice_to_have": [],
       "analysis_method": "llm",
       "analysis_model": "openai/gpt-oss-20b",
-      "analysis_cached": true,
+      "analysis_cached": false,
       "experience_source": "publisher",
       "title": "Data Science and Machine Learning Internship",
       "company": "Bharat Academix",
       "location": "Bangalore, Chennai, Delhi, Hyderabad",
-      "score": 0.916,
+      "score": 0.776,
       "tier": 2,
       "category": "Data Science",
       "priority": "Primary",
       "badge": "🥈",
       "posted_at": "2026-12-18T12:15:08Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 46.2075,
-      "relative_time": "1 days ago",
+      "hours_ago": 51.5288,
+      "relative_time": "2 days ago",
       "url": "https://unstop.com/internships/data-science-and-machine-learning-internship-bharat-academix-1872307",
       "direct_job_url": "https://unstop.com/internships/data-science-and-machine-learning-internship-bharat-academix-1872307",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Science+and+Machine+Learning+Internship+Bharat+Academix&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -992,13 +1143,22 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "matched_skills": [
         "python",
         "statistics",
-        "machine_learning"
+        "machine_learning",
+        "problem_solving",
+        "communication"
       ],
       "missing_skills": [
-        "data_analysis"
+        "data_analysis",
+        "data_cleaning",
+        "data_preparation",
+        "model_evaluation",
+        "logical_thinking",
+        "attention_to_detail",
+        "willingness_to_learn",
+        "collaboration"
       ],
-      "description": "Data Science and Machine Learning Internship at Bharat Academix. Bharat Academix is Hiring: Data Science and Machine Learning Intern All interested candidates must fill out the Google Form to complete their application. Submission of this form is mandatory for consideration. Appl...",
-      "raw_description": "Data Science and Machine Learning Internship at Bharat Academix. Bharat Academix is Hiring: Data Science and Machine Learning Intern All interested candidates must fill out the Google Form to complete their application. Submission of this form is mandatory for consideration. Apply Here: https://forms.gle/LBzsStFqFHmJKb8w6 About the Company Bharat Academix is seeking a motivated Data Science and Machine Learning Intern to contribute to practical, data-driven initiatives. This internship provides undergraduate students and freshers with an opportunity to apply analytical thinking, develop technical skills, and gain hands-on experience working with real-world datasets and machine learning techniques. Responsibilities Collect, clean, organize, and analyze datasets to identify meaningful patterns and insights. Assist in preparing data for experiments and supporting the development and evaluation of machine learning models. Document analytical methods, results, and observations clearly for the team. Collaborate with colleagues to translate project requirements into measurable data tasks. Present analytical findings and contribute to data-driven decision-making. Requirements Undergraduate students and freshers interested in Data Science and Machine Learning. Basic understanding of Python, statistics, data analysis, or machine learning is preferred. Strong logical thinking and problem-solving abilities. Attention to detail and willingness to learn new technologies. Good communication and collaboration skills. Internship Details Position: Data Science and Machine Learning Intern Location: Delhi, Chennai, Bangalore, or Hyderabad Duration: 2 Months Monthly Stipend: ₹35,000 Eligibility: Undergraduate Students and Freshers Industry: Information Technology / Data Science For queries regarding this opportunity, contact the Bharat Academix Careers Team at careers@bharatacademix.com . Join Bharat Academix and gain practical experience in Data Science and Machine Learning! Fresher eligible (Unstop eligibility tag).",
+      "description": "Data Science and Machine Learning Internship at Bharat Academix. Bharat Academix is Hiring: Data Science and Machine Learning Intern All interested candidates must fill out the Google Form to complete their application. Submission of this form is mandatory for consideration. Abou...",
+      "raw_description": "Data Science and Machine Learning Internship at Bharat Academix. Bharat Academix is Hiring: Data Science and Machine Learning Intern All interested candidates must fill out the Google Form to complete their application. Submission of this form is mandatory for consideration. About the Company Bharat Academix is seeking a motivated Data Science and Machine Learning Intern to contribute to practical, data-driven initiatives. This internship provides undergraduate students and freshers with an opportunity to apply analytical thinking, develop technical skills, and gain hands-on experience working with real-world datasets and machine learning techniques. Responsibilities Collect, clean, organize, and analyze datasets to identify meaningful patterns and insights. Assist in preparing data for experiments and supporting the development and evaluation of machine learning models. Document analytical methods, results, and observations clearly for the team. Collaborate with colleagues to translate project requirements into measurable data tasks. Present analytical findings and contribute to data-driven decision-making. Requirements Undergraduate students and freshers interested in Data Science and Machine Learning. Basic understanding of Python, statistics, data analysis, or machine learning is preferred. Strong logical thinking and problem-solving abilities. Attention to detail and willingness to learn new technologies. Good communication and collaboration skills. Internship Details Position: Data Science and Machine Learning Intern Location: Delhi, Chennai, Bangalore, or Hyderabad Duration: 2 Months Monthly Stipend: ₹35,000 Eligibility: Undergraduate Students and Freshers Industry: Information Technology / Data Science For queries regarding this opportunity, contact the Bharat Academix Careers Team at careers@bharatacademix.com . Join Bharat Academix and gain practical experience in Data Science and Machine Learning! Fresher eligible (Unstop eligibility tag).",
       "contact_email": null,
       "outreach_dm": null,
       "is_post": false,
@@ -1007,8 +1167,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "end_date": "2027-01-09T21:00:00+05:30",
       "semantic_skill_gap": {
         "method": "template",
-        "fit_percentage": "92% Core Match",
-        "gap_percentage": "8% Skill Gap",
+        "fit_percentage": "78% Core Match",
+        "gap_percentage": "22% Skill Gap",
         "gaps": [
           {
             "skill": "Causal Inference & Uplift Modeling",
@@ -1032,7 +1192,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
         "bridge_roadmap": "For Bharat Academix's Data Science and Machine Learning Internship: Construct an end-to-end user behavioral experiment simulation notebook in Python & SQL with synthetic A/B test results and statistical significance testing.",
         "interview_talk_track": "I bridge the gap between predictive modeling and business impact by designing controlled hypothesis tests and estimating counterfactual treatment effects beyond standard correlation."
       },
-      "skill_match_rate": 0.75,
+      "skill_match_rate": 0.38,
       "multi_source_urls": {
         "general_india": {
           "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Data+Science+and+Machine+Learning+Internship+Bharat+Academix&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -1117,8 +1277,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "8",
       "posted_at": "2026-12-18T11:37:15Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 46.8389,
-      "relative_time": "1 days ago",
+      "hours_ago": 52.1602,
+      "relative_time": "2 days ago",
       "url": "https://unstop.com/internships/ai-engineer-internship-solvusai-technologies-1872001",
       "direct_job_url": "https://unstop.com/internships/ai-engineer-internship-solvusai-technologies-1872001",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=AI+Engineer+Internship+SolvusAI+Technologies&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -1248,7 +1408,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       ],
       "analysis_method": "llm",
       "analysis_model": "openai/gpt-oss-20b",
-      "analysis_cached": false,
+      "analysis_cached": true,
       "experience_source": "publisher",
       "title": "Data Science Internship",
       "company": "PrepLinc",
@@ -1260,7 +1420,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-17T18:28:29Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 63.985,
+      "hours_ago": 69.3063,
       "relative_time": "2 days ago",
       "url": "https://unstop.com/internships/data-science-internship-preplinc-ai-1870997",
       "direct_job_url": "https://unstop.com/internships/data-science-internship-preplinc-ai-1870997",
@@ -1412,7 +1572,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "8",
       "posted_at": "2026-12-17T17:30:10Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 64.957,
+      "hours_ago": 70.2783,
       "relative_time": "2 days ago",
       "url": "https://unstop.com/internships/machine-learning-engineer-internship-fortune-analytics-1870932",
       "direct_job_url": "https://unstop.com/internships/machine-learning-engineer-internship-fortune-analytics-1870932",
@@ -1550,7 +1710,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-17T16:52:09Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 65.5906,
+      "hours_ago": 70.9119,
       "relative_time": "2 days ago",
       "url": "https://unstop.com/internships/data-analytics-internship-zenotalent-1870914",
       "direct_job_url": "https://unstop.com/internships/data-analytics-internship-zenotalent-1870914",
@@ -1687,7 +1847,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-16T19:32:39Z",
       "posted_at_source": "updated_at",
-      "hours_ago": 86.9156,
+      "hours_ago": 92.2369,
       "relative_time": "3 days ago",
       "url": "https://himalayas.app/companies/cloud-counselage-pvt-ltd/jobs/data-science-intern?utm_source=api",
       "direct_job_url": "https://himalayas.app/companies/cloud-counselage-pvt-ltd/jobs/data-science-intern?utm_source=api",
@@ -1826,7 +1986,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "8",
       "posted_at": "2026-12-16T18:53:46Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 87.5636,
+      "hours_ago": 92.8849,
       "relative_time": "3 days ago",
       "url": "https://unstop.com/internships/ai-engineer-internship-prexora-media-1868608",
       "direct_job_url": "https://unstop.com/internships/ai-engineer-internship-prexora-media-1868608",
@@ -1959,7 +2119,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-16T17:20:32Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 89.1175,
+      "hours_ago": 94.4388,
       "relative_time": "3 days ago",
       "url": "https://unstop.com/internships/data-analytics-internship-naismith-innovations-1868498",
       "direct_job_url": "https://unstop.com/internships/data-analytics-internship-naismith-innovations-1868498",
@@ -1992,8 +2152,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "outreach_dm": null,
       "is_post": false,
       "post_author": null,
-      "deadline": "2026-12-30T00:00:00+05:30",
-      "end_date": "2026-12-30T00:00:00+05:30",
+      "deadline": "2027-01-20T17:32:00+05:30",
+      "end_date": "2027-01-20T17:32:00+05:30",
       "semantic_skill_gap": {
         "method": "template",
         "fit_percentage": "70% Core Match",
@@ -2111,7 +2271,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-16T17:15:06Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 89.2081,
+      "hours_ago": 94.5294,
       "relative_time": "3 days ago",
       "url": "https://unstop.com/internships/data-analytics-internship-springer-capital-1868461",
       "direct_job_url": "https://unstop.com/internships/data-analytics-internship-springer-capital-1868461",
@@ -2253,8 +2413,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "9",
       "posted_at": "2026-12-16T12:32:55Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 93.9111,
-      "relative_time": "3 days ago",
+      "hours_ago": 99.2324,
+      "relative_time": "4 days ago",
       "url": "https://unstop.com/jobs/data-associate-systematizeha-1867967",
       "direct_job_url": "https://unstop.com/jobs/data-associate-systematizeha-1867967",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Associate+SystematizeHA&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -2388,8 +2548,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "9",
       "posted_at": "2026-12-16T12:03:12Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 94.4064,
-      "relative_time": "3 days ago",
+      "hours_ago": 99.7277,
+      "relative_time": "4 days ago",
       "url": "https://unstop.com/internships/data-automation-internship-springer-capital-1868079",
       "direct_job_url": "https://unstop.com/internships/data-automation-internship-springer-capital-1868079",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Automation+Internship+Springer+Capital&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -2488,142 +2648,6 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
         },
         "direct_company_portal": "https://www.google.com/search?q=Springer+Capital+careers"
       }
-    },
-    {
-      "role_type": "business strategy & operations intern",
-      "role_category": "strategy / programs",
-      "seniority": "intern",
-      "min_years_experience": 0,
-      "max_years_experience": null,
-      "required_skills": [
-        "ms_excel",
-        "powerpoint",
-        "market_research",
-        "data_analysis",
-        "communication",
-        "presentation",
-        "organization",
-        "collaboration"
-      ],
-      "nice_to_have": [
-        "mba",
-        "pgdm"
-      ],
-      "domain": "agriculture",
-      "analysis_method": "llm",
-      "analysis_cached": true,
-      "experience_source": "publisher",
-      "title": "Business Strategy & Operations Internship",
-      "company": "Doodhvale Farms",
-      "location": "Gurgaon",
-      "score": 0.671,
-      "tier": 6,
-      "category": "Strategy / Programs",
-      "priority": "Primary",
-      "badge": "6",
-      "posted_at": "2026-12-15T13:46:34Z",
-      "posted_at_source": "approved_date",
-      "hours_ago": 116.6836,
-      "relative_time": "4 days ago",
-      "url": "https://unstop.com/internships/business-strategy-operations-internship-doodhvale-farms-1865745",
-      "direct_job_url": "https://unstop.com/internships/business-strategy-operations-internship-doodhvale-farms-1865745",
-      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Business+Strategy+%26+Operations+Internship+Doodhvale+Farms&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-      "naukri_url": "https://www.naukri.com/business-strategy-operations-internship-jobs-in-india",
-      "company_url": "https://unstop.com/internships/business-strategy-operations-internship-doodhvale-farms-1865745",
-      "source_type": "Unstop",
-      "source_domain": "unstop.com",
-      "company_job_verified": false,
-      "job_publisher": null,
-      "location_unverified": false,
-      "is_fresher": true,
-      "is_internship": true,
-      "matched_skills": [
-        "communication"
-      ],
-      "missing_skills": [
-        "ms_excel",
-        "powerpoint",
-        "market_research",
-        "data_analysis",
-        "presentation",
-        "organization",
-        "collaboration"
-      ],
-      "description": "Business Strategy & Operations Internship at Doodhvale Farms. Doodhvale Farms is hiring for Business Strategy & Operations Intern About the Company Doodhvale Farms is seeking a Business Strategy & Operations Intern to support practical, data-informed decisions across business pla...",
-      "raw_description": "Business Strategy & Operations Internship at Doodhvale Farms. Doodhvale Farms is hiring for Business Strategy & Operations Intern About the Company Doodhvale Farms is seeking a Business Strategy & Operations Intern to support practical, data-informed decisions across business planning and day-to-day operations. This in-office opportunity is based in Gurgaon and is designed for candidates interested in how strategic priorities translate into measurable execution. The six-month internship offers a monthly stipend of ₹12,000–₹15,000. Responsibilities Support business strategy and operations projects by gathering information, structuring analysis, and preparing clear recommendations. Conduct market research to understand customer needs, industry developments, and relevant business opportunities. Organise and analyse data using MS Excel, identify useful trends, and communicate findings to the team. Prepare concise presentations and updates in PowerPoint to help stakeholders review progress and make decisions. Coordinate with colleagues to track operational priorities, document processes, and follow through on agreed actions. Requirements Currently in the final year of a programme or pursuing a master’s degree, or a recent graduate from a recognised college or university. MBA or PGDM candidates are preferred; applicants from other academic backgrounds are welcome. Demonstrated interest in business strategy, operations, research, or analysis, with strong communication and presentation abilities. Comfort using MS Excel and PowerPoint, attention to detail, and the ability to organise work and collaborate effectively. Willingness to work in-office in Gurgaon throughout the internship period. Fresher eligible (Unstop eligibility tag).",
-      "contact_email": null,
-      "outreach_dm": null,
-      "is_post": false,
-      "post_author": null,
-      "deadline": "2026-12-29T00:00:00+05:30",
-      "end_date": "2026-12-29T00:00:00+05:30",
-      "semantic_skill_gap": {
-        "method": "template",
-        "fit_percentage": "70% Core Match",
-        "gap_percentage": "30% Skill Gap",
-        "gaps": [
-          {
-            "skill": "3-Statement Financial & Unit Economics Modeling",
-            "impact": "High Impact",
-            "category": "Financial Analysis",
-            "action": "Build a dynamic Excel DCF / Unit Economics model tracking CAC, LTV, payback period, and contribution margin."
-          },
-          {
-            "skill": "Market Sizing & TAM Estimation (Top-Down/Bottom-Up)",
-            "impact": "Medium Impact",
-            "category": "Market Intelligence",
-            "action": "Calculate Total Addressable Market (TAM) for a new vertical with verifiable census and commerce benchmarks."
-          },
-          {
-            "skill": "Executive Board Deck & Memo Synthesis",
-            "impact": "High Impact",
-            "category": "Executive Communication",
-            "action": "Draft an executive 5-slide strategy proposal recommending a market expansion with risk mitigation scenarios."
-          }
-        ],
-        "bridge_roadmap": "For Doodhvale Farms's Business Strategy & Operations Internship: Create an end-to-end merchant growth unit economics model in Excel with automated sensitivity tables and a 5-slide strategy synthesis deck.",
-        "interview_talk_track": "I bridge data pipelines and executive decision-making by distilling complex transactional metrics into clear unit economics, sensitivity curves, and strategic board presentations."
-      },
-      "analysis_model": "openai/gpt-oss-20b",
-      "skill_match_rate": 0.12,
-      "multi_source_urls": {
-        "general_india": {
-          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Business+Strategy+%26+Operations+Internship+Doodhvale+Farms&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-          "Naukri": "https://www.naukri.com/business-strategy-operations-internship-jobs-in-india?k=Business+Strategy+%26+Operations+Internship+Doodhvale+Farms",
-          "Indeed India": "https://in.indeed.com/jobs?q=Business+Strategy+%26+Operations+Internship+Doodhvale+Farms&l=India&fromage=1",
-          "Foundit": "https://www.foundit.in/srp/results?query=Business+Strategy+%26+Operations+Internship+Doodhvale+Farms&locations=India",
-          "Glassdoor": "https://www.glassdoor.co.in/Job/india-business-strategy-operations-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
-          "Shine": "https://www.shine.com/job-search/business-strategy-operations-internship-jobs-in-india",
-          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Business+Strategy+%26+Operations+Internship+Doodhvale+Farms"
-        },
-        "tech_startup": {
-          "Wellfound": "https://wellfound.com/jobs?role=Business+Strategy+%26+Operations+Internship&location=India",
-          "Instahyre": "https://www.instahyre.com/jobs-search?search=Business+Strategy+%26+Operations+Internship+Doodhvale+Farms",
-          "Cutshort": "https://cutshort.io/jobs?query=Business+Strategy+%26+Operations+Internship",
-          "Hirist": "https://www.hirist.tech/search?keyword=Business+Strategy+%26+Operations+Internship&exp=0-2",
-          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Business+Strategy+%26+Operations+Internship"
-        },
-        "internships_freshers": {
-          "Internshala": "https://internshala.com/internships/business-strategy-operations-internship-internship/",
-          "Unstop": "https://unstop.com/internships?keyword=Business+Strategy+%26+Operations+Internship",
-          "LetsIntern": "https://www.letsintern.com/internships/business-strategy-operations-internship-internships",
-          "Apna": "https://apna.co/jobs?q=Business+Strategy+%26+Operations+Internship"
-        },
-        "data_analytics": {
-          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Business+Strategy+%26+Operations+Internship",
-          "Kaggle Jobs": "https://www.kaggle.com/jobs",
-          "AIM Jobs": "https://analyticsindiamag.com/careers/",
-          "Data Elixir": "https://dataelixir.com/jobs"
-        },
-        "remote_global": {
-          "RemoteOK": "https://remoteok.com/remote-business-strategy-operations-internship-jobs",
-          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Business+Strategy+%26+Operations+Internship",
-          "Remotive": "https://remotive.com/remote-jobs?search=Business+Strategy+%26+Operations+Internship",
-          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Business+Strategy+%26+Operations+Internship",
-          "Otta": "https://app.otta.com/jobs"
-        },
-        "direct_company_portal": "https://www.google.com/search?q=Doodhvale+Farms+careers"
-      }
     }
   ],
   "stats": {
@@ -2633,14 +2657,14 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
     "adjacent_matches": 2,
     "full_time_matches": 1,
     "internship_matches": 13,
-    "last_sync": "2026-12-20T10:27:35Z"
+    "last_sync": "2026-12-20T15:46:51Z"
   },
   "total_jobs": 14,
-  "last_updated": "2026-12-20T10:27:35Z",
-  "last_remotive_sync": "2026-12-20T10:26Z",
-  "last_himalayas_sync": "2026-12-20T10:26Z",
+  "last_updated": "2026-12-20T15:46:51Z",
+  "last_remotive_sync": "2026-12-20T15:46Z",
+  "last_himalayas_sync": "2026-12-20T15:46Z",
   "last_adzuna_sync": "2026-12-02T09:32Z",
   "last_jsearch_sync": "2026-12-02T09:32Z",
   "last_linkedin_sync": "2026-12-20T10:26Z",
-  "last_unstop_sync": "2026-12-20T10:26Z"
+  "last_unstop_sync": "2026-12-20T15:46Z"
 };
