@@ -678,6 +678,136 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
   },
   "jobs": [
     {
+      "role_type": "data analyst",
+      "role_category": "data science",
+      "seniority": "junior",
+      "domain": "media_and_entertainment",
+      "min_years_experience": 0,
+      "max_years_experience": 2,
+      "required_skills": [
+        "sql",
+        "excel",
+        "power_bi",
+        "tableau",
+        "looker"
+      ],
+      "nice_to_have": [
+        "python",
+        "r"
+      ],
+      "analysis_method": "llm",
+      "analysis_model": "openai/gpt-oss-20b",
+      "analysis_cached": false,
+      "experience_source": "publisher",
+      "title": "Data Analyst",
+      "company": "Vitrina.AI",
+      "location": "Remote (verify location eligibility)",
+      "score": 0.848,
+      "tier": 2,
+      "category": "Data Science",
+      "priority": "Primary",
+      "badge": "🥈",
+      "posted_at": "2026-12-20T10:00:19Z",
+      "posted_at_source": "approved_date",
+      "hours_ago": 0.4545,
+      "relative_time": "27 minutes ago",
+      "url": "https://unstop.com/jobs/data-analyst-vitrinaai-1875538",
+      "direct_job_url": "https://unstop.com/jobs/data-analyst-vitrinaai-1875538",
+      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Vitrina.AI&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+      "naukri_url": "https://www.naukri.com/data-analyst-jobs-in-india",
+      "company_url": "https://unstop.com/jobs/data-analyst-vitrinaai-1875538",
+      "source_type": "Unstop",
+      "source_domain": "unstop.com",
+      "company_job_verified": false,
+      "job_publisher": null,
+      "location_unverified": true,
+      "is_fresher": true,
+      "is_internship": false,
+      "matched_skills": [
+        "sql",
+        "excel",
+        "power_bi"
+      ],
+      "missing_skills": [
+        "tableau",
+        "looker"
+      ],
+      "description": "Data Analyst at Vitrina.AI. Vitrina.AI is hiring for the role of Data Analyst Selection Criteria: Insight quality: Interesting, not obvious Analysis: Sound way of getting to the number Accuracy: Numbers you can stand behind Clarity: Concise, structured and easy to follow Role Det...",
+      "raw_description": "Data Analyst at Vitrina.AI. Vitrina.AI is hiring for the role of Data Analyst Selection Criteria: Insight quality: Interesting, not obvious Analysis: Sound way of getting to the number Accuracy: Numbers you can stand behind Clarity: Concise, structured and easy to follow Role Details: Title: Data Analyst Company: Vitrina.AI Location: Remote Work mode: Remote Experience: 0–2 years (freshers welcome) About Vitrina and the Role: Vitrina.AI is an intelligence platform for the global film, TV and streaming supply chain, with VIQI, our AI assistant, at its center. As Data Analyst, you'll turn our industry data into numbers and dashboards teams rely on. What You'll Do: Analyze platform and industry data Write SQL queries and build dashboards Support product, sales and research with data Spot and fix data quality issues Present findings clearly What We're Looking For: Strong SQL and Excel skills Experience with Power BI, Tableau or Looker Python or R is a plus Ability to tell a story with data Interest in media or entertainment Fresher eligible (Unstop eligibility tag).",
+      "contact_email": null,
+      "outreach_dm": null,
+      "is_post": false,
+      "post_author": null,
+      "deadline": "2027-01-03T00:00:00+05:30",
+      "end_date": "2027-01-03T00:00:00+05:30",
+      "semantic_skill_gap": {
+        "method": "template",
+        "fit_percentage": "85% Core Match",
+        "gap_percentage": "15% Skill Gap",
+        "gaps": [
+          {
+            "skill": "Causal Inference & Uplift Modeling",
+            "impact": "High Impact",
+            "category": "Experimentation",
+            "action": "Perform synthetic difference-in-differences or inverse probability weighting on a user churn dataset."
+          },
+          {
+            "skill": "A/B Testing Power Analysis & Sample Sizing",
+            "impact": "High Impact",
+            "category": "Product Analytics",
+            "action": "Simulate two-sample hypothesis testing in Python, calculating minimum detectable effect (MDE) and alpha/beta trade-offs."
+          },
+          {
+            "skill": "Advanced Feature Engineering & Imbalance",
+            "impact": "Medium Impact",
+            "category": "Modeling",
+            "action": "Implement SMOTE, Focal Loss, and Precision-Recall AUC curves for high-skew classification."
+          }
+        ],
+        "bridge_roadmap": "For Vitrina.AI's Data Analyst: Construct an end-to-end user behavioral experiment simulation notebook in Python & SQL with synthetic A/B test results and statistical significance testing.",
+        "interview_talk_track": "I bridge the gap between predictive modeling and business impact by designing controlled hypothesis tests and estimating counterfactual treatment effects beyond standard correlation."
+      },
+      "skill_match_rate": 0.6,
+      "multi_source_urls": {
+        "general_india": {
+          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Vitrina+A.I.&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+          "Naukri": "https://www.naukri.com/data-analyst-jobs-in-india?k=Data+Analyst+Vitrina+A.I.",
+          "Indeed India": "https://in.indeed.com/jobs?q=Data+Analyst+Vitrina+A.I.&l=India&fromage=1",
+          "Foundit": "https://www.foundit.in/srp/results?query=Data+Analyst+Vitrina+A.I.&locations=India",
+          "Glassdoor": "https://www.glassdoor.co.in/Job/india-data-analyst-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
+          "Shine": "https://www.shine.com/job-search/data-analyst-jobs-in-india",
+          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Data+Analyst+Vitrina+A.I."
+        },
+        "tech_startup": {
+          "Wellfound": "https://wellfound.com/jobs?role=Data+Analyst&location=India",
+          "Instahyre": "https://www.instahyre.com/jobs-search?search=Data+Analyst+Vitrina+A.I.",
+          "Cutshort": "https://cutshort.io/jobs?query=Data+Analyst",
+          "Hirist": "https://www.hirist.tech/search?keyword=Data+Analyst&exp=0-2",
+          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Data+Analyst"
+        },
+        "internships_freshers": {
+          "Internshala": "https://internshala.com/internships/data-analyst-internship/",
+          "Unstop": "https://unstop.com/internships?keyword=Data+Analyst",
+          "LetsIntern": "https://www.letsintern.com/internships/data-analyst-internships",
+          "Apna": "https://apna.co/jobs?q=Data+Analyst"
+        },
+        "data_analytics": {
+          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Data+Analyst",
+          "Kaggle Jobs": "https://www.kaggle.com/jobs",
+          "AIM Jobs": "https://analyticsindiamag.com/careers/",
+          "Data Elixir": "https://dataelixir.com/jobs"
+        },
+        "remote_global": {
+          "RemoteOK": "https://remoteok.com/remote-data-analyst-jobs",
+          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Data+Analyst",
+          "Remotive": "https://remotive.com/remote-jobs?search=Data+Analyst",
+          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Data+Analyst",
+          "Otta": "https://app.otta.com/jobs"
+        },
+        "direct_company_portal": "https://www.google.com/search?q=Vitrina+A.I.+careers"
+      }
+    },
+    {
       "role_type": "data analyst internship",
       "role_category": "data science",
       "seniority": "intern",
@@ -715,8 +845,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-19T15:18:25Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 13.4653,
-      "relative_time": "13 hours ago",
+      "hours_ago": 19.1528,
+      "relative_time": "19 hours ago",
       "url": "https://unstop.com/internships/data-analyst-internship-talentcv-1874596",
       "direct_job_url": "https://unstop.com/internships/data-analyst-internship-talentcv-1874596",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Internship+TalentCV&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -818,137 +948,6 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       }
     },
     {
-      "role_type": "Data Analyst",
-      "role_category": "Data Science",
-      "seniority": "fresher",
-      "domain": "media_and_entertainment",
-      "min_years_experience": 0,
-      "max_years_experience": 3,
-      "required_skills": [
-        "sql",
-        "excel",
-        "power_bi",
-        "tableau",
-        "looker"
-      ],
-      "nice_to_have": [
-        "python",
-        "r",
-        "data_storytelling"
-      ],
-      "analysis_method": "llm",
-      "analysis_model": "openai/gpt-oss-20b",
-      "analysis_cached": true,
-      "experience_source": "publisher",
-      "title": "Data Analyst",
-      "company": "Vitrina A.I.",
-      "location": "Mumbai",
-      "score": 0.888,
-      "tier": 2,
-      "category": "Data Science",
-      "priority": "Primary",
-      "badge": "🥈",
-      "posted_at": "2026-12-18T14:48:17Z",
-      "posted_at_source": "approved_date",
-      "hours_ago": 37.9675,
-      "relative_time": "1 days ago",
-      "url": "https://unstop.com/jobs/data-analyst-vitrina-ai-1872844",
-      "direct_job_url": "https://unstop.com/jobs/data-analyst-vitrina-ai-1872844",
-      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Vitrina+A.I.&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-      "naukri_url": "https://www.naukri.com/data-analyst-jobs-in-india",
-      "company_url": "https://unstop.com/jobs/data-analyst-vitrina-ai-1872844",
-      "source_type": "Unstop",
-      "source_domain": "unstop.com",
-      "company_job_verified": false,
-      "job_publisher": null,
-      "location_unverified": false,
-      "is_fresher": true,
-      "is_internship": false,
-      "matched_skills": [
-        "sql",
-        "excel",
-        "power_bi"
-      ],
-      "missing_skills": [
-        "tableau",
-        "looker"
-      ],
-      "description": "Data Analyst at Vitrina A.I.. Vitrina.AI is hiring for the role of Data Analyst! About the Company & Role Vitrina.AI is an intelligence platform for the global film, TV, and streaming supply chain, with VIQI, its AI assistant, at its center. As a Data Analyst, you'll turn industr...",
-      "raw_description": "Data Analyst at Vitrina A.I.. Vitrina.AI is hiring for the role of Data Analyst! About the Company & Role Vitrina.AI is an intelligence platform for the global film, TV, and streaming supply chain, with VIQI, its AI assistant, at its center. As a Data Analyst, you'll turn industry data into numbers and dashboards that teams rely on. Responsibilities of the Candidate Analyse platform and industry data. Write SQL queries and build dashboards. Support product, sales, and research teams with data. Identify and fix data quality issues. Present findings clearly. Requirements Strong SQL and Excel skills. Experience with Power BI, Tableau, or Looker. Knowledge of Python or R is a plus. Ability to tell a story with data. Interest in media or entertainment. Job Details Company: Vitrina.AI Location: Remote Work Mode: Remote Experience: 0–3 years (Freshers welcome) How to Apply: Share us 3 Findings via Unstop We shortlist candidates based on their findings, not just their CV. Applications without 3 findings will not be considered. Sign up for free at the Vitrina platform to access VIQI. Share 3 data insights from the platform. A few lines for each finding are sufficient. Examples include regions producing the most series, the busiest genre this year, or top companies by project count. Selection Criteria Insight Quality: Interesting and not obvious. Analysis: Sound approach to obtaining the numbers. Accuracy: Reliable and accurate numbers. Clarity: Concise, structured, and easy to follow. Fresher eligible (Unstop eligibility tag).",
-      "contact_email": null,
-      "outreach_dm": null,
-      "is_post": false,
-      "post_author": null,
-      "deadline": "2027-01-01T00:00:00+05:30",
-      "end_date": "2027-01-01T00:00:00+05:30",
-      "semantic_skill_gap": {
-        "method": "template",
-        "fit_percentage": "89% Core Match",
-        "gap_percentage": "11% Skill Gap",
-        "gaps": [
-          {
-            "skill": "Causal Inference & Uplift Modeling",
-            "impact": "High Impact",
-            "category": "Experimentation",
-            "action": "Perform synthetic difference-in-differences or inverse probability weighting on a user churn dataset."
-          },
-          {
-            "skill": "A/B Testing Power Analysis & Sample Sizing",
-            "impact": "High Impact",
-            "category": "Product Analytics",
-            "action": "Simulate two-sample hypothesis testing in Python, calculating minimum detectable effect (MDE) and alpha/beta trade-offs."
-          },
-          {
-            "skill": "Advanced Feature Engineering & Imbalance",
-            "impact": "Medium Impact",
-            "category": "Modeling",
-            "action": "Implement SMOTE, Focal Loss, and Precision-Recall AUC curves for high-skew classification."
-          }
-        ],
-        "bridge_roadmap": "For Vitrina A.I.'s Data Analyst: Construct an end-to-end user behavioral experiment simulation notebook in Python & SQL with synthetic A/B test results and statistical significance testing.",
-        "interview_talk_track": "I bridge the gap between predictive modeling and business impact by designing controlled hypothesis tests and estimating counterfactual treatment effects beyond standard correlation."
-      },
-      "skill_match_rate": 0.6,
-      "multi_source_urls": {
-        "general_india": {
-          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Vitrina+A.I.&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-          "Naukri": "https://www.naukri.com/data-analyst-jobs-in-india?k=Data+Analyst+Vitrina+A.I.",
-          "Indeed India": "https://in.indeed.com/jobs?q=Data+Analyst+Vitrina+A.I.&l=India&fromage=1",
-          "Foundit": "https://www.foundit.in/srp/results?query=Data+Analyst+Vitrina+A.I.&locations=India",
-          "Glassdoor": "https://www.glassdoor.co.in/Job/india-data-analyst-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
-          "Shine": "https://www.shine.com/job-search/data-analyst-jobs-in-india",
-          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Data+Analyst+Vitrina+A.I."
-        },
-        "tech_startup": {
-          "Wellfound": "https://wellfound.com/jobs?role=Data+Analyst&location=India",
-          "Instahyre": "https://www.instahyre.com/jobs-search?search=Data+Analyst+Vitrina+A.I.",
-          "Cutshort": "https://cutshort.io/jobs?query=Data+Analyst",
-          "Hirist": "https://www.hirist.tech/search?keyword=Data+Analyst&exp=0-2",
-          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Data+Analyst"
-        },
-        "internships_freshers": {
-          "Internshala": "https://internshala.com/internships/data-analyst-internship/",
-          "Unstop": "https://unstop.com/internships?keyword=Data+Analyst",
-          "LetsIntern": "https://www.letsintern.com/internships/data-analyst-internships",
-          "Apna": "https://apna.co/jobs?q=Data+Analyst"
-        },
-        "data_analytics": {
-          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Data+Analyst",
-          "Kaggle Jobs": "https://www.kaggle.com/jobs",
-          "AIM Jobs": "https://analyticsindiamag.com/careers/",
-          "Data Elixir": "https://dataelixir.com/jobs"
-        },
-        "remote_global": {
-          "RemoteOK": "https://remoteok.com/remote-data-analyst-jobs",
-          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Data+Analyst",
-          "Remotive": "https://remotive.com/remote-jobs?search=Data+Analyst",
-          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Data+Analyst",
-          "Otta": "https://app.otta.com/jobs"
-        },
-        "direct_company_portal": "https://www.google.com/search?q=Vitrina+A.I.+careers"
-      }
-    },
-    {
       "role_type": "data science and machine learning intern",
       "role_category": "Data Science",
       "seniority": "intern",
@@ -976,7 +975,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-18T12:15:08Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 40.52,
+      "hours_ago": 46.2075,
       "relative_time": "1 days ago",
       "url": "https://unstop.com/internships/data-science-and-machine-learning-internship-bharat-academix-1872307",
       "direct_job_url": "https://unstop.com/internships/data-science-and-machine-learning-internship-bharat-academix-1872307",
@@ -1118,7 +1117,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "8",
       "posted_at": "2026-12-18T11:37:15Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 41.1514,
+      "hours_ago": 46.8389,
       "relative_time": "1 days ago",
       "url": "https://unstop.com/internships/ai-engineer-internship-solvusai-technologies-1872001",
       "direct_job_url": "https://unstop.com/internships/ai-engineer-internship-solvusai-technologies-1872001",
@@ -1243,13 +1242,16 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
         "metrics_definition",
         "reporting_pipelines"
       ],
-      "nice_to_have": [],
+      "nice_to_have": [
+        "product_management",
+        "engineering_collaboration"
+      ],
       "analysis_method": "llm",
       "analysis_model": "openai/gpt-oss-20b",
-      "analysis_cached": true,
+      "analysis_cached": false,
       "experience_source": "publisher",
       "title": "Data Science Internship",
-      "company": "PrepLinc AI",
+      "company": "PrepLinc",
       "location": "Remote (verify location eligibility)",
       "score": 0.681,
       "tier": 2,
@@ -1258,11 +1260,11 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-17T18:28:29Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 58.2975,
+      "hours_ago": 63.985,
       "relative_time": "2 days ago",
       "url": "https://unstop.com/internships/data-science-internship-preplinc-ai-1870997",
       "direct_job_url": "https://unstop.com/internships/data-science-internship-preplinc-ai-1870997",
-      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Science+Internship+PrepLinc+AI&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Science+Internship+PrepLinc&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
       "naukri_url": "https://www.naukri.com/data-science-internship-jobs-in-india",
       "company_url": "https://unstop.com/internships/data-science-internship-preplinc-ai-1870997",
       "source_type": "Unstop",
@@ -1289,8 +1291,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
         "metrics_definition",
         "reporting_pipelines"
       ],
-      "description": "Data Science Internship at PrepLinc AI. PrepLinc AI is hiring for the role of Data Science Intern! About the Role We’re looking for a sharp, hands-on Data Science Intern to help turn raw product, user, and operational data into clear insights and working models. You’ll work along...",
-      "raw_description": "Data Science Internship at PrepLinc AI. PrepLinc AI is hiring for the role of Data Science Intern! About the Role We’re looking for a sharp, hands-on Data Science Intern to help turn raw product, user, and operational data into clear insights and working models. You’ll work alongside engineers and analysts on real datasets, experiments, and reporting pipelines. Responsibilities of the Intern Clean, validate, and explore structured and unstructured datasets using Python and SQL. Build, evaluate, and iterate on predictive models, classification/regression pipelines, or recommendation prototypes. Partner with product and engineering teams to define metrics, run A/B or cohort analyses, and track KPIs. Job Details Location: Pan India (Remote / Hybrid) Type: Internship (Full-time) Stipend: ₹16,000 – ₹26,000 per month (based on interview performance and prior project work) Fresher eligible (Unstop eligibility tag).",
+      "description": "Data Science Internship at PrepLinc. PrepLinc AI is hiring for the role of Data Science Intern! About the Role We’re looking for a sharp, hands-on Data Science Intern to help turn raw product, user, and operational data into clear insights and working models. You’ll work alongsid...",
+      "raw_description": "Data Science Internship at PrepLinc. PrepLinc AI is hiring for the role of Data Science Intern! About the Role We’re looking for a sharp, hands-on Data Science Intern to help turn raw product, user, and operational data into clear insights and working models. You’ll work alongside engineers and analysts on real datasets, experiments, and reporting pipelines. Responsibilities of the Intern Clean, validate, and explore structured and unstructured datasets using Python and SQL. Build, evaluate, and iterate on predictive models, classification/regression pipelines, or recommendation prototypes. Partner with product and engineering teams to define metrics, run A/B or cohort analyses, and track KPIs. Job Details Location: Pan India (Remote / Hybrid) Type: Internship (Full-time) Stipend: ₹16,000 – ₹26,000 per month (based on interview performance and prior project work) Fresher eligible (Unstop eligibility tag).",
       "contact_email": null,
       "outreach_dm": null,
       "is_post": false,
@@ -1321,7 +1323,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
             "action": "Implement SMOTE, Focal Loss, and Precision-Recall AUC curves for high-skew classification."
           }
         ],
-        "bridge_roadmap": "For PrepLinc AI's Data Science Internship: Construct an end-to-end user behavioral experiment simulation notebook in Python & SQL with synthetic A/B test results and statistical significance testing.",
+        "bridge_roadmap": "For PrepLinc's Data Science Internship: Construct an end-to-end user behavioral experiment simulation notebook in Python & SQL with synthetic A/B test results and statistical significance testing.",
         "interview_talk_track": "I bridge the gap between predictive modeling and business impact by designing controlled hypothesis tests and estimating counterfactual treatment effects beyond standard correlation."
       },
       "skill_match_rate": 0.23,
@@ -1410,7 +1412,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "8",
       "posted_at": "2026-12-17T17:30:10Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 59.2695,
+      "hours_ago": 64.957,
       "relative_time": "2 days ago",
       "url": "https://unstop.com/internships/machine-learning-engineer-internship-fortune-analytics-1870932",
       "direct_job_url": "https://unstop.com/internships/machine-learning-engineer-internship-fortune-analytics-1870932",
@@ -1548,7 +1550,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-17T16:52:09Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 59.9031,
+      "hours_ago": 65.5906,
       "relative_time": "2 days ago",
       "url": "https://unstop.com/internships/data-analytics-internship-zenotalent-1870914",
       "direct_job_url": "https://unstop.com/internships/data-analytics-internship-zenotalent-1870914",
@@ -1685,7 +1687,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-16T19:32:39Z",
       "posted_at_source": "updated_at",
-      "hours_ago": 81.2281,
+      "hours_ago": 86.9156,
       "relative_time": "3 days ago",
       "url": "https://himalayas.app/companies/cloud-counselage-pvt-ltd/jobs/data-science-intern?utm_source=api",
       "direct_job_url": "https://himalayas.app/companies/cloud-counselage-pvt-ltd/jobs/data-science-intern?utm_source=api",
@@ -1824,7 +1826,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "8",
       "posted_at": "2026-12-16T18:53:46Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 81.8761,
+      "hours_ago": 87.5636,
       "relative_time": "3 days ago",
       "url": "https://unstop.com/internships/ai-engineer-internship-prexora-media-1868608",
       "direct_job_url": "https://unstop.com/internships/ai-engineer-internship-prexora-media-1868608",
@@ -1957,7 +1959,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-16T17:20:32Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 83.43,
+      "hours_ago": 89.1175,
       "relative_time": "3 days ago",
       "url": "https://unstop.com/internships/data-analytics-internship-naismith-innovations-1868498",
       "direct_job_url": "https://unstop.com/internships/data-analytics-internship-naismith-innovations-1868498",
@@ -2109,7 +2111,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-16T17:15:06Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 83.5206,
+      "hours_ago": 89.2081,
       "relative_time": "3 days ago",
       "url": "https://unstop.com/internships/data-analytics-internship-springer-capital-1868461",
       "direct_job_url": "https://unstop.com/internships/data-analytics-internship-springer-capital-1868461",
@@ -2251,7 +2253,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "9",
       "posted_at": "2026-12-16T12:32:55Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 88.2236,
+      "hours_ago": 93.9111,
       "relative_time": "3 days ago",
       "url": "https://unstop.com/jobs/data-associate-systematizeha-1867967",
       "direct_job_url": "https://unstop.com/jobs/data-associate-systematizeha-1867967",
@@ -2386,7 +2388,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "9",
       "posted_at": "2026-12-16T12:03:12Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 88.7189,
+      "hours_ago": 94.4064,
       "relative_time": "3 days ago",
       "url": "https://unstop.com/internships/data-automation-internship-springer-capital-1868079",
       "direct_job_url": "https://unstop.com/internships/data-automation-internship-springer-capital-1868079",
@@ -2521,7 +2523,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "6",
       "posted_at": "2026-12-15T13:46:34Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 110.9961,
+      "hours_ago": 116.6836,
       "relative_time": "4 days ago",
       "url": "https://unstop.com/internships/business-strategy-operations-internship-doodhvale-farms-1865745",
       "direct_job_url": "https://unstop.com/internships/business-strategy-operations-internship-doodhvale-farms-1865745",
@@ -2631,14 +2633,14 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
     "adjacent_matches": 2,
     "full_time_matches": 1,
     "internship_matches": 13,
-    "last_sync": "2026-12-20T04:46:20Z"
+    "last_sync": "2026-12-20T10:27:35Z"
   },
   "total_jobs": 14,
-  "last_updated": "2026-12-20T04:46:20Z",
-  "last_remotive_sync": "2026-12-20T04:45Z",
-  "last_himalayas_sync": "2026-12-20T04:45Z",
+  "last_updated": "2026-12-20T10:27:35Z",
+  "last_remotive_sync": "2026-12-20T10:26Z",
+  "last_himalayas_sync": "2026-12-20T10:26Z",
   "last_adzuna_sync": "2026-12-02T09:32Z",
   "last_jsearch_sync": "2026-12-02T09:32Z",
-  "last_linkedin_sync": "2026-12-20T00:03Z",
-  "last_unstop_sync": "2026-12-20T04:45Z"
+  "last_linkedin_sync": "2026-12-20T10:26Z",
+  "last_unstop_sync": "2026-12-20T10:26Z"
 };
