@@ -678,6 +678,129 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
   },
   "jobs": [
     {
+      "role_type": "standardized",
+      "role_category": "Other",
+      "seniority": "fresher",
+      "min_years_experience": null,
+      "max_years_experience": null,
+      "required_skills": [
+        "python",
+        "sql",
+        "power_bi",
+        "excel"
+      ],
+      "nice_to_have": [],
+      "domain": "technology",
+      "analysis_method": "fallback",
+      "analysis_cached": false,
+      "experience_source": null,
+      "title": "Data Analyst (Fresher)",
+      "company": "Jobaaj.com",
+      "location": "Hyderabad, Telangana, India",
+      "score": 1.0,
+      "tier": 2,
+      "category": "Data Science",
+      "priority": "Primary",
+      "badge": "🥈",
+      "posted_at": "2026-12-21T14:09:39Z",
+      "posted_at_source": "relative_time",
+      "hours_ago": 4.0057,
+      "relative_time": "4 hours ago",
+      "url": "https://in.linkedin.com/jobs/view/data-analyst-fresher-at-jobaaj-com-4504028087",
+      "direct_job_url": "https://in.linkedin.com/jobs/view/data-analyst-fresher-at-jobaaj-com-4504028087",
+      "linkedin_url": "https://in.linkedin.com/jobs/view/data-analyst-fresher-at-jobaaj-com-4504028087",
+      "naukri_url": "https://www.naukri.com/data-analyst-jobs-in-india",
+      "company_url": "https://in.linkedin.com/jobs/view/data-analyst-fresher-at-jobaaj-com-4504028087",
+      "source_type": "LinkedIn",
+      "source_domain": "linkedin.com",
+      "company_job_verified": false,
+      "job_publisher": null,
+      "location_unverified": false,
+      "is_fresher": true,
+      "is_internship": false,
+      "matched_skills": [
+        "python",
+        "sql",
+        "power_bi",
+        "excel"
+      ],
+      "missing_skills": [],
+      "description": "We're hiring a Data Analyst (Fresher) for our client. You'll work with data to find useful insights and help teams make better decisions. If you like working with numbers and want to start a career in data, we'd like to meet you. Roles & Responsibilities Collect, clean, and organ...",
+      "raw_description": "We're hiring a Data Analyst (Fresher) for our client. You'll work with data to find useful insights and help teams make better decisions. If you like working with numbers and want to start a career in data, we'd like to meet you. Roles & Responsibilities Collect, clean, and organize data from different sources Find patterns and trends in the data Write SQL queries to pull and analyze data Build simple dashboards and reports using Excel, Power BI, or Tableau Create clear charts to share results with the team Track key business numbers (KPIs) and share regular updates Check data for accuracy and fix errors Answer data questions from different teams Use AI tools (ChatGPT, Claude, Copilot) to work faster Learn from senior analysts and grow your skills Preferred Candidate Profile A degree in Statistics, Maths, Computer Science, Economics, Engineering, Commerce, or a related field Good knowledge of SQL (basic queries, joins, filters) Strong skills in MS Excel (formulas, pivot tables, lookups) Basic knowledge of Power BI or Tableau Basic knowledge of Python is a plus Good with numbers and logical thinking Clear communication, able to explain findings simply Attention to detail and eagerness to learn Key Skills: SQL, Power BI, Python, MS Excel, Pivot Tables, VLOOKUP, Tableau, Statistics, Data Cleaning, Data Visualization, Dashboard Reporting, KPI Tracking Experience: 0-2 years Salary: 3-7 LPA Location: Hyderabad, Gurugram, Bengaluru Education: Any Graduate / Any Postgraduate",
+      "contact_email": null,
+      "outreach_dm": null,
+      "is_post": false,
+      "post_author": null,
+      "deadline": null,
+      "end_date": null,
+      "semantic_skill_gap": {
+        "method": "template",
+        "fit_percentage": "95% Core Match",
+        "gap_percentage": "5% Skill Gap",
+        "gaps": [
+          {
+            "skill": "Causal Inference & Uplift Modeling",
+            "impact": "High Impact",
+            "category": "Experimentation",
+            "action": "Perform synthetic difference-in-differences or inverse probability weighting on a user churn dataset."
+          },
+          {
+            "skill": "A/B Testing Power Analysis & Sample Sizing",
+            "impact": "High Impact",
+            "category": "Product Analytics",
+            "action": "Simulate two-sample hypothesis testing in Python, calculating minimum detectable effect (MDE) and alpha/beta trade-offs."
+          },
+          {
+            "skill": "Advanced Feature Engineering & Imbalance",
+            "impact": "Medium Impact",
+            "category": "Modeling",
+            "action": "Implement SMOTE, Focal Loss, and Precision-Recall AUC curves for high-skew classification."
+          }
+        ],
+        "bridge_roadmap": "For Jobaaj.com's Data Analyst (Fresher): Construct an end-to-end user behavioral experiment simulation notebook in Python & SQL with synthetic A/B test results and statistical significance testing.",
+        "interview_talk_track": "I bridge the gap between predictive modeling and business impact by designing controlled hypothesis tests and estimating counterfactual treatment effects beyond standard correlation."
+      },
+      "skill_match_rate": 1.0,
+      "multi_source_urls": {
+        "general_india": {
+          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Jobaaj.com&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+          "Naukri": "https://www.naukri.com/data-analyst-jobs-in-india?k=Data+Analyst+Jobaaj.com",
+          "Indeed India": "https://in.indeed.com/jobs?q=Data+Analyst+Jobaaj.com&l=India&fromage=1",
+          "Foundit": "https://www.foundit.in/srp/results?query=Data+Analyst+Jobaaj.com&locations=India",
+          "Glassdoor": "https://www.glassdoor.co.in/Job/india-data-analyst-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
+          "Shine": "https://www.shine.com/job-search/data-analyst-jobs-in-india",
+          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Data+Analyst+Jobaaj.com"
+        },
+        "tech_startup": {
+          "Wellfound": "https://wellfound.com/jobs?role=Data+Analyst&location=India",
+          "Instahyre": "https://www.instahyre.com/jobs-search?search=Data+Analyst+Jobaaj.com",
+          "Cutshort": "https://cutshort.io/jobs?query=Data+Analyst",
+          "Hirist": "https://www.hirist.tech/search?keyword=Data+Analyst&exp=0-2",
+          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Data+Analyst"
+        },
+        "internships_freshers": {
+          "Internshala": "https://internshala.com/internships/data-analyst-internship/",
+          "Unstop": "https://unstop.com/internships?keyword=Data+Analyst",
+          "LetsIntern": "https://www.letsintern.com/internships/data-analyst-internships",
+          "Apna": "https://apna.co/jobs?q=Data+Analyst"
+        },
+        "data_analytics": {
+          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Data+Analyst",
+          "Kaggle Jobs": "https://www.kaggle.com/jobs",
+          "AIM Jobs": "https://analyticsindiamag.com/careers/",
+          "Data Elixir": "https://dataelixir.com/jobs"
+        },
+        "remote_global": {
+          "RemoteOK": "https://remoteok.com/remote-data-analyst-jobs",
+          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Data+Analyst",
+          "Remotive": "https://remotive.com/remote-jobs?search=Data+Analyst",
+          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Data+Analyst",
+          "Otta": "https://app.otta.com/jobs"
+        },
+        "direct_company_portal": "https://www.google.com/search?q=Jobaaj.com+careers"
+      }
+    },
+    {
       "role_type": "Data Scientist Intern",
       "role_category": "Data Science",
       "seniority": "intern",
@@ -700,7 +823,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       ],
       "analysis_method": "llm",
       "analysis_model": "openai/gpt-oss-20b",
-      "analysis_cached": false,
+      "analysis_cached": true,
       "experience_source": "publisher",
       "title": "Data Science & ML Internship",
       "company": "IntelleQAcademy",
@@ -712,8 +835,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-21T08:23:18Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 0.1418,
-      "relative_time": "8 minutes ago",
+      "hours_ago": 9.7782,
+      "relative_time": "9 hours ago",
       "url": "https://unstop.com/internships/data-science-ml-internship-intelleqacademy-1876794",
       "direct_job_url": "https://unstop.com/internships/data-science-ml-internship-intelleqacademy-1876794",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Science+%26+ML+Internship+IntelleQAcademy&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -843,7 +966,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       ],
       "analysis_method": "llm",
       "analysis_model": "openai/gpt-oss-20b",
-      "analysis_cached": false,
+      "analysis_cached": true,
       "experience_source": "publisher",
       "title": "Data Analytics Internship",
       "company": "IntelleQAcademy",
@@ -855,8 +978,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-21T08:20:58Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 0.1807,
-      "relative_time": "10 minutes ago",
+      "hours_ago": 9.817,
+      "relative_time": "9 hours ago",
       "url": "https://unstop.com/internships/data-analytics-internship-intelleqacademy-1876802",
       "direct_job_url": "https://unstop.com/internships/data-analytics-internship-intelleqacademy-1876802",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Analytics+Internship+IntelleQAcademy&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -963,6 +1086,127 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       }
     },
     {
+      "role_type": "standardized",
+      "role_category": "Other",
+      "seniority": "intern",
+      "min_years_experience": null,
+      "max_years_experience": null,
+      "required_skills": [
+        "python",
+        "sql",
+        "llms"
+      ],
+      "nice_to_have": [],
+      "domain": "technology",
+      "analysis_method": "fallback",
+      "analysis_cached": false,
+      "experience_source": null,
+      "title": "AI Engineer Intern (India)",
+      "company": "HypeOn AI",
+      "location": "Remote (India)",
+      "score": 0.921,
+      "tier": 8,
+      "category": "ML Engineering",
+      "priority": "Secondary",
+      "badge": "8",
+      "posted_at": "2026-12-21T08:05:33Z",
+      "posted_at_source": "updated_at",
+      "hours_ago": 10.074,
+      "relative_time": "10 hours ago",
+      "url": "https://himalayas.app/companies/hypeon-ai/jobs/ai-engineer-intern-india?utm_source=api",
+      "direct_job_url": "https://himalayas.app/companies/hypeon-ai/jobs/ai-engineer-intern-india?utm_source=api",
+      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=AI+Engineer+Intern+HypeOn+AI&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+      "naukri_url": "https://www.naukri.com/ai-engineer-intern-jobs-in-india",
+      "company_url": "https://himalayas.app/companies/hypeon-ai/jobs/ai-engineer-intern-india?utm_source=api",
+      "source_type": "Himalayas",
+      "source_domain": "himalayas.app",
+      "company_job_verified": false,
+      "job_publisher": null,
+      "location_unverified": false,
+      "is_fresher": true,
+      "is_internship": true,
+      "matched_skills": [
+        "python",
+        "sql",
+        "llms"
+      ],
+      "missing_skills": [],
+      "description": "AI Engineer Intern (India) at HypeOn AI.  HypeOn AI is AI marketing intelligence for D2C brands. It finds the top-performing ads in a brand's category, creates new static, video and UGC ads from a product link with HypeOn Studio, and launches and scales them. 728 brands are alrea...",
+      "raw_description": "AI Engineer Intern (India) at HypeOn AI.  HypeOn AI is AI marketing intelligence for D2C brands. It finds the top-performing ads in a brand's category, creates new static, video and UGC ads from a product link with HypeOn Studio, and launches and scales them. 728 brands are already trying HypeOn. We're backed by the AceON accelerator and are part of NVIDIA Inception. Fully remote team.   Location:  Remote – India  Type:  3-month internship, with the potential for a full-time offer  Pay:  ₹15,000–25,000 / month stipend + performance bonus  What you'll do  \n Build and improve HypeOn's AI agents (LLM workflows, tool calling, NL-to-SQL over ad and market data). \n Work on HypeOn Studio's ad generation: image, video and UGC pipelines using LLMs and generative models. \n Build data pipelines that collect and analyse ad, product and review data. \n Ship to production with our engineering team: clean Python/TypeScript, tests and docs. \n  You're a fit if you  \n Are a final-year student or recent graduate in CS/AI/Data or similar. \n Code ",
+      "contact_email": null,
+      "outreach_dm": null,
+      "is_post": false,
+      "post_author": null,
+      "deadline": null,
+      "end_date": null,
+      "semantic_skill_gap": {
+        "method": "template",
+        "fit_percentage": "92% Core Match",
+        "gap_percentage": "8% Skill Gap",
+        "gaps": [
+          {
+            "skill": "FastAPI REST Serving & Latency Optimization",
+            "impact": "High Impact",
+            "category": "Model Serving",
+            "action": "Wrap a scikit-learn or ONNX model in an async FastAPI service with request validation & batching."
+          },
+          {
+            "skill": "Docker Containerization & Multi-Stage Builds",
+            "impact": "High Impact",
+            "category": "DevOps / Packaging",
+            "action": "Write an optimized Dockerfile with minimal image size and non-root security principles."
+          },
+          {
+            "skill": "Model Registry & Drift Monitoring (MLflow / Evidently)",
+            "impact": "Medium Impact",
+            "category": "MLOps",
+            "action": "Track model artifacts in MLflow and log data drift metrics on incoming inference batches."
+          }
+        ],
+        "bridge_roadmap": "For HypeOn AI's AI Engineer Intern (India): Deploy a containerized model inference microservice on Render or AWS ECS with a health check endpoint, Swagger docs, and GitHub Actions CI/CD.",
+        "interview_talk_track": "I focus on the entire lifecycle of applied models, building production-ready FastAPI endpoints with Docker, automated schema validation, and health monitoring."
+      },
+      "skill_match_rate": 1.0,
+      "multi_source_urls": {
+        "general_india": {
+          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=AI+Engineer+Intern+HypeOn+AI&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+          "Naukri": "https://www.naukri.com/ai-engineer-intern-jobs-in-india?k=AI+Engineer+Intern+HypeOn+AI",
+          "Indeed India": "https://in.indeed.com/jobs?q=AI+Engineer+Intern+HypeOn+AI&l=India&fromage=1",
+          "Foundit": "https://www.foundit.in/srp/results?query=AI+Engineer+Intern+HypeOn+AI&locations=India",
+          "Glassdoor": "https://www.glassdoor.co.in/Job/india-ai-engineer-intern-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
+          "Shine": "https://www.shine.com/job-search/ai-engineer-intern-jobs-in-india",
+          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=AI+Engineer+Intern+HypeOn+AI"
+        },
+        "tech_startup": {
+          "Wellfound": "https://wellfound.com/jobs?role=AI+Engineer+Intern&location=India",
+          "Instahyre": "https://www.instahyre.com/jobs-search?search=AI+Engineer+Intern+HypeOn+AI",
+          "Cutshort": "https://cutshort.io/jobs?query=AI+Engineer+Intern",
+          "Hirist": "https://www.hirist.tech/search?keyword=AI+Engineer+Intern&exp=0-2",
+          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=AI+Engineer+Intern"
+        },
+        "internships_freshers": {
+          "Internshala": "https://internshala.com/internships/ai-engineer-intern-internship/",
+          "Unstop": "https://unstop.com/internships?keyword=AI+Engineer+Intern",
+          "LetsIntern": "https://www.letsintern.com/internships/ai-engineer-intern-internships",
+          "Apna": "https://apna.co/jobs?q=AI+Engineer+Intern"
+        },
+        "data_analytics": {
+          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=AI+Engineer+Intern",
+          "Kaggle Jobs": "https://www.kaggle.com/jobs",
+          "AIM Jobs": "https://analyticsindiamag.com/careers/",
+          "Data Elixir": "https://dataelixir.com/jobs"
+        },
+        "remote_global": {
+          "RemoteOK": "https://remoteok.com/remote-ai-engineer-intern-jobs",
+          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=AI+Engineer+Intern",
+          "Remotive": "https://remotive.com/remote-jobs?search=AI+Engineer+Intern",
+          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=AI+Engineer+Intern",
+          "Otta": "https://app.otta.com/jobs"
+        },
+        "direct_company_portal": "https://www.google.com/search?q=HypeOn+AI+careers"
+      }
+    },
+    {
       "role_type": "data science intern",
       "role_category": "Data Science",
       "seniority": "intern",
@@ -986,7 +1230,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       ],
       "analysis_method": "llm",
       "analysis_model": "openai/gpt-oss-20b",
-      "analysis_cached": false,
+      "analysis_cached": true,
       "experience_source": "publisher",
       "title": "Data Science Internship",
       "company": "ZeroNetPay",
@@ -998,8 +1242,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-21T04:03:15Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 4.476,
-      "relative_time": "4 hours ago",
+      "hours_ago": 14.1123,
+      "relative_time": "14 hours ago",
       "url": "https://unstop.com/internships/data-science-internship-zeronetpay-1876905",
       "direct_job_url": "https://unstop.com/internships/data-science-internship-zeronetpay-1876905",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Science+Internship+ZeroNetPay&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -1138,8 +1382,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-20T14:26:44Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 18.0846,
-      "relative_time": "18 hours ago",
+      "hours_ago": 27.7209,
+      "relative_time": "1 days ago",
       "url": "https://unstop.com/internships/data-analyst-internship-zeronetpay-1876255",
       "direct_job_url": "https://unstop.com/internships/data-analyst-internship-zeronetpay-1876255",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Internship+ZeroNetPay&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -1242,136 +1486,6 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       }
     },
     {
-      "role_type": "data analyst",
-      "role_category": "data science",
-      "seniority": "junior",
-      "domain": "media_and_entertainment",
-      "min_years_experience": 0,
-      "max_years_experience": 2,
-      "required_skills": [
-        "sql",
-        "excel",
-        "power_bi",
-        "tableau",
-        "looker"
-      ],
-      "nice_to_have": [
-        "python",
-        "r"
-      ],
-      "analysis_method": "llm",
-      "analysis_model": "openai/gpt-oss-20b",
-      "analysis_cached": true,
-      "experience_source": "publisher",
-      "title": "Data Analyst",
-      "company": "Vitrina.AI",
-      "location": "Remote (verify location eligibility)",
-      "score": 0.848,
-      "tier": 2,
-      "category": "Data Science",
-      "priority": "Primary",
-      "badge": "🥈",
-      "posted_at": "2026-12-20T10:00:19Z",
-      "posted_at_source": "approved_date",
-      "hours_ago": 22.5249,
-      "relative_time": "22 hours ago",
-      "url": "https://unstop.com/jobs/data-analyst-vitrinaai-1875538",
-      "direct_job_url": "https://unstop.com/jobs/data-analyst-vitrinaai-1875538",
-      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Vitrina.AI&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-      "naukri_url": "https://www.naukri.com/data-analyst-jobs-in-india",
-      "company_url": "https://unstop.com/jobs/data-analyst-vitrinaai-1875538",
-      "source_type": "Unstop",
-      "source_domain": "unstop.com",
-      "company_job_verified": false,
-      "job_publisher": null,
-      "location_unverified": true,
-      "is_fresher": true,
-      "is_internship": false,
-      "matched_skills": [
-        "sql",
-        "excel",
-        "power_bi"
-      ],
-      "missing_skills": [
-        "tableau",
-        "looker"
-      ],
-      "description": "Data Analyst at Vitrina.AI. Vitrina.AI is hiring for the role of Data Analyst Selection Criteria: Insight quality: Interesting, not obvious Analysis: Sound way of getting to the number Accuracy: Numbers you can stand behind Clarity: Concise, structured and easy to follow Role Det...",
-      "raw_description": "Data Analyst at Vitrina.AI. Vitrina.AI is hiring for the role of Data Analyst Selection Criteria: Insight quality: Interesting, not obvious Analysis: Sound way of getting to the number Accuracy: Numbers you can stand behind Clarity: Concise, structured and easy to follow Role Details: Title: Data Analyst Company: Vitrina.AI Location: Remote Work mode: Remote Experience: 0–2 years (freshers welcome) About Vitrina and the Role: Vitrina.AI is an intelligence platform for the global film, TV and streaming supply chain, with VIQI, our AI assistant, at its center. As Data Analyst, you'll turn our industry data into numbers and dashboards teams rely on. What You'll Do: Analyze platform and industry data Write SQL queries and build dashboards Support product, sales and research with data Spot and fix data quality issues Present findings clearly What We're Looking For: Strong SQL and Excel skills Experience with Power BI, Tableau or Looker Python or R is a plus Ability to tell a story with data Interest in media or entertainment Fresher eligible (Unstop eligibility tag).",
-      "contact_email": null,
-      "outreach_dm": null,
-      "is_post": false,
-      "post_author": null,
-      "deadline": "2027-01-03T00:00:00+05:30",
-      "end_date": "2027-01-03T00:00:00+05:30",
-      "semantic_skill_gap": {
-        "method": "template",
-        "fit_percentage": "85% Core Match",
-        "gap_percentage": "15% Skill Gap",
-        "gaps": [
-          {
-            "skill": "Causal Inference & Uplift Modeling",
-            "impact": "High Impact",
-            "category": "Experimentation",
-            "action": "Perform synthetic difference-in-differences or inverse probability weighting on a user churn dataset."
-          },
-          {
-            "skill": "A/B Testing Power Analysis & Sample Sizing",
-            "impact": "High Impact",
-            "category": "Product Analytics",
-            "action": "Simulate two-sample hypothesis testing in Python, calculating minimum detectable effect (MDE) and alpha/beta trade-offs."
-          },
-          {
-            "skill": "Advanced Feature Engineering & Imbalance",
-            "impact": "Medium Impact",
-            "category": "Modeling",
-            "action": "Implement SMOTE, Focal Loss, and Precision-Recall AUC curves for high-skew classification."
-          }
-        ],
-        "bridge_roadmap": "For Vitrina.AI's Data Analyst: Construct an end-to-end user behavioral experiment simulation notebook in Python & SQL with synthetic A/B test results and statistical significance testing.",
-        "interview_talk_track": "I bridge the gap between predictive modeling and business impact by designing controlled hypothesis tests and estimating counterfactual treatment effects beyond standard correlation."
-      },
-      "skill_match_rate": 0.6,
-      "multi_source_urls": {
-        "general_india": {
-          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Vitrina+A.I.&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-          "Naukri": "https://www.naukri.com/data-analyst-jobs-in-india?k=Data+Analyst+Vitrina+A.I.",
-          "Indeed India": "https://in.indeed.com/jobs?q=Data+Analyst+Vitrina+A.I.&l=India&fromage=1",
-          "Foundit": "https://www.foundit.in/srp/results?query=Data+Analyst+Vitrina+A.I.&locations=India",
-          "Glassdoor": "https://www.glassdoor.co.in/Job/india-data-analyst-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
-          "Shine": "https://www.shine.com/job-search/data-analyst-jobs-in-india",
-          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Data+Analyst+Vitrina+A.I."
-        },
-        "tech_startup": {
-          "Wellfound": "https://wellfound.com/jobs?role=Data+Analyst&location=India",
-          "Instahyre": "https://www.instahyre.com/jobs-search?search=Data+Analyst+Vitrina+A.I.",
-          "Cutshort": "https://cutshort.io/jobs?query=Data+Analyst",
-          "Hirist": "https://www.hirist.tech/search?keyword=Data+Analyst&exp=0-2",
-          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Data+Analyst"
-        },
-        "internships_freshers": {
-          "Internshala": "https://internshala.com/internships/data-analyst-internship/",
-          "Unstop": "https://unstop.com/internships?keyword=Data+Analyst",
-          "LetsIntern": "https://www.letsintern.com/internships/data-analyst-internships",
-          "Apna": "https://apna.co/jobs?q=Data+Analyst"
-        },
-        "data_analytics": {
-          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Data+Analyst",
-          "Kaggle Jobs": "https://www.kaggle.com/jobs",
-          "AIM Jobs": "https://analyticsindiamag.com/careers/",
-          "Data Elixir": "https://dataelixir.com/jobs"
-        },
-        "remote_global": {
-          "RemoteOK": "https://remoteok.com/remote-data-analyst-jobs",
-          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Data+Analyst",
-          "Remotive": "https://remotive.com/remote-jobs?search=Data+Analyst",
-          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Data+Analyst",
-          "Otta": "https://app.otta.com/jobs"
-        },
-        "direct_company_portal": "https://www.google.com/search?q=Vitrina+A.I.+careers"
-      }
-    },
-    {
       "role_type": "data analyst internship",
       "role_category": "data science",
       "seniority": "intern",
@@ -1409,8 +1523,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-19T15:18:25Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 41.2232,
-      "relative_time": "1 days ago",
+      "hours_ago": 50.8595,
+      "relative_time": "2 days ago",
       "url": "https://unstop.com/internships/data-analyst-internship-talentcv-1874596",
       "direct_job_url": "https://unstop.com/internships/data-analyst-internship-talentcv-1874596",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Internship+TalentCV&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -1544,7 +1658,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-19T08:31:32Z",
       "posted_at_source": "relative_time",
-      "hours_ago": 48.0046,
+      "hours_ago": 57.6409,
       "relative_time": "2 days ago",
       "url": "https://in.linkedin.com/jobs/view/data-scientist-at-paypal-4504116987",
       "direct_job_url": "https://in.linkedin.com/jobs/view/data-scientist-at-paypal-4504116987",
@@ -1649,6 +1763,139 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       }
     },
     {
+      "role_type": "Data Analyst",
+      "role_category": "Data Science",
+      "seniority": "fresher",
+      "domain": "media_entertainment",
+      "min_years_experience": 0,
+      "max_years_experience": 3,
+      "required_skills": [
+        "sql",
+        "excel",
+        "power_bi",
+        "tableau",
+        "looker",
+        "data_storytelling"
+      ],
+      "nice_to_have": [
+        "python",
+        "r",
+        "media_entertainment_interest"
+      ],
+      "analysis_method": "llm",
+      "analysis_model": "openai/gpt-oss-20b",
+      "analysis_cached": true,
+      "experience_source": "publisher",
+      "title": "Data Analyst",
+      "company": "Vitrina.AI",
+      "location": "Mumbai",
+      "score": 0.853,
+      "tier": 2,
+      "category": "Data Science",
+      "priority": "Primary",
+      "badge": "🥈",
+      "posted_at": "2026-12-18T14:48:17Z",
+      "posted_at_source": "approved_date",
+      "hours_ago": 75.3618,
+      "relative_time": "3 days ago",
+      "url": "https://unstop.com/jobs/data-analyst-vitrina-ai-1872844",
+      "direct_job_url": "https://unstop.com/jobs/data-analyst-vitrina-ai-1872844",
+      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Vitrina.AI&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+      "naukri_url": "https://www.naukri.com/data-analyst-jobs-in-india",
+      "company_url": "https://unstop.com/jobs/data-analyst-vitrina-ai-1872844",
+      "source_type": "Unstop",
+      "source_domain": "unstop.com",
+      "company_job_verified": false,
+      "job_publisher": null,
+      "location_unverified": false,
+      "is_fresher": true,
+      "is_internship": false,
+      "matched_skills": [
+        "sql",
+        "excel",
+        "power_bi"
+      ],
+      "missing_skills": [
+        "tableau",
+        "looker",
+        "data_storytelling"
+      ],
+      "description": "Data Analyst at Vitrina.AI. Vitrina.AI is hiring for the role of Data Analyst! About the Company & Role Vitrina.AI is an intelligence platform for the global film, TV, and streaming supply chain, with VIQI, its AI assistant, at its center. As a Data Analyst, you'll turn industry ...",
+      "raw_description": "Data Analyst at Vitrina.AI. Vitrina.AI is hiring for the role of Data Analyst! About the Company & Role Vitrina.AI is an intelligence platform for the global film, TV, and streaming supply chain, with VIQI, its AI assistant, at its center. As a Data Analyst, you'll turn industry data into numbers and dashboards that teams rely on. Responsibilities of the Candidate Analyse platform and industry data. Write SQL queries and build dashboards. Support product, sales, and research teams with data. Identify and fix data quality issues. Present findings clearly. Requirements Strong SQL and Excel skills. Experience with Power BI, Tableau, or Looker. Knowledge of Python or R is a plus. Ability to tell a story with data. Interest in media or entertainment. Job Details Company: Vitrina.AI Location: Remote Work Mode: Remote Experience: 0–3 years (Freshers welcome) How to Apply: Share us 3 Findings via Unstop We shortlist candidates based on their findings, not just their CV. Applications without 3 findings will not be considered. Sign up for free at the Vitrina platform to access VIQI. Share 3 data insights from the platform. A few lines for each finding are sufficient. Examples include regions producing the most series, the busiest genre this year, or top companies by project count. Selection Criteria Insight Quality: Interesting and not obvious. Analysis: Sound approach to obtaining the numbers. Accuracy: Reliable and accurate numbers. Clarity: Concise, structured, and easy to follow. Fresher eligible (Unstop eligibility tag).",
+      "contact_email": null,
+      "outreach_dm": null,
+      "is_post": false,
+      "post_author": null,
+      "deadline": "2027-01-01T00:00:00+05:30",
+      "end_date": "2027-01-01T00:00:00+05:30",
+      "semantic_skill_gap": {
+        "method": "template",
+        "fit_percentage": "85% Core Match",
+        "gap_percentage": "15% Skill Gap",
+        "gaps": [
+          {
+            "skill": "Causal Inference & Uplift Modeling",
+            "impact": "High Impact",
+            "category": "Experimentation",
+            "action": "Perform synthetic difference-in-differences or inverse probability weighting on a user churn dataset."
+          },
+          {
+            "skill": "A/B Testing Power Analysis & Sample Sizing",
+            "impact": "High Impact",
+            "category": "Product Analytics",
+            "action": "Simulate two-sample hypothesis testing in Python, calculating minimum detectable effect (MDE) and alpha/beta trade-offs."
+          },
+          {
+            "skill": "Advanced Feature Engineering & Imbalance",
+            "impact": "Medium Impact",
+            "category": "Modeling",
+            "action": "Implement SMOTE, Focal Loss, and Precision-Recall AUC curves for high-skew classification."
+          }
+        ],
+        "bridge_roadmap": "For Vitrina.AI's Data Analyst: Construct an end-to-end user behavioral experiment simulation notebook in Python & SQL with synthetic A/B test results and statistical significance testing.",
+        "interview_talk_track": "I bridge the gap between predictive modeling and business impact by designing controlled hypothesis tests and estimating counterfactual treatment effects beyond standard correlation."
+      },
+      "skill_match_rate": 0.5,
+      "multi_source_urls": {
+        "general_india": {
+          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Vitrina+A.I.&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+          "Naukri": "https://www.naukri.com/data-analyst-jobs-in-india?k=Data+Analyst+Vitrina+A.I.",
+          "Indeed India": "https://in.indeed.com/jobs?q=Data+Analyst+Vitrina+A.I.&l=India&fromage=1",
+          "Foundit": "https://www.foundit.in/srp/results?query=Data+Analyst+Vitrina+A.I.&locations=India",
+          "Glassdoor": "https://www.glassdoor.co.in/Job/india-data-analyst-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
+          "Shine": "https://www.shine.com/job-search/data-analyst-jobs-in-india",
+          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Data+Analyst+Vitrina+A.I."
+        },
+        "tech_startup": {
+          "Wellfound": "https://wellfound.com/jobs?role=Data+Analyst&location=India",
+          "Instahyre": "https://www.instahyre.com/jobs-search?search=Data+Analyst+Vitrina+A.I.",
+          "Cutshort": "https://cutshort.io/jobs?query=Data+Analyst",
+          "Hirist": "https://www.hirist.tech/search?keyword=Data+Analyst&exp=0-2",
+          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Data+Analyst"
+        },
+        "internships_freshers": {
+          "Internshala": "https://internshala.com/internships/data-analyst-internship/",
+          "Unstop": "https://unstop.com/internships?keyword=Data+Analyst",
+          "LetsIntern": "https://www.letsintern.com/internships/data-analyst-internships",
+          "Apna": "https://apna.co/jobs?q=Data+Analyst"
+        },
+        "data_analytics": {
+          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Data+Analyst",
+          "Kaggle Jobs": "https://www.kaggle.com/jobs",
+          "AIM Jobs": "https://analyticsindiamag.com/careers/",
+          "Data Elixir": "https://dataelixir.com/jobs"
+        },
+        "remote_global": {
+          "RemoteOK": "https://remoteok.com/remote-data-analyst-jobs",
+          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Data+Analyst",
+          "Remotive": "https://remotive.com/remote-jobs?search=Data+Analyst",
+          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Data+Analyst",
+          "Otta": "https://app.otta.com/jobs"
+        },
+        "direct_company_portal": "https://www.google.com/search?q=Vitrina+A.I.+careers"
+      }
+    },
+    {
       "role_type": "data science and machine learning intern",
       "role_category": "Data Science",
       "seniority": "intern",
@@ -1671,7 +1918,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       ],
       "analysis_method": "llm",
       "analysis_model": "openai/gpt-oss-20b",
-      "analysis_cached": false,
+      "analysis_cached": true,
       "experience_source": "publisher",
       "title": "Data Science and Machine Learning Internship",
       "company": "Bharat Academix",
@@ -1683,8 +1930,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-18T12:15:08Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 68.278,
-      "relative_time": "2 days ago",
+      "hours_ago": 77.9143,
+      "relative_time": "3 days ago",
       "url": "https://unstop.com/internships/data-science-and-machine-learning-internship-bharat-academix-1872307",
       "direct_job_url": "https://unstop.com/internships/data-science-and-machine-learning-internship-bharat-academix-1872307",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Science+and+Machine+Learning+Internship+Bharat+Academix&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -1825,8 +2072,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "8",
       "posted_at": "2026-12-18T11:37:15Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 68.9093,
-      "relative_time": "2 days ago",
+      "hours_ago": 78.5457,
+      "relative_time": "3 days ago",
       "url": "https://unstop.com/internships/ai-engineer-internship-solvusai-technologies-1872001",
       "direct_job_url": "https://unstop.com/internships/ai-engineer-internship-solvusai-technologies-1872001",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=AI+Engineer+Internship+SolvusAI+Technologies&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -1968,7 +2215,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-17T18:28:29Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 86.0555,
+      "hours_ago": 95.6918,
       "relative_time": "3 days ago",
       "url": "https://unstop.com/internships/data-science-internship-preplinc-ai-1870997",
       "direct_job_url": "https://unstop.com/internships/data-science-internship-preplinc-ai-1870997",
@@ -2075,6 +2322,159 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       }
     },
     {
+      "role_type": "product data analyst",
+      "role_category": "Product",
+      "seniority": "junior",
+      "min_years_experience": 1,
+      "max_years_experience": null,
+      "required_skills": [
+        "sql",
+        "excel",
+        "mixpanel",
+        "google_analytics",
+        "amplitude",
+        "ab_testing",
+        "experimentation",
+        "product_performance_measurement",
+        "data_storytelling",
+        "stakeholder_management",
+        "analytical_skills",
+        "problem_solving",
+        "dashboard_building",
+        "user_interviews",
+        "usability_testing",
+        "research",
+        "cross_functional_collaboration"
+      ],
+      "nice_to_have": [
+        "startup_experience",
+        "consumer_facing_product_experience",
+        "tableau",
+        "power_bi",
+        "looker",
+        "python",
+        "r"
+      ],
+      "domain": "product analytics",
+      "analysis_method": "llm",
+      "analysis_cached": false,
+      "experience_source": null,
+      "title": "Data Analyst",
+      "company": "SBNRI",
+      "location": "Gurugram, Haryana, India",
+      "score": 0.75,
+      "tier": 2,
+      "category": "Data Science",
+      "priority": "Primary",
+      "badge": "🥈",
+      "posted_at": "2026-12-17T18:09:44Z",
+      "posted_at_source": "relative_time",
+      "hours_ago": 96.0043,
+      "relative_time": "4 days ago",
+      "url": "https://in.linkedin.com/jobs/view/data-analyst-at-sbnri-4502367354",
+      "direct_job_url": "https://in.linkedin.com/jobs/view/data-analyst-at-sbnri-4502367354",
+      "linkedin_url": "https://in.linkedin.com/jobs/view/data-analyst-at-sbnri-4502367354",
+      "naukri_url": "https://www.naukri.com/data-analyst-jobs-in-india",
+      "company_url": "https://in.linkedin.com/jobs/view/data-analyst-at-sbnri-4502367354",
+      "source_type": "LinkedIn",
+      "source_domain": "linkedin.com",
+      "company_job_verified": false,
+      "job_publisher": null,
+      "location_unverified": false,
+      "is_fresher": false,
+      "is_internship": false,
+      "matched_skills": [
+        "sql",
+        "excel",
+        "ab_testing",
+        "experimentation",
+        "problem_solving"
+      ],
+      "missing_skills": [
+        "mixpanel",
+        "google_analytics",
+        "amplitude",
+        "product_performance_measurement",
+        "data_storytelling",
+        "stakeholder_management",
+        "analytical_skills",
+        "dashboard_building",
+        "user_interviews",
+        "usability_testing",
+        "research",
+        "cross_functional_collaboration"
+      ],
+      "description": "Product Data Analyst (1+ Year Experience) Looking for a curious, data-driven Product Analyst who can turn insights into impactful product decisions. Location: Sec-43, Gurgaon Immediate joiners only Learn more about us: www.sbnri.com What You’ll Do Quantitative Analysis Track, ana...",
+      "raw_description": "Product Data Analyst (1+ Year Experience) Looking for a curious, data-driven Product Analyst who can turn insights into impactful product decisions. Location: Sec-43, Gurgaon Immediate joiners only Learn more about us: www.sbnri.com What You’ll Do Quantitative Analysis Track, analyze, and interpret key product metrics, including conversion, retention, engagement, and user behavior. Build dashboards and performance reports to monitor product health and identify growth opportunities. Design, execute, and evaluate A/B tests to measure the impact of product changes and validate hypotheses. Qualitative Insights Conduct user interviews, usability tests, and research to understand user needs and pain points. Analyze user feedback, support tickets, and customer conversations to uncover patterns and opportunities. Translate user insights into actionable product recommendations that improve the overall experience. Cross-Functional Collaboration Partner closely with Product Managers to validate hypotheses, evaluate product initiatives, and support data-driven decisions. Collaborate with CX, Marketing, and Design teams to understand user journeys and identify areas for improvement. Champion the voice of the user and ensure customer insights influence product strategy and execution. What We’re Looking For Strong analytical and problem-solving skills, with proficiency in tools such as SQL, Excel, Mixpanel, Google Analytics, or Amplitude. Ability to interpret data, identify meaningful trends, and communicate insights through compelling data stories. Basic understanding of A/B testing, experimentation, and product performance measurement. Excellent communication and stakeholder management skills, with the ability to collaborate across teams. A curious, proactive, and ownership-driven mindset with a strong desire to understand user behavior and solve real problems. Bonus Points Experience working in a startup environment or building consumer-facing digital products. Familiarity with BI and visualization tools such as Tableau, Power BI, or Looker. Working knowledge of Python or R for data analysis and experimentation. 📩 Interested candidates can share their resumes at: 👉 sanskriti@sbnri.com Max Budget - 8 lpa",
+      "contact_email": null,
+      "outreach_dm": null,
+      "is_post": false,
+      "post_author": null,
+      "deadline": null,
+      "end_date": null,
+      "semantic_skill_gap": {
+        "method": "template",
+        "fit_percentage": "94% Core Match",
+        "gap_percentage": "6% Skill Gap",
+        "gaps": [
+          {
+            "skill": "Causal Inference & Uplift Modeling",
+            "impact": "High Impact",
+            "category": "Experimentation",
+            "action": "Perform synthetic difference-in-differences or inverse probability weighting on a user churn dataset."
+          },
+          {
+            "skill": "A/B Testing Power Analysis & Sample Sizing",
+            "impact": "High Impact",
+            "category": "Product Analytics",
+            "action": "Simulate two-sample hypothesis testing in Python, calculating minimum detectable effect (MDE) and alpha/beta trade-offs."
+          }
+        ],
+        "bridge_roadmap": "For SBNRI's Data Analyst: Construct an end-to-end user behavioral experiment simulation notebook in Python & SQL with synthetic A/B test results and statistical significance testing.",
+        "interview_talk_track": "I bridge the gap between predictive modeling and business impact by designing controlled hypothesis tests and estimating counterfactual treatment effects beyond standard correlation."
+      },
+      "analysis_model": "openai/gpt-oss-20b",
+      "skill_match_rate": 0.29,
+      "multi_source_urls": {
+        "general_india": {
+          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+SBNRI&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+          "Naukri": "https://www.naukri.com/data-analyst-jobs-in-india?k=Data+Analyst+SBNRI",
+          "Indeed India": "https://in.indeed.com/jobs?q=Data+Analyst+SBNRI&l=India&fromage=1",
+          "Foundit": "https://www.foundit.in/srp/results?query=Data+Analyst+SBNRI&locations=India",
+          "Glassdoor": "https://www.glassdoor.co.in/Job/india-data-analyst-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
+          "Shine": "https://www.shine.com/job-search/data-analyst-jobs-in-india",
+          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Data+Analyst+SBNRI"
+        },
+        "tech_startup": {
+          "Wellfound": "https://wellfound.com/jobs?role=Data+Analyst&location=India",
+          "Instahyre": "https://www.instahyre.com/jobs-search?search=Data+Analyst+SBNRI",
+          "Cutshort": "https://cutshort.io/jobs?query=Data+Analyst",
+          "Hirist": "https://www.hirist.tech/search?keyword=Data+Analyst&exp=0-2",
+          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Data+Analyst"
+        },
+        "internships_freshers": {
+          "Internshala": "https://internshala.com/internships/data-analyst-internship/",
+          "Unstop": "https://unstop.com/internships?keyword=Data+Analyst",
+          "LetsIntern": "https://www.letsintern.com/internships/data-analyst-internships",
+          "Apna": "https://apna.co/jobs?q=Data+Analyst"
+        },
+        "data_analytics": {
+          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Data+Analyst",
+          "Kaggle Jobs": "https://www.kaggle.com/jobs",
+          "AIM Jobs": "https://analyticsindiamag.com/careers/",
+          "Data Elixir": "https://dataelixir.com/jobs"
+        },
+        "remote_global": {
+          "RemoteOK": "https://remoteok.com/remote-data-analyst-jobs",
+          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Data+Analyst",
+          "Remotive": "https://remotive.com/remote-jobs?search=Data+Analyst",
+          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Data+Analyst",
+          "Otta": "https://app.otta.com/jobs"
+        },
+        "direct_company_portal": "https://www.google.com/search?q=SBNRI+careers"
+      }
+    },
+    {
       "role_type": "machine_learning_engineer_intern",
       "role_category": "ML Engineering",
       "seniority": "intern",
@@ -2120,8 +2520,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "8",
       "posted_at": "2026-12-17T17:30:10Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 87.0274,
-      "relative_time": "3 days ago",
+      "hours_ago": 96.6637,
+      "relative_time": "4 days ago",
       "url": "https://unstop.com/internships/machine-learning-engineer-internship-fortune-analytics-1870932",
       "direct_job_url": "https://unstop.com/internships/machine-learning-engineer-internship-fortune-analytics-1870932",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Machine+Learning+Engineer+Internship+Fortune+Analytics&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -2258,8 +2658,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-17T16:52:09Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 87.661,
-      "relative_time": "3 days ago",
+      "hours_ago": 97.2973,
+      "relative_time": "4 days ago",
       "url": "https://unstop.com/internships/data-analytics-internship-zenotalent-1870914",
       "direct_job_url": "https://unstop.com/internships/data-analytics-internship-zenotalent-1870914",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Analytics+Internship+Zenotalent&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -2395,7 +2795,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-16T19:32:39Z",
       "posted_at_source": "updated_at",
-      "hours_ago": 108.986,
+      "hours_ago": 118.6223,
       "relative_time": "4 days ago",
       "url": "https://himalayas.app/companies/cloud-counselage-pvt-ltd/jobs/data-science-intern?utm_source=api",
       "direct_job_url": "https://himalayas.app/companies/cloud-counselage-pvt-ltd/jobs/data-science-intern?utm_source=api",
@@ -2534,7 +2934,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "8",
       "posted_at": "2026-12-16T18:53:46Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 109.6341,
+      "hours_ago": 119.2704,
       "relative_time": "4 days ago",
       "url": "https://unstop.com/internships/ai-engineer-internship-prexora-media-1868608",
       "direct_job_url": "https://unstop.com/internships/ai-engineer-internship-prexora-media-1868608",
@@ -2633,586 +3033,23 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
         },
         "direct_company_portal": "https://www.google.com/search?q=Prexora+Media+careers"
       }
-    },
-    {
-      "role_type": "data analytics intern",
-      "role_category": "data science",
-      "seniority": "intern",
-      "domain": "technology",
-      "min_years_experience": 0,
-      "max_years_experience": null,
-      "required_skills": [
-        "data_cleaning",
-        "exploratory_data_analysis",
-        "data_visualization",
-        "reporting",
-        "communication",
-        "structured_problem_solving",
-        "attention_to_detail",
-        "independent_work",
-        "remote_collaboration"
-      ],
-      "nice_to_have": [],
-      "analysis_method": "llm",
-      "analysis_model": "openai/gpt-oss-20b",
-      "analysis_cached": true,
-      "experience_source": null,
-      "title": "Data Analytics Internship",
-      "company": "Naismith Innovations",
-      "location": "Remote (verify location eligibility)",
-      "score": 0.634,
-      "tier": 2,
-      "category": "Data Science",
-      "priority": "Primary",
-      "badge": "🥈",
-      "posted_at": "2026-12-16T17:20:32Z",
-      "posted_at_source": "approved_date",
-      "hours_ago": 111.188,
-      "relative_time": "4 days ago",
-      "url": "https://unstop.com/internships/data-analytics-internship-naismith-innovations-1868498",
-      "direct_job_url": "https://unstop.com/internships/data-analytics-internship-naismith-innovations-1868498",
-      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Analytics+Internship+Naismith+Innovations&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-      "naukri_url": "https://www.naukri.com/data-analytics-internship-jobs-in-india",
-      "company_url": "https://unstop.com/internships/data-analytics-internship-naismith-innovations-1868498",
-      "source_type": "Unstop",
-      "source_domain": "unstop.com",
-      "company_job_verified": false,
-      "job_publisher": null,
-      "location_unverified": true,
-      "is_fresher": true,
-      "is_internship": true,
-      "matched_skills": [
-        "communication"
-      ],
-      "missing_skills": [
-        "data_cleaning",
-        "exploratory_data_analysis",
-        "data_visualization",
-        "reporting",
-        "structured_problem_solving",
-        "attention_to_detail",
-        "independent_work",
-        "remote_collaboration"
-      ],
-      "description": "Data Analytics Internship at Naismith Innovations. Naismith Innovations is hiring for Data Analytics Intern! About the Company: Naismith Innovations is seeking a curious Data Analytics Intern to support evidence-based decision-making through thoughtful data exploration and clear ...",
-      "raw_description": "Data Analytics Internship at Naismith Innovations. Naismith Innovations is hiring for Data Analytics Intern! About the Company: Naismith Innovations is seeking a curious Data Analytics Intern to support evidence-based decision-making through thoughtful data exploration and clear reporting. This two-month internship is remote and offers a monthly stipend of ₹12,000. The intern will work with team members to understand information needs, organize datasets, identify useful patterns, and communicate findings in a practical, accessible way. Responsibilities: Collect, clean, validate, and organize data from relevant sources. Conduct exploratory analyses to identify trends, anomalies, and meaningful comparisons. Prepare concise reports, summaries, and visual presentations that explain findings. Support the team in defining useful metrics and answering business questions with data. Document analysis steps and maintain care, accuracy, and confidentiality when handling information. Requirements: Suitable for candidates interested in developing an early-career foundation in data analytics; no prior professional experience is specified. Bring analytical curiosity, attention to detail, and a willingness to learn. Communicate observations clearly and approach unfamiliar problems in a structured manner. Be able to work independently in a remote setting and collaborate reliably with the team throughout the two-month internship.",
-      "contact_email": null,
-      "outreach_dm": null,
-      "is_post": false,
-      "post_author": null,
-      "deadline": "2027-01-20T17:32:00+05:30",
-      "end_date": "2027-01-20T17:32:00+05:30",
-      "semantic_skill_gap": {
-        "method": "template",
-        "fit_percentage": "70% Core Match",
-        "gap_percentage": "30% Skill Gap",
-        "gaps": [
-          {
-            "skill": "Causal Inference & Uplift Modeling",
-            "impact": "High Impact",
-            "category": "Experimentation",
-            "action": "Perform synthetic difference-in-differences or inverse probability weighting on a user churn dataset."
-          },
-          {
-            "skill": "A/B Testing Power Analysis & Sample Sizing",
-            "impact": "High Impact",
-            "category": "Product Analytics",
-            "action": "Simulate two-sample hypothesis testing in Python, calculating minimum detectable effect (MDE) and alpha/beta trade-offs."
-          },
-          {
-            "skill": "Advanced Feature Engineering & Imbalance",
-            "impact": "Medium Impact",
-            "category": "Modeling",
-            "action": "Implement SMOTE, Focal Loss, and Precision-Recall AUC curves for high-skew classification."
-          }
-        ],
-        "bridge_roadmap": "For Naismith Innovations's Data Analytics Internship: Construct an end-to-end user behavioral experiment simulation notebook in Python & SQL with synthetic A/B test results and statistical significance testing.",
-        "interview_talk_track": "I bridge the gap between predictive modeling and business impact by designing controlled hypothesis tests and estimating counterfactual treatment effects beyond standard correlation."
-      },
-      "skill_match_rate": 0.11,
-      "multi_source_urls": {
-        "general_india": {
-          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Data+Analytics+Internship+Naismith+Innovations&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-          "Naukri": "https://www.naukri.com/data-analytics-internship-jobs-in-india?k=Data+Analytics+Internship+Naismith+Innovations",
-          "Indeed India": "https://in.indeed.com/jobs?q=Data+Analytics+Internship+Naismith+Innovations&l=India&fromage=1",
-          "Foundit": "https://www.foundit.in/srp/results?query=Data+Analytics+Internship+Naismith+Innovations&locations=India",
-          "Glassdoor": "https://www.glassdoor.co.in/Job/india-data-analytics-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
-          "Shine": "https://www.shine.com/job-search/data-analytics-internship-jobs-in-india",
-          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Data+Analytics+Internship+Naismith+Innovations"
-        },
-        "tech_startup": {
-          "Wellfound": "https://wellfound.com/jobs?role=Data+Analytics+Internship&location=India",
-          "Instahyre": "https://www.instahyre.com/jobs-search?search=Data+Analytics+Internship+Naismith+Innovations",
-          "Cutshort": "https://cutshort.io/jobs?query=Data+Analytics+Internship",
-          "Hirist": "https://www.hirist.tech/search?keyword=Data+Analytics+Internship&exp=0-2",
-          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Data+Analytics+Internship"
-        },
-        "internships_freshers": {
-          "Internshala": "https://internshala.com/internships/data-analytics-internship-internship/",
-          "Unstop": "https://unstop.com/internships?keyword=Data+Analytics+Internship",
-          "LetsIntern": "https://www.letsintern.com/internships/data-analytics-internship-internships",
-          "Apna": "https://apna.co/jobs?q=Data+Analytics+Internship"
-        },
-        "data_analytics": {
-          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Data+Analytics+Internship",
-          "Kaggle Jobs": "https://www.kaggle.com/jobs",
-          "AIM Jobs": "https://analyticsindiamag.com/careers/",
-          "Data Elixir": "https://dataelixir.com/jobs"
-        },
-        "remote_global": {
-          "RemoteOK": "https://remoteok.com/remote-data-analytics-internship-jobs",
-          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Data+Analytics+Internship",
-          "Remotive": "https://remotive.com/remote-jobs?search=Data+Analytics+Internship",
-          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Data+Analytics+Internship",
-          "Otta": "https://app.otta.com/jobs"
-        },
-        "direct_company_portal": "https://www.google.com/search?q=Naismith+Innovations+careers"
-      }
-    },
-    {
-      "role_type": "data_analytics_internship",
-      "role_category": "Data Science",
-      "seniority": "intern",
-      "domain": "finance",
-      "min_years_experience": 0,
-      "max_years_experience": 0,
-      "required_skills": [
-        "sql",
-        "databases",
-        "microsoft_excel",
-        "data_cleaning",
-        "data_collection",
-        "data_organization",
-        "data_analysis",
-        "dashboards",
-        "visualisation",
-        "reporting",
-        "kpi_tracking",
-        "documentation",
-        "collaboration",
-        "analytical_skills",
-        "problem_solving",
-        "research",
-        "organisational_skills",
-        "attention_to_detail",
-        "independent_work",
-        "communication_skills"
-      ],
-      "nice_to_have": [
-        "python",
-        "pandas",
-        "numpy",
-        "power_bi",
-        "tableau"
-      ],
-      "analysis_method": "llm",
-      "analysis_model": "openai/gpt-oss-20b",
-      "analysis_cached": true,
-      "experience_source": "publisher",
-      "title": "Data Analytics Internship",
-      "company": "Springer Capital",
-      "location": "Remote (verify location eligibility)",
-      "score": 0.712,
-      "tier": 2,
-      "category": "Data Science",
-      "priority": "Primary",
-      "badge": "🥈",
-      "posted_at": "2026-12-16T17:15:06Z",
-      "posted_at_source": "approved_date",
-      "hours_ago": 111.2785,
-      "relative_time": "4 days ago",
-      "url": "https://unstop.com/internships/data-analytics-internship-springer-capital-1868461",
-      "direct_job_url": "https://unstop.com/internships/data-analytics-internship-springer-capital-1868461",
-      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Analytics+Internship+Springer+Capital&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-      "naukri_url": "https://www.naukri.com/data-analytics-internship-jobs-in-india",
-      "company_url": "https://unstop.com/internships/data-analytics-internship-springer-capital-1868461",
-      "source_type": "Unstop",
-      "source_domain": "unstop.com",
-      "company_job_verified": false,
-      "job_publisher": null,
-      "location_unverified": true,
-      "is_fresher": true,
-      "is_internship": true,
-      "matched_skills": [
-        "sql",
-        "problem_solving"
-      ],
-      "missing_skills": [
-        "databases",
-        "microsoft_excel",
-        "data_cleaning",
-        "data_collection",
-        "data_organization",
-        "data_analysis",
-        "dashboards",
-        "visualisation",
-        "reporting",
-        "kpi_tracking",
-        "documentation",
-        "collaboration",
-        "analytical_skills",
-        "research",
-        "organisational_skills",
-        "attention_to_detail",
-        "independent_work",
-        "communication_skills"
-      ],
-      "description": "Data Analytics Internship at Springer Capital. About the Role: Are you passionate about working with data, uncovering insights, and using information to solve business problems? We're looking for curious, analytical, and motivated Data Analytics Interns to join our remote team fo...",
-      "raw_description": "Data Analytics Internship at Springer Capital. About the Role: Are you passionate about working with data, uncovering insights, and using information to solve business problems? We're looking for curious, analytical, and motivated Data Analytics Interns to join our remote team for a three-month internship. This opportunity offers practical experience in data collection, cleaning, analysis, visualisation, and reporting. You'll have the opportunity to work with real-world datasets, explore industry-relevant tools, and contribute to projects that support informed business decisions. Whether you're a final-year student or a graduate looking to build a career in data analytics or business intelligence, this internship provides an opportunity to strengthen your technical abilities and develop valuable analytical experience. Responsibilities: Assist in collecting, cleaning, organising, and analysing datasets. Use SQL and databases for data retrieval, manipulation, and analysis. Work with Microsoft Excel to organise data, perform calculations, and prepare reports. Assist in creating dashboards and visualisations using Power BI, Tableau, or similar tools. Use Python libraries such as Pandas and NumPy to support data analysis activities. Perform exploratory data analysis to identify trends, patterns, and meaningful insights. Prepare reports and presentations based on analytical findings. Assist in tracking key performance indicators (KPIs) and monitoring business data. Maintain accurate documentation of data analysis activities and project contributions. Collaborate with team members on data-related projects and analytical tasks. Requirements: Bachelor's degree or equivalent qualification in Data Analytics, Statistics, Mathematics, Computer Science, Economics, Information Technology, or a related field. Applicants must either have graduated or be in their final year of study. Fresh graduates and previously graduated candidates are welcome to apply. Basic knowledge of data analytics and data analysis concepts. Understanding of SQL and database fundamentals. Familiarity with Microsoft Excel and data management. Basic knowledge of Python is preferred. Familiarity with data visualisation tools such as Power BI or Tableau is an advantage. Strong analytical and problem-solving skills. Good research and organisational abilities. Strong attention to detail and accuracy. Ability to work independently in a remote environment. Good communication skills and eagerness to learn. What You'll Gain: Real-world experience in data analytics and business intelligence. Hands-on experience with data cleaning, analysis, and visualisation. Exposure to industry-relevant tools such as SQL, Python, Excel, and Power BI. Mentorship and exposure to practical analytical processes. Opportunities to strengthen your analytical, technical, and problem-solving skills. Opportunities to build a professional portfolio through real-world data projects. Completion Certificate upon successful completion of the internship. Letter of Recommendation based on performance. Internship Details: Duration: 3 months Location: Remote (Work from Home) Stipend: Unpaid Perks: Completion Certificate and Letter of Recommendation Fresher eligible (Unstop eligibility tag).",
-      "contact_email": null,
-      "outreach_dm": null,
-      "is_post": false,
-      "post_author": null,
-      "deadline": "2026-12-30T00:00:00+05:30",
-      "end_date": "2026-12-30T00:00:00+05:30",
-      "semantic_skill_gap": {
-        "method": "template",
-        "fit_percentage": "71% Core Match",
-        "gap_percentage": "29% Skill Gap",
-        "gaps": [
-          {
-            "skill": "Causal Inference & Uplift Modeling",
-            "impact": "High Impact",
-            "category": "Experimentation",
-            "action": "Perform synthetic difference-in-differences or inverse probability weighting on a user churn dataset."
-          },
-          {
-            "skill": "A/B Testing Power Analysis & Sample Sizing",
-            "impact": "High Impact",
-            "category": "Product Analytics",
-            "action": "Simulate two-sample hypothesis testing in Python, calculating minimum detectable effect (MDE) and alpha/beta trade-offs."
-          },
-          {
-            "skill": "Advanced Feature Engineering & Imbalance",
-            "impact": "Medium Impact",
-            "category": "Modeling",
-            "action": "Implement SMOTE, Focal Loss, and Precision-Recall AUC curves for high-skew classification."
-          }
-        ],
-        "bridge_roadmap": "For Springer Capital's Data Analytics Internship: Construct an end-to-end user behavioral experiment simulation notebook in Python & SQL with synthetic A/B test results and statistical significance testing.",
-        "interview_talk_track": "I bridge the gap between predictive modeling and business impact by designing controlled hypothesis tests and estimating counterfactual treatment effects beyond standard correlation."
-      },
-      "skill_match_rate": 0.1,
-      "multi_source_urls": {
-        "general_india": {
-          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Data+Analytics+Internship+Springer+Capital&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-          "Naukri": "https://www.naukri.com/data-analytics-internship-jobs-in-india?k=Data+Analytics+Internship+Springer+Capital",
-          "Indeed India": "https://in.indeed.com/jobs?q=Data+Analytics+Internship+Springer+Capital&l=India&fromage=1",
-          "Foundit": "https://www.foundit.in/srp/results?query=Data+Analytics+Internship+Springer+Capital&locations=India",
-          "Glassdoor": "https://www.glassdoor.co.in/Job/india-data-analytics-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
-          "Shine": "https://www.shine.com/job-search/data-analytics-internship-jobs-in-india",
-          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Data+Analytics+Internship+Springer+Capital"
-        },
-        "tech_startup": {
-          "Wellfound": "https://wellfound.com/jobs?role=Data+Analytics+Internship&location=India",
-          "Instahyre": "https://www.instahyre.com/jobs-search?search=Data+Analytics+Internship+Springer+Capital",
-          "Cutshort": "https://cutshort.io/jobs?query=Data+Analytics+Internship",
-          "Hirist": "https://www.hirist.tech/search?keyword=Data+Analytics+Internship&exp=0-2",
-          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Data+Analytics+Internship"
-        },
-        "internships_freshers": {
-          "Internshala": "https://internshala.com/internships/data-analytics-internship-internship/",
-          "Unstop": "https://unstop.com/internships?keyword=Data+Analytics+Internship",
-          "LetsIntern": "https://www.letsintern.com/internships/data-analytics-internship-internships",
-          "Apna": "https://apna.co/jobs?q=Data+Analytics+Internship"
-        },
-        "data_analytics": {
-          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Data+Analytics+Internship",
-          "Kaggle Jobs": "https://www.kaggle.com/jobs",
-          "AIM Jobs": "https://analyticsindiamag.com/careers/",
-          "Data Elixir": "https://dataelixir.com/jobs"
-        },
-        "remote_global": {
-          "RemoteOK": "https://remoteok.com/remote-data-analytics-internship-jobs",
-          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Data+Analytics+Internship",
-          "Remotive": "https://remotive.com/remote-jobs?search=Data+Analytics+Internship",
-          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Data+Analytics+Internship",
-          "Otta": "https://app.otta.com/jobs"
-        },
-        "direct_company_portal": "https://www.google.com/search?q=Springer+Capital+careers"
-      }
-    },
-    {
-      "role_type": "data associate",
-      "role_category": "data engineering adjacent",
-      "seniority": "fresher",
-      "domain": "robotics",
-      "min_years_experience": 0,
-      "max_years_experience": null,
-      "required_skills": [
-        "robotics",
-        "teleoperation",
-        "data_collection",
-        "data_logging",
-        "quality_assurance"
-      ],
-      "nice_to_have": [],
-      "analysis_method": "llm",
-      "analysis_model": "openai/gpt-oss-20b",
-      "analysis_cached": true,
-      "experience_source": "publisher",
-      "title": "Data Associate",
-      "company": "SystematizeHA",
-      "location": "Bangalore",
-      "score": 0.527,
-      "tier": 9,
-      "category": "Data Engineering Adjacent",
-      "priority": "Optional",
-      "badge": "9",
-      "posted_at": "2026-12-16T12:32:55Z",
-      "posted_at_source": "approved_date",
-      "hours_ago": 115.9816,
-      "relative_time": "4 days ago",
-      "url": "https://unstop.com/jobs/data-associate-systematizeha-1867967",
-      "direct_job_url": "https://unstop.com/jobs/data-associate-systematizeha-1867967",
-      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Associate+SystematizeHA&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-      "naukri_url": "https://www.naukri.com/data-associate-jobs-in-india",
-      "company_url": "https://unstop.com/jobs/data-associate-systematizeha-1867967",
-      "source_type": "Unstop",
-      "source_domain": "unstop.com",
-      "company_job_verified": false,
-      "job_publisher": null,
-      "location_unverified": false,
-      "is_fresher": true,
-      "is_internship": true,
-      "matched_skills": [],
-      "missing_skills": [
-        "robotics",
-        "teleoperation",
-        "data_collection",
-        "data_logging",
-        "quality_assurance"
-      ],
-      "description": "Data Associate at SystematizeHA. SystematizeHA is hiring for Data Associate! SystematizeHA is hiring Data Associate for an on-site, full-time role at Dobbaspet, Bengaluru. You'll help collect real-world data that is used to train robots and AI systems. Freshers with at least 6 mo...",
-      "raw_description": "Data Associate at SystematizeHA. SystematizeHA is hiring for Data Associate! SystematizeHA is hiring Data Associate for an on-site, full-time role at Dobbaspet, Bengaluru. You'll help collect real-world data that is used to train robots and AI systems. Freshers with at least 6 months of internship experience are welcome. Key responsibilities: Operate robots and teleoperation devices (such as gaming controllers or VR setups) to carry out guided tasks and record data Follow the data collection steps for each task and keep accurate logs of every session Check recordings for quality and report any device or data issues to the team Requirements: Bachelor's degree or diploma in any discipline At least 6 months of internship or work experience in any field Based in Bengaluru or willing to relocate, as this is a full-time, in-office role Fresher eligible (Unstop eligibility tag).",
-      "contact_email": null,
-      "outreach_dm": null,
-      "is_post": false,
-      "post_author": null,
-      "deadline": "2026-12-30T00:00:00+05:30",
-      "end_date": "2026-12-30T00:00:00+05:30",
-      "semantic_skill_gap": {
-        "method": "template",
-        "fit_percentage": "70% Core Match",
-        "gap_percentage": "30% Skill Gap",
-        "gaps": [
-          {
-            "skill": "dbt Transformations & Data Modeling",
-            "impact": "High Impact",
-            "category": "Analytics Engineering",
-            "action": "Design a Kimball star-schema dimensional model with dbt staging, intermediate, and mart SQL models."
-          },
-          {
-            "skill": "Workflow Orchestration (Airflow / Prefect)",
-            "impact": "High Impact",
-            "category": "Data Pipelines",
-            "action": "Write an Airflow DAG that orchestrates data extraction, transformation, and automated schema tests."
-          },
-          {
-            "skill": "Automated Data Quality & Schema Testing",
-            "impact": "Medium Impact",
-            "category": "Data Reliability",
-            "action": "Implement dbt-expectations or Great Expectations tests verifying uniqueness, nullability, and referential integrity."
-          }
-        ],
-        "bridge_roadmap": "For SystematizeHA's Data Associate: Build a modular dbt-core repository transforming raw event streams into dimensional star schema marts with automated data quality schema tests.",
-        "interview_talk_track": "I treat data as a software product, writing tested, version-controlled SQL models in dbt with dimensional star schemas that serve reliable reporting."
-      },
-      "skill_match_rate": 0.0,
-      "multi_source_urls": {
-        "general_india": {
-          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Data+Associate+SystematizeHA&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-          "Naukri": "https://www.naukri.com/data-associate-jobs-in-india?k=Data+Associate+SystematizeHA",
-          "Indeed India": "https://in.indeed.com/jobs?q=Data+Associate+SystematizeHA&l=India&fromage=1",
-          "Foundit": "https://www.foundit.in/srp/results?query=Data+Associate+SystematizeHA&locations=India",
-          "Glassdoor": "https://www.glassdoor.co.in/Job/india-data-associate-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
-          "Shine": "https://www.shine.com/job-search/data-associate-jobs-in-india",
-          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Data+Associate+SystematizeHA"
-        },
-        "tech_startup": {
-          "Wellfound": "https://wellfound.com/jobs?role=Data+Associate&location=India",
-          "Instahyre": "https://www.instahyre.com/jobs-search?search=Data+Associate+SystematizeHA",
-          "Cutshort": "https://cutshort.io/jobs?query=Data+Associate",
-          "Hirist": "https://www.hirist.tech/search?keyword=Data+Associate&exp=0-2",
-          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Data+Associate"
-        },
-        "internships_freshers": {
-          "Internshala": "https://internshala.com/internships/data-associate-internship/",
-          "Unstop": "https://unstop.com/internships?keyword=Data+Associate",
-          "LetsIntern": "https://www.letsintern.com/internships/data-associate-internships",
-          "Apna": "https://apna.co/jobs?q=Data+Associate"
-        },
-        "data_analytics": {
-          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Data+Associate",
-          "Kaggle Jobs": "https://www.kaggle.com/jobs",
-          "AIM Jobs": "https://analyticsindiamag.com/careers/",
-          "Data Elixir": "https://dataelixir.com/jobs"
-        },
-        "remote_global": {
-          "RemoteOK": "https://remoteok.com/remote-data-associate-jobs",
-          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Data+Associate",
-          "Remotive": "https://remotive.com/remote-jobs?search=Data+Associate",
-          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Data+Associate",
-          "Otta": "https://app.otta.com/jobs"
-        },
-        "direct_company_portal": "https://www.google.com/search?q=SystematizeHA+careers"
-      }
-    },
-    {
-      "role_type": "data automation intern",
-      "role_category": "data engineering adjacent",
-      "seniority": "intern",
-      "domain": "financial services",
-      "min_years_experience": 0,
-      "max_years_experience": null,
-      "required_skills": [
-        "python",
-        "sql",
-        "excel",
-        "data_cleaning",
-        "data_processing",
-        "data_validation",
-        "workflow_automation",
-        "process_improvement"
-      ],
-      "nice_to_have": [
-        "apis",
-        "json",
-        "automation_tools",
-        "pandas",
-        "numpy"
-      ],
-      "analysis_method": "llm",
-      "analysis_model": "openai/gpt-oss-20b",
-      "analysis_cached": true,
-      "experience_source": null,
-      "title": "Data Automation Internship",
-      "company": "Springer Capital",
-      "location": "Remote (verify location eligibility)",
-      "score": 0.667,
-      "tier": 9,
-      "category": "Data Engineering Adjacent",
-      "priority": "Optional",
-      "badge": "9",
-      "posted_at": "2026-12-16T12:03:12Z",
-      "posted_at_source": "approved_date",
-      "hours_ago": 116.4768,
-      "relative_time": "4 days ago",
-      "url": "https://unstop.com/internships/data-automation-internship-springer-capital-1868079",
-      "direct_job_url": "https://unstop.com/internships/data-automation-internship-springer-capital-1868079",
-      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Automation+Internship+Springer+Capital&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-      "naukri_url": "https://www.naukri.com/data-automation-internship-jobs-in-india",
-      "company_url": "https://unstop.com/internships/data-automation-internship-springer-capital-1868079",
-      "source_type": "Unstop",
-      "source_domain": "unstop.com",
-      "company_job_verified": false,
-      "job_publisher": null,
-      "location_unverified": true,
-      "is_fresher": true,
-      "is_internship": true,
-      "matched_skills": [
-        "python",
-        "sql",
-        "excel"
-      ],
-      "missing_skills": [
-        "data_cleaning",
-        "data_processing",
-        "data_validation",
-        "workflow_automation",
-        "process_improvement"
-      ],
-      "description": "Data Automation Internship at Springer Capital. About the Role Are you interested in using technology to eliminate repetitive tasks, streamline data processes, and improve operational efficiency? We're looking for curious, analytical, and motivated Data Automation Interns to join...",
-      "raw_description": "Data Automation Internship at Springer Capital. About the Role Are you interested in using technology to eliminate repetitive tasks, streamline data processes, and improve operational efficiency? We're looking for curious, analytical, and motivated Data Automation Interns to join our remote team for a three-month internship. This opportunity offers practical experience in data processing, workflow automation, and scripting. You'll have the opportunity to work with Python, SQL, APIs, and other data tools while contributing to projects that improve the accuracy, efficiency, and reliability of recurring data operations. Whether you're a final-year student or a graduate looking to build a career in data automation, data engineering, or process improvement, this internship provides an opportunity to develop valuable technical skills through practical projects. Responsibilities Assist in automating recurring data collection, cleaning, processing, and reporting tasks. Develop and maintain basic automation scripts using Python. Work with structured datasets, spreadsheets, and databases to organise and process information. Use SQL to retrieve, filter, and manipulate data from databases. Assist in integrating data from different sources using APIs and other available tools. Identify repetitive manual processes and recommend opportunities for automation. Perform data validation and quality checks to ensure accuracy and consistency. Support the development of automated reports and dashboards. Document automation workflows, scripts, and technical processes. Collaborate with team members to improve existing data workflows. Requirements Educational Qualification: Bachelor's degree or equivalent qualification in Computer Science, Data Engineering, Information Technology, Software Engineering, Statistics, Mathematics, or a related field. Applicants must either have graduated or be in their final year of study. Fresh graduates and previously graduated candidates are welcome to apply. Basic knowledge of Python programming and scripting. Understanding of SQL and database fundamentals. Familiarity with Microsoft Excel or Google Sheets. Basic understanding of data cleaning, data processing, and data validation. Interest in workflow automation and process improvement. Familiarity with APIs, JSON, or automation tools is an advantage. Knowledge of Python libraries such as Pandas and NumPy is a plus. Strong analytical and problem-solving skills. Good attention to detail and organisational abilities. Ability to work independently in a remote environment. Good communication skills and willingness to learn. What You'll Gain Hands-on experience in data processing and workflow automation. Practical exposure to Python, SQL, APIs, and spreadsheet-based automation. Experience identifying and improving repetitive business processes. Mentorship and guidance from experienced professionals. Opportunities to strengthen your technical and problem-solving skills. Practical projects to help build and strengthen your technical portfolio. Completion Certificate upon successful completion of the internship. Letter of Recommendation based on performance. Internship Details Duration: 3 months Location: Remote (Work from Home) Stipend: Unpaid Perks: Completion Certificate and Letter of Recommendation",
-      "contact_email": null,
-      "outreach_dm": null,
-      "is_post": false,
-      "post_author": null,
-      "deadline": "2026-12-30T16:36:58+05:30",
-      "end_date": "2026-12-30T16:36:58+05:30",
-      "semantic_skill_gap": {
-        "method": "template",
-        "fit_percentage": "70% Core Match",
-        "gap_percentage": "30% Skill Gap",
-        "gaps": [
-          {
-            "skill": "dbt Transformations & Data Modeling",
-            "impact": "High Impact",
-            "category": "Analytics Engineering",
-            "action": "Design a Kimball star-schema dimensional model with dbt staging, intermediate, and mart SQL models."
-          },
-          {
-            "skill": "Workflow Orchestration (Airflow / Prefect)",
-            "impact": "High Impact",
-            "category": "Data Pipelines",
-            "action": "Write an Airflow DAG that orchestrates data extraction, transformation, and automated schema tests."
-          },
-          {
-            "skill": "Automated Data Quality & Schema Testing",
-            "impact": "Medium Impact",
-            "category": "Data Reliability",
-            "action": "Implement dbt-expectations or Great Expectations tests verifying uniqueness, nullability, and referential integrity."
-          }
-        ],
-        "bridge_roadmap": "For Springer Capital's Data Automation Internship: Build a modular dbt-core repository transforming raw event streams into dimensional star schema marts with automated data quality schema tests.",
-        "interview_talk_track": "I treat data as a software product, writing tested, version-controlled SQL models in dbt with dimensional star schemas that serve reliable reporting."
-      },
-      "skill_match_rate": 0.38,
-      "multi_source_urls": {
-        "general_india": {
-          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Data+Automation+Internship+Springer+Capital&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-          "Naukri": "https://www.naukri.com/data-automation-internship-jobs-in-india?k=Data+Automation+Internship+Springer+Capital",
-          "Indeed India": "https://in.indeed.com/jobs?q=Data+Automation+Internship+Springer+Capital&l=India&fromage=1",
-          "Foundit": "https://www.foundit.in/srp/results?query=Data+Automation+Internship+Springer+Capital&locations=India",
-          "Glassdoor": "https://www.glassdoor.co.in/Job/india-data-automation-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
-          "Shine": "https://www.shine.com/job-search/data-automation-internship-jobs-in-india",
-          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Data+Automation+Internship+Springer+Capital"
-        },
-        "tech_startup": {
-          "Wellfound": "https://wellfound.com/jobs?role=Data+Automation+Internship&location=India",
-          "Instahyre": "https://www.instahyre.com/jobs-search?search=Data+Automation+Internship+Springer+Capital",
-          "Cutshort": "https://cutshort.io/jobs?query=Data+Automation+Internship",
-          "Hirist": "https://www.hirist.tech/search?keyword=Data+Automation+Internship&exp=0-2",
-          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Data+Automation+Internship"
-        },
-        "internships_freshers": {
-          "Internshala": "https://internshala.com/internships/data-automation-internship-internship/",
-          "Unstop": "https://unstop.com/internships?keyword=Data+Automation+Internship",
-          "LetsIntern": "https://www.letsintern.com/internships/data-automation-internship-internships",
-          "Apna": "https://apna.co/jobs?q=Data+Automation+Internship"
-        },
-        "data_analytics": {
-          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Data+Automation+Internship",
-          "Kaggle Jobs": "https://www.kaggle.com/jobs",
-          "AIM Jobs": "https://analyticsindiamag.com/careers/",
-          "Data Elixir": "https://dataelixir.com/jobs"
-        },
-        "remote_global": {
-          "RemoteOK": "https://remoteok.com/remote-data-automation-internship-jobs",
-          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Data+Automation+Internship",
-          "Remotive": "https://remotive.com/remote-jobs?search=Data+Automation+Internship",
-          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Data+Automation+Internship",
-          "Otta": "https://app.otta.com/jobs"
-        },
-        "direct_company_portal": "https://www.google.com/search?q=Springer+Capital+careers"
-      }
     }
   ],
   "stats": {
-    "total_jobs_evaluated": 18,
+    "total_jobs_evaluated": 17,
     "primary_matches": 13,
-    "secondary_matches": 3,
-    "adjacent_matches": 2,
-    "full_time_matches": 2,
-    "internship_matches": 16,
-    "last_sync": "2026-12-21T08:31:50Z"
+    "secondary_matches": 4,
+    "adjacent_matches": 0,
+    "full_time_matches": 4,
+    "internship_matches": 13,
+    "last_sync": "2026-12-21T18:10:03Z"
   },
-  "total_jobs": 18,
-  "last_updated": "2026-12-21T08:31:50Z",
-  "last_remotive_sync": "2026-12-21T08:30Z",
-  "last_himalayas_sync": "2026-12-21T08:30Z",
+  "total_jobs": 17,
+  "last_updated": "2026-12-21T18:10:03Z",
+  "last_remotive_sync": "2026-12-21T18:09Z",
+  "last_himalayas_sync": "2026-12-21T18:09Z",
   "last_adzuna_sync": "2026-12-02T09:32Z",
   "last_jsearch_sync": "2026-12-02T09:32Z",
-  "last_linkedin_sync": "2026-12-21T08:30Z",
-  "last_unstop_sync": "2026-12-21T08:30Z"
+  "last_linkedin_sync": "2026-12-21T18:09Z",
+  "last_unstop_sync": "2026-12-21T18:09Z"
 };
