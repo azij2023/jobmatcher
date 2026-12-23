@@ -678,6 +678,139 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
   },
   "jobs": [
     {
+      "role_type": "ai_product_intern",
+      "role_category": "Product",
+      "seniority": "intern",
+      "domain": "hr_tech",
+      "min_years_experience": 0,
+      "max_years_experience": null,
+      "required_skills": [
+        "python",
+        "llm_api",
+        "retrieval",
+        "llm_evaluation",
+        "tool_and_function_calling",
+        "product_development"
+      ],
+      "nice_to_have": [
+        "hr_domain_knowledge",
+        "ai_agent_development",
+        "deployment_practices"
+      ],
+      "analysis_method": "llm",
+      "analysis_model": "openai/gpt-oss-20b",
+      "analysis_cached": false,
+      "experience_source": "publisher",
+      "title": "AI Product Internship",
+      "company": "HRise",
+      "location": "Remote (verify location eligibility)",
+      "score": 0.663,
+      "tier": 5,
+      "category": "Product",
+      "priority": "Primary",
+      "badge": "5",
+      "posted_at": "2026-12-23T11:44:31Z",
+      "posted_at_source": "approved_date",
+      "hours_ago": 2.6666,
+      "relative_time": "2 hours ago",
+      "url": "https://unstop.com/internships/ai-product-internship-hrise-1884143",
+      "direct_job_url": "https://unstop.com/internships/ai-product-internship-hrise-1884143",
+      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=AI+Product+Internship+HRise&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+      "naukri_url": "https://www.naukri.com/ai-product-internship-jobs-in-india",
+      "company_url": "https://unstop.com/internships/ai-product-internship-hrise-1884143",
+      "source_type": "Unstop",
+      "source_domain": "unstop.com",
+      "company_job_verified": false,
+      "job_publisher": null,
+      "location_unverified": true,
+      "is_fresher": true,
+      "is_internship": true,
+      "matched_skills": [
+        "python"
+      ],
+      "missing_skills": [
+        "llm_api",
+        "retrieval",
+        "llm_evaluation",
+        "tool_and_function_calling",
+        "product_development"
+      ],
+      "description": "AI Product Internship at HRise. HRise is hiring for AI Product Intern About the Company HRise is building a new model for recruitment in which AI agents are trained in the HR profession and in a client’s business, then placed into roles where they own meaningful outcomes. The tea...",
+      "raw_description": "AI Product Internship at HRise. HRise is hiring for AI Product Intern About the Company HRise is building a new model for recruitment in which AI agents are trained in the HR profession and in a client’s business, then placed into roles where they own meaningful outcomes. The team is developing the product and deployment practices that make these agentic colleagues useful in real workplaces. This remote internship offers hands-on experience in AI product development and the application of AI to HR and business workflows. Responsibilities Design, build, test, and ship a working product component that is reviewed by the team and used in practice. Create evaluations and test cases to assess whether AI agents perform their assigned roles reliably, then use results to improve quality. Shape how agents receive knowledge, tools, and context so their work reflects the judgment and methods of a trained HR colleague. Document experiments, failures, findings, and next steps in a clear learning log that helps the team build on your work. Share progress regularly, scope problems independently, and raise questions early while collaborating remotely. Requirements Currently studying or recently graduated from an IIT or comparable engineering college, preferably with a CGPA of 8.0/10 or above. Background in computer science, information technology, AI, data science, or a related engineering branch. Strong Python skills and a project, repository, or product you can explain in detail. Practical experience building with LLM APIs, plus familiarity with retrieval, LLM evaluation, or tool and function calling. Availability for a six-month remote internship, with sufficient weekly commitment to deliver working product improvements. Clear written communication, curiosity about how people and organisations work, and a strong sense of ownership. The internship provides a monthly stipend of ₹35,000. Strong academic performance is valued, while the quality of your work, debugging, and ownership will be central to the selection process. Fresher eligible (Unstop eligibility tag).",
+      "contact_email": null,
+      "outreach_dm": null,
+      "is_post": false,
+      "post_author": null,
+      "deadline": "2027-01-06T00:00:00+05:30",
+      "end_date": "2027-01-06T00:00:00+05:30",
+      "semantic_skill_gap": {
+        "method": "template",
+        "fit_percentage": "70% Core Match",
+        "gap_percentage": "30% Skill Gap",
+        "gaps": [
+          {
+            "skill": "Product Teardown & PRD Documentation",
+            "impact": "High Impact",
+            "category": "Product Thinking",
+            "action": "Write a 3-page product requirements document (PRD) with user stories, acceptance criteria, and KPI definitions."
+          },
+          {
+            "skill": "Telemetry Schema Design & Event Tracking",
+            "impact": "High Impact",
+            "category": "Product Analytics",
+            "action": "Map out an event logging taxonomy (clickstream, funnel steps) and write SQL queries for conversion drop-offs."
+          },
+          {
+            "skill": "User Journey Mapping & Prioritization",
+            "impact": "Medium Impact",
+            "category": "Execution",
+            "action": "Score feature ideas using the RICE framework (Reach, Impact, Confidence, Effort) with explicit data justification."
+          }
+        ],
+        "bridge_roadmap": "For HRise's AI Product Internship: Publish a comprehensive 2-page teardown of a core consumer flow (e.g. Swiggy Instamart checkout or Groww onboarding) detailing telemetry tracking and metric trade-offs.",
+        "interview_talk_track": "I combine analytical rigor in SQL and metric decomposition with first-principles customer empathy to ruthlessly prioritize high-impact feature experiments."
+      },
+      "skill_match_rate": 0.17,
+      "multi_source_urls": {
+        "general_india": {
+          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=AI+Product+Internship+HRise&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+          "Naukri": "https://www.naukri.com/ai-product-internship-jobs-in-india?k=AI+Product+Internship+HRise",
+          "Indeed India": "https://in.indeed.com/jobs?q=AI+Product+Internship+HRise&l=India&fromage=1",
+          "Foundit": "https://www.foundit.in/srp/results?query=AI+Product+Internship+HRise&locations=India",
+          "Glassdoor": "https://www.glassdoor.co.in/Job/india-ai-product-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
+          "Shine": "https://www.shine.com/job-search/ai-product-internship-jobs-in-india",
+          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=AI+Product+Internship+HRise"
+        },
+        "tech_startup": {
+          "Wellfound": "https://wellfound.com/jobs?role=AI+Product+Internship&location=India",
+          "Instahyre": "https://www.instahyre.com/jobs-search?search=AI+Product+Internship+HRise",
+          "Cutshort": "https://cutshort.io/jobs?query=AI+Product+Internship",
+          "Hirist": "https://www.hirist.tech/search?keyword=AI+Product+Internship&exp=0-2",
+          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=AI+Product+Internship"
+        },
+        "internships_freshers": {
+          "Internshala": "https://internshala.com/internships/ai-product-internship-internship/",
+          "Unstop": "https://unstop.com/internships?keyword=AI+Product+Internship",
+          "LetsIntern": "https://www.letsintern.com/internships/ai-product-internship-internships",
+          "Apna": "https://apna.co/jobs?q=AI+Product+Internship"
+        },
+        "data_analytics": {
+          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=AI+Product+Internship",
+          "Kaggle Jobs": "https://www.kaggle.com/jobs",
+          "AIM Jobs": "https://analyticsindiamag.com/careers/",
+          "Data Elixir": "https://dataelixir.com/jobs"
+        },
+        "remote_global": {
+          "RemoteOK": "https://remoteok.com/remote-ai-product-internship-jobs",
+          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=AI+Product+Internship",
+          "Remotive": "https://remotive.com/remote-jobs?search=AI+Product+Internship",
+          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=AI+Product+Internship",
+          "Otta": "https://app.otta.com/jobs"
+        },
+        "direct_company_portal": "https://www.google.com/search?q=HRise+careers"
+      }
+    },
+    {
       "role_type": "operations associate",
       "role_category": "other",
       "seniority": "associate",
@@ -704,7 +837,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       ],
       "domain": "affiliate_marketing",
       "analysis_method": "llm",
-      "analysis_cached": false,
+      "analysis_cached": true,
       "experience_source": null,
       "title": "Operations Associate",
       "company": "Monetize Info LLP",
@@ -716,8 +849,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "6",
       "posted_at": "2026-12-23T06:31:00Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 0.1286,
-      "relative_time": "7 minutes ago",
+      "hours_ago": 7.8919,
+      "relative_time": "7 hours ago",
       "url": "https://unstop.com/jobs/operations-associate-monetize-info-llp-1883476",
       "direct_job_url": "https://unstop.com/jobs/operations-associate-monetize-info-llp-1883476",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Operations+Associate+Monetize+Info+LLP&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -758,8 +891,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "end_date": "2027-01-06T00:00:00+05:30",
       "semantic_skill_gap": {
         "method": "template",
-        "fit_percentage": "94% Core Match",
-        "gap_percentage": "6% Skill Gap",
+        "fit_percentage": "70% Core Match",
+        "gap_percentage": "30% Skill Gap",
         "gaps": [
           {
             "skill": "3-Statement Financial & Unit Economics Modeling",
@@ -868,7 +1001,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       ],
       "analysis_method": "llm",
       "analysis_model": "openai/gpt-oss-20b",
-      "analysis_cached": false,
+      "analysis_cached": true,
       "experience_source": "publisher",
       "title": "Data Intelligence Internship",
       "company": "LuxeCurio Private Limited",
@@ -880,8 +1013,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "9",
       "posted_at": "2026-12-23T04:58:43Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 1.6667,
-      "relative_time": "1 hours ago",
+      "hours_ago": 9.4299,
+      "relative_time": "9 hours ago",
       "url": "https://unstop.com/internships/data-intelligence-internship-luxecurio-private-limited-1882827",
       "direct_job_url": "https://unstop.com/internships/data-intelligence-internship-luxecurio-private-limited-1882827",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Intelligence+Internship+LuxeCurio+Private+Limited&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -1029,7 +1162,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "8",
       "posted_at": "2026-12-22T06:05:17Z",
       "posted_at_source": "relative_time",
-      "hours_ago": 24.5572,
+      "hours_ago": 32.3205,
       "relative_time": "1 days ago",
       "url": "https://in.linkedin.com/jobs/view/machine-learning-engineer-at-xander-continental-llp-4504406945",
       "direct_job_url": "https://in.linkedin.com/jobs/view/machine-learning-engineer-at-xander-continental-llp-4504406945",
@@ -1200,7 +1333,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "8",
       "posted_at": "2026-12-22T04:29:00Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 26.162,
+      "hours_ago": 33.9252,
       "relative_time": "1 days ago",
       "url": "https://unstop.com/internships/agentic-ai-rd-engineer-devtechaiorg-1880408",
       "direct_job_url": "https://unstop.com/internships/agentic-ai-rd-engineer-devtechaiorg-1880408",
@@ -1357,8 +1490,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-21T14:09:39Z",
       "posted_at_source": "relative_time",
-      "hours_ago": 40.4845,
-      "relative_time": "1 days ago",
+      "hours_ago": 48.2477,
+      "relative_time": "2 days ago",
       "url": "https://in.linkedin.com/jobs/view/data-analyst-fresher-at-jobaaj-com-4504028087",
       "direct_job_url": "https://in.linkedin.com/jobs/view/data-analyst-fresher-at-jobaaj-com-4504028087",
       "linkedin_url": "https://in.linkedin.com/jobs/view/data-analyst-fresher-at-jobaaj-com-4504028087",
@@ -1505,8 +1638,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "8",
       "posted_at": "2026-12-21T08:31:12Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 46.1253,
-      "relative_time": "1 days ago",
+      "hours_ago": 53.8885,
+      "relative_time": "2 days ago",
       "url": "https://unstop.com/internships/machine-learning-internship-rootedai-1877970",
       "direct_job_url": "https://unstop.com/internships/machine-learning-internship-rootedai-1877970",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Machine+Learning+Internship+RootedAI&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -1639,8 +1772,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-21T08:23:18Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 46.257,
-      "relative_time": "1 days ago",
+      "hours_ago": 54.0202,
+      "relative_time": "2 days ago",
       "url": "https://unstop.com/internships/data-science-ml-internship-intelleqacademy-1876794",
       "direct_job_url": "https://unstop.com/internships/data-science-ml-internship-intelleqacademy-1876794",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Science+%26+ML+Internship+IntelleQAcademy&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -1782,8 +1915,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-21T08:20:58Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 46.2958,
-      "relative_time": "1 days ago",
+      "hours_ago": 54.0591,
+      "relative_time": "2 days ago",
       "url": "https://unstop.com/internships/data-analytics-internship-intelleqacademy-1876802",
       "direct_job_url": "https://unstop.com/internships/data-analytics-internship-intelleqacademy-1876802",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Analytics+Internship+IntelleQAcademy&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -1926,8 +2059,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "8",
       "posted_at": "2026-12-21T08:05:33Z",
       "posted_at_source": "updated_at",
-      "hours_ago": 46.5528,
-      "relative_time": "1 days ago",
+      "hours_ago": 54.316,
+      "relative_time": "2 days ago",
       "url": "https://himalayas.app/companies/hypeon-ai/jobs/ai-engineer-intern-india?utm_source=api",
       "direct_job_url": "https://himalayas.app/companies/hypeon-ai/jobs/ai-engineer-intern-india?utm_source=api",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=AI+Engineer+Intern+HypeOn+AI&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -2070,7 +2203,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-21T04:03:15Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 50.5911,
+      "hours_ago": 58.3544,
       "relative_time": "2 days ago",
       "url": "https://unstop.com/internships/data-science-internship-zeronetpay-1876905",
       "direct_job_url": "https://unstop.com/internships/data-science-internship-zeronetpay-1876905",
@@ -2210,7 +2343,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-20T14:26:44Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 64.1997,
+      "hours_ago": 71.963,
       "relative_time": "2 days ago",
       "url": "https://unstop.com/internships/data-analyst-internship-zeronetpay-1876255",
       "direct_job_url": "https://unstop.com/internships/data-analyst-internship-zeronetpay-1876255",
@@ -2345,8 +2478,8 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-20T10:00:19Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 68.64,
-      "relative_time": "2 days ago",
+      "hours_ago": 76.4033,
+      "relative_time": "3 days ago",
       "url": "https://unstop.com/jobs/data-analyst-vitrinaai-1875538",
       "direct_job_url": "https://unstop.com/jobs/data-analyst-vitrinaai-1875538",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Vitrina.AI&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -2481,7 +2614,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-19T15:18:25Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 87.3383,
+      "hours_ago": 95.1016,
       "relative_time": "3 days ago",
       "url": "https://unstop.com/internships/data-analyst-internship-talentcv-1874596",
       "direct_job_url": "https://unstop.com/internships/data-analyst-internship-talentcv-1874596",
@@ -2616,7 +2749,7 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
       "badge": "🥈",
       "posted_at": "2026-12-19T00:48:38Z",
       "posted_at_source": "relative_time",
-      "hours_ago": 101.8347,
+      "hours_ago": 109.598,
       "relative_time": "4 days ago",
       "url": "https://in.linkedin.com/jobs/view/data-scientist-at-paypal-4504116987",
       "direct_job_url": "https://in.linkedin.com/jobs/view/data-scientist-at-paypal-4504116987",
@@ -2719,303 +2852,23 @@ window.JOB_MATCHER_DATA = window.JOB_DATA = {
         },
         "direct_company_portal": "https://www.google.com/search?q=PayPal+careers"
       }
-    },
-    {
-      "role_type": "data science and machine learning intern",
-      "role_category": "Data Science",
-      "seniority": "intern",
-      "domain": "Information Technology",
-      "min_years_experience": 0,
-      "max_years_experience": null,
-      "required_skills": [
-        "python",
-        "statistics",
-        "data_analysis",
-        "machine_learning"
-      ],
-      "nice_to_have": [
-        "logical_thinking",
-        "problem_solving",
-        "attention_to_detail",
-        "willingness_to_learn_new_technologies",
-        "communication",
-        "collaboration"
-      ],
-      "analysis_method": "llm",
-      "analysis_model": "openai/gpt-oss-20b",
-      "analysis_cached": true,
-      "experience_source": "publisher",
-      "title": "Data Science and Machine Learning Internship",
-      "company": "Bharat Academix",
-      "location": "Bangalore, Chennai, Delhi, Hyderabad",
-      "score": 0.956,
-      "tier": 2,
-      "category": "Data Science",
-      "priority": "Primary",
-      "badge": "🥈",
-      "posted_at": "2026-12-18T12:15:08Z",
-      "posted_at_source": "approved_date",
-      "hours_ago": 114.3931,
-      "relative_time": "4 days ago",
-      "url": "https://unstop.com/internships/data-science-and-machine-learning-internship-bharat-academix-1872307",
-      "direct_job_url": "https://unstop.com/internships/data-science-and-machine-learning-internship-bharat-academix-1872307",
-      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Science+and+Machine+Learning+Internship+Bharat+Academix&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-      "naukri_url": "https://www.naukri.com/data-science-and-machine-learning-internship-jobs-in-india",
-      "company_url": "https://unstop.com/internships/data-science-and-machine-learning-internship-bharat-academix-1872307",
-      "source_type": "Unstop",
-      "source_domain": "unstop.com",
-      "company_job_verified": false,
-      "job_publisher": null,
-      "location_unverified": false,
-      "is_fresher": true,
-      "is_internship": true,
-      "matched_skills": [
-        "python",
-        "statistics",
-        "machine_learning"
-      ],
-      "missing_skills": [
-        "data_analysis"
-      ],
-      "description": "Data Science and Machine Learning Internship at Bharat Academix. Bharat Academix is Hiring: Data Science and Machine Learning Intern About the Company Bharat Academix is seeking a motivated Data Science and Machine Learning Intern to contribute to practical, data-driven initiativ...",
-      "raw_description": "Data Science and Machine Learning Internship at Bharat Academix. Bharat Academix is Hiring: Data Science and Machine Learning Intern About the Company Bharat Academix is seeking a motivated Data Science and Machine Learning Intern to contribute to practical, data-driven initiatives. This internship provides undergraduate students and freshers with an opportunity to apply analytical thinking, develop technical skills, and gain hands-on experience working with real-world datasets and machine learning techniques. Responsibilities Collect, clean, organize, and analyze datasets to identify meaningful patterns and insights. Assist in preparing data for experiments and supporting the development and evaluation of machine learning models. Document analytical methods, results, and observations clearly for the team. Collaborate with colleagues to translate project requirements into measurable data tasks. Present analytical findings and contribute to data-driven decision-making. Requirements Undergraduate students and freshers interested in Data Science and Machine Learning. Basic understanding of Python, statistics, data analysis, or machine learning is preferred. Strong logical thinking and problem-solving abilities. Attention to detail and willingness to learn new technologies. Good communication and collaboration skills. Internship Details Position: Data Science and Machine Learning Intern Location: Delhi, Chennai, Bangalore, or Hyderabad Duration: 2 Months Monthly Stipend: ₹35,000 Eligibility: Undergraduate Students and Freshers Industry: Information Technology / Data Science For queries regarding this opportunity, contact the Bharat Academix Careers Team at careers@bharatacademix.com . Join Bharat Academix and gain practical experience in Data Science and Machine Learning! Fresher eligible (Unstop eligibility tag).",
-      "contact_email": null,
-      "outreach_dm": null,
-      "is_post": false,
-      "post_author": null,
-      "deadline": "2027-01-09T21:00:00+05:30",
-      "end_date": "2027-01-09T21:00:00+05:30",
-      "semantic_skill_gap": {
-        "method": "template",
-        "fit_percentage": "95% Core Match",
-        "gap_percentage": "5% Skill Gap",
-        "gaps": [
-          {
-            "skill": "Causal Inference & Uplift Modeling",
-            "impact": "High Impact",
-            "category": "Experimentation",
-            "action": "Perform synthetic difference-in-differences or inverse probability weighting on a user churn dataset."
-          },
-          {
-            "skill": "A/B Testing Power Analysis & Sample Sizing",
-            "impact": "High Impact",
-            "category": "Product Analytics",
-            "action": "Simulate two-sample hypothesis testing in Python, calculating minimum detectable effect (MDE) and alpha/beta trade-offs."
-          },
-          {
-            "skill": "Advanced Feature Engineering & Imbalance",
-            "impact": "Medium Impact",
-            "category": "Modeling",
-            "action": "Implement SMOTE, Focal Loss, and Precision-Recall AUC curves for high-skew classification."
-          }
-        ],
-        "bridge_roadmap": "For Bharat Academix's Data Science and Machine Learning Internship: Construct an end-to-end user behavioral experiment simulation notebook in Python & SQL with synthetic A/B test results and statistical significance testing.",
-        "interview_talk_track": "I bridge the gap between predictive modeling and business impact by designing controlled hypothesis tests and estimating counterfactual treatment effects beyond standard correlation."
-      },
-      "skill_match_rate": 0.75,
-      "multi_source_urls": {
-        "general_india": {
-          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Data+Science+and+Machine+Learning+Internship+Bharat+Academix&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-          "Naukri": "https://www.naukri.com/data-science-and-machine-learning-internship-jobs-in-india?k=Data+Science+and+Machine+Learning+Internship+Bharat+Academix",
-          "Indeed India": "https://in.indeed.com/jobs?q=Data+Science+and+Machine+Learning+Internship+Bharat+Academix&l=India&fromage=1",
-          "Foundit": "https://www.foundit.in/srp/results?query=Data+Science+and+Machine+Learning+Internship+Bharat+Academix&locations=India",
-          "Glassdoor": "https://www.glassdoor.co.in/Job/india-data-science-and-machine-learning-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
-          "Shine": "https://www.shine.com/job-search/data-science-and-machine-learning-internship-jobs-in-india",
-          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Data+Science+and+Machine+Learning+Internship+Bharat+Academix"
-        },
-        "tech_startup": {
-          "Wellfound": "https://wellfound.com/jobs?role=Data+Science+and+Machine+Learning+Internship&location=India",
-          "Instahyre": "https://www.instahyre.com/jobs-search?search=Data+Science+and+Machine+Learning+Internship+Bharat+Academix",
-          "Cutshort": "https://cutshort.io/jobs?query=Data+Science+and+Machine+Learning+Internship",
-          "Hirist": "https://www.hirist.tech/search?keyword=Data+Science+and+Machine+Learning+Internship&exp=0-2",
-          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Data+Science+and+Machine+Learning+Internship"
-        },
-        "internships_freshers": {
-          "Internshala": "https://internshala.com/internships/data-science-and-machine-learning-internship-internship/",
-          "Unstop": "https://unstop.com/internships?keyword=Data+Science+and+Machine+Learning+Internship",
-          "LetsIntern": "https://www.letsintern.com/internships/data-science-and-machine-learning-internship-internships",
-          "Apna": "https://apna.co/jobs?q=Data+Science+and+Machine+Learning+Internship"
-        },
-        "data_analytics": {
-          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Data+Science+and+Machine+Learning+Internship",
-          "Kaggle Jobs": "https://www.kaggle.com/jobs",
-          "AIM Jobs": "https://analyticsindiamag.com/careers/",
-          "Data Elixir": "https://dataelixir.com/jobs"
-        },
-        "remote_global": {
-          "RemoteOK": "https://remoteok.com/remote-data-science-and-machine-learning-internship-jobs",
-          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Data+Science+and+Machine+Learning+Internship",
-          "Remotive": "https://remotive.com/remote-jobs?search=Data+Science+and+Machine+Learning+Internship",
-          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Data+Science+and+Machine+Learning+Internship",
-          "Otta": "https://app.otta.com/jobs"
-        },
-        "direct_company_portal": "https://www.google.com/search?q=Bharat+Academix+careers"
-      }
-    },
-    {
-      "role_type": "ai_engineer_intern",
-      "role_category": "ml_engineering",
-      "seniority": "intern",
-      "min_years_experience": 0,
-      "max_years_experience": 1,
-      "required_skills": [
-        "python",
-        "javascript",
-        "typescript",
-        "llm",
-        "genai_api",
-        "prompt_engineering",
-        "ml_nlp_fundamentals",
-        "fastapi",
-        "rest_api",
-        "websocket",
-        "mongodb",
-        "react",
-        "tailwind_css",
-        "git",
-        "communication_skills"
-      ],
-      "nice_to_have": [
-        "real_time_voice_ai",
-        "redis",
-        "async_task_queue",
-        "docker",
-        "authentication_methods",
-        "cloud_deployment"
-      ],
-      "domain": "ai",
-      "analysis_method": "llm",
-      "analysis_cached": true,
-      "experience_source": "publisher",
-      "title": "AI Engineer Internship",
-      "company": "SolvusAI Technologies",
-      "location": "Bangalore",
-      "score": 0.661,
-      "tier": 8,
-      "category": "ML Engineering",
-      "priority": "Secondary",
-      "badge": "8",
-      "posted_at": "2026-12-18T11:37:15Z",
-      "posted_at_source": "approved_date",
-      "hours_ago": 115.0245,
-      "relative_time": "4 days ago",
-      "url": "https://unstop.com/internships/ai-engineer-internship-solvusai-technologies-1872001",
-      "direct_job_url": "https://unstop.com/internships/ai-engineer-internship-solvusai-technologies-1872001",
-      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=AI+Engineer+Internship+SolvusAI+Technologies&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-      "naukri_url": "https://www.naukri.com/ai-engineer-internship-jobs-in-india",
-      "company_url": "https://unstop.com/internships/ai-engineer-internship-solvusai-technologies-1872001",
-      "source_type": "Unstop",
-      "source_domain": "unstop.com",
-      "company_job_verified": false,
-      "job_publisher": null,
-      "location_unverified": false,
-      "is_fresher": true,
-      "is_internship": true,
-      "matched_skills": [
-        "python",
-        "fastapi",
-        "git"
-      ],
-      "missing_skills": [
-        "javascript",
-        "typescript",
-        "llm",
-        "genai_api",
-        "prompt_engineering",
-        "ml_nlp_fundamentals",
-        "rest_api",
-        "websocket",
-        "mongodb",
-        "react",
-        "tailwind_css",
-        "communication_skills"
-      ],
-      "description": "AI Engineer Internship at SolvusAI Technologies. SolvusAI Technologies is hiring forn the role of AI Engineer Intern Location: Remote Commitment: Full-time (no exception) Experience: 0 - 1 year (open to freshers, college undergrads & recent graduates) Duration: 3 – 6 months About...",
-      "raw_description": "AI Engineer Internship at SolvusAI Technologies. SolvusAI Technologies is hiring forn the role of AI Engineer Intern Location: Remote Commitment: Full-time (no exception) Experience: 0 - 1 year (open to freshers, college undergrads & recent graduates) Duration: 3 – 6 months About SolvusAI: SolvusAI is an AI-first technology company building intelligent, scalable products across GenAI, ML, and automation - from HRTech to enterprise productivity. We're also the force behind Talverge - an AI-powered hiring platform that helps companies hire faster and smarter. Talverge offers: AI-powered automated resume screening AI-powered assessments & interviews Detailed reports to make data-driven hiring decisions At SolvusAI, curiosity, ownership, and execution matter more than hierarchy. If you want to build real AI products that ship and scale - this is where you belong. Key Responsibilities: AI & LLM Engineering: Build, test, and maintain LLM-powered workflows (prompt engineering, structured outputs, and evaluation) Work with embeddings, semantic search, and NLP/ML models for screening, matching, and scoring Support real-time AI conversational/audio interview features and response pipelines Backend Development: Design, develop, and maintain asynchronous REST APIs and WebSocket endpoints using FastAPI (Python) Integrate AI services, caching, and background tasks reliably into the backend Handle request validation, error handling, and authentication Database & Integration: Design flexible document schemas and interact with MongoDB Perform CRUD operations, aggregations, and indexing for performance Frontend Integration: Build and update responsive UI components using React and Tailwind CSS Integrate RESTful APIs and WebSocket endpoints into the React frontend for AI workflows Collaboration & Communication: Work closely with fellow engineers in a fully remote, agile environment Participate in daily stand-ups, sprint planning, and code reviews Document your code, prompts, API endpoints, and WebSocket event contracts clearly for team reference Communicate technical decisions and trade-offs effectively to both technical and non-technical team members Must Have Skills & Qualifications: Currently pursuing or recently completed a Bachelor's degree in Computer Science, Engineering, AI/ML, or related field (or equivalent hands-on experience) Strong programming skills in Python and working knowledge of JavaScript/TypeScript Hands-on experience with LLMs & GenAI APIs (e.g., OpenAI, Hugging Face), prompt engineering, and ML/NLP fundamentals FastAPI (Python) – experience building REST APIs and WebSocket servers REST APIs & WebSockets – solid understanding of both, with practical implementation experience MongoDB – CRUD operations, basic aggregation, and schema design React + Tailwind CSS – ability to build responsive UI components and connect them to backend APIs Familiarity with Git/GitHub and version control workflows Good communication skills and ability to work in a remote, fast-moving team environment Good to Have: Experience with real-time voice/audio AI or streaming APIs Familiarity with Redis or async task queues Experience with Docker or basic containerization Familiarity with authentication methods (JWT, OAuth) Exposure to cloud deployment platforms (Azure, AWS, etc.) Why Join SolvusAI? Work on real-world AI + full-stack products that impact real users Hands-on experience with GenAI, FastAPI, WebSockets, MongoDB, and React in production Be part of a team building next-gen AI-integrated platforms Flexible remote work environment with ownership from day one Mentorship from experienced AI and full-stack engineers Stipend: Performance-based, at the end of internship completion Fresher eligible (Unstop eligibility tag).",
-      "contact_email": null,
-      "outreach_dm": null,
-      "is_post": false,
-      "post_author": null,
-      "deadline": "2027-01-01T00:00:00+05:30",
-      "end_date": "2027-01-01T00:00:00+05:30",
-      "semantic_skill_gap": {
-        "method": "template",
-        "fit_percentage": "70% Core Match",
-        "gap_percentage": "30% Skill Gap",
-        "gaps": [
-          {
-            "skill": "Docker Containerization & Multi-Stage Builds",
-            "impact": "High Impact",
-            "category": "DevOps / Packaging",
-            "action": "Write an optimized Dockerfile with minimal image size and non-root security principles."
-          },
-          {
-            "skill": "Model Registry & Drift Monitoring (MLflow / Evidently)",
-            "impact": "Medium Impact",
-            "category": "MLOps",
-            "action": "Track model artifacts in MLflow and log data drift metrics on incoming inference batches."
-          }
-        ],
-        "bridge_roadmap": "For SolvusAI Technologies's AI Engineer Internship: Deploy a containerized model inference microservice on Render or AWS ECS with a health check endpoint, Swagger docs, and GitHub Actions CI/CD.",
-        "interview_talk_track": "I focus on the entire lifecycle of applied models, building production-ready FastAPI endpoints with Docker, automated schema validation, and health monitoring."
-      },
-      "analysis_model": "openai/gpt-oss-20b",
-      "skill_match_rate": 0.2,
-      "multi_source_urls": {
-        "general_india": {
-          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=AI+Engineer+Internship+SolvusAI+Technologies&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-          "Naukri": "https://www.naukri.com/ai-engineer-internship-jobs-in-india?k=AI+Engineer+Internship+SolvusAI+Technologies",
-          "Indeed India": "https://in.indeed.com/jobs?q=AI+Engineer+Internship+SolvusAI+Technologies&l=India&fromage=1",
-          "Foundit": "https://www.foundit.in/srp/results?query=AI+Engineer+Internship+SolvusAI+Technologies&locations=India",
-          "Glassdoor": "https://www.glassdoor.co.in/Job/india-ai-engineer-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
-          "Shine": "https://www.shine.com/job-search/ai-engineer-internship-jobs-in-india",
-          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=AI+Engineer+Internship+SolvusAI+Technologies"
-        },
-        "tech_startup": {
-          "Wellfound": "https://wellfound.com/jobs?role=AI+Engineer+Internship&location=India",
-          "Instahyre": "https://www.instahyre.com/jobs-search?search=AI+Engineer+Internship+SolvusAI+Technologies",
-          "Cutshort": "https://cutshort.io/jobs?query=AI+Engineer+Internship",
-          "Hirist": "https://www.hirist.tech/search?keyword=AI+Engineer+Internship&exp=0-2",
-          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=AI+Engineer+Internship"
-        },
-        "internships_freshers": {
-          "Internshala": "https://internshala.com/internships/ai-engineer-internship-internship/",
-          "Unstop": "https://unstop.com/internships?keyword=AI+Engineer+Internship",
-          "LetsIntern": "https://www.letsintern.com/internships/ai-engineer-internship-internships",
-          "Apna": "https://apna.co/jobs?q=AI+Engineer+Internship"
-        },
-        "data_analytics": {
-          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=AI+Engineer+Internship",
-          "Kaggle Jobs": "https://www.kaggle.com/jobs",
-          "AIM Jobs": "https://analyticsindiamag.com/careers/",
-          "Data Elixir": "https://dataelixir.com/jobs"
-        },
-        "remote_global": {
-          "RemoteOK": "https://remoteok.com/remote-ai-engineer-internship-jobs",
-          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=AI+Engineer+Internship",
-          "Remotive": "https://remotive.com/remote-jobs?search=AI+Engineer+Internship",
-          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=AI+Engineer+Internship",
-          "Otta": "https://app.otta.com/jobs"
-        },
-        "direct_company_portal": "https://www.google.com/search?q=SolvusAI+Technologies+careers"
-      }
     }
   ],
   "stats": {
-    "total_jobs_evaluated": 16,
+    "total_jobs_evaluated": 15,
     "primary_matches": 10,
-    "secondary_matches": 5,
+    "secondary_matches": 4,
     "adjacent_matches": 1,
     "full_time_matches": 5,
-    "internship_matches": 11,
-    "last_sync": "2026-12-23T06:38:44Z"
+    "internship_matches": 10,
+    "last_sync": "2026-12-23T14:24:30Z"
   },
-  "total_jobs": 16,
-  "last_updated": "2026-12-23T06:38:44Z",
-  "last_remotive_sync": "2026-12-23T06:37Z",
-  "last_himalayas_sync": "2026-12-23T06:37Z",
+  "total_jobs": 15,
+  "last_updated": "2026-12-23T14:24:30Z",
+  "last_remotive_sync": "2026-12-23T14:23Z",
+  "last_himalayas_sync": "2026-12-23T14:23Z",
   "last_adzuna_sync": "2026-12-02T09:32Z",
   "last_jsearch_sync": "2026-12-02T09:32Z",
-  "last_linkedin_sync": "2026-12-23T00:47Z",
-  "last_unstop_sync": "2026-12-23T06:37Z"
+  "last_linkedin_sync": "2026-12-23T14:23Z",
+  "last_unstop_sync": "2026-12-23T14:23Z"
 };
