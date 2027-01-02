@@ -678,6 +678,304 @@
   },
   "jobs": [
     {
+      "role_type": "AI/ML Intern",
+      "role_category": "Data Science",
+      "seniority": "intern",
+      "domain": "technology",
+      "min_years_experience": 0,
+      "max_years_experience": null,
+      "required_skills": [
+        "python",
+        "pandas",
+        "numpy",
+        "scikit_learn",
+        "tensorflow",
+        "pytorch",
+        "git",
+        "github",
+        "statistics",
+        "probability",
+        "linear_algebra",
+        "supervised_learning",
+        "unsupervised_learning",
+        "data_cleaning",
+        "data_analysis",
+        "feature_engineering",
+        "model_evaluation",
+        "overfitting",
+        "deployment",
+        "api",
+        "web_app",
+        "communication"
+      ],
+      "nice_to_have": [],
+      "analysis_method": "llm",
+      "analysis_model": "openai/gpt-oss-20b",
+      "analysis_cached": false,
+      "experience_source": "publisher",
+      "title": "AI/ML Internship",
+      "company": "Opal Code",
+      "location": "Remote (verify location eligibility)",
+      "score": 0.741,
+      "tier": 2,
+      "category": "Data Science",
+      "priority": "Primary",
+      "badge": "🥈",
+      "posted_at": "2027-01-02T11:18:39Z",
+      "posted_at_source": "approved_date",
+      "hours_ago": 5.7046,
+      "relative_time": "5 hours ago",
+      "url": "https://unstop.com/internships/aiml-internship-opal-code-1911709",
+      "direct_job_url": "https://unstop.com/internships/aiml-internship-opal-code-1911709",
+      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=AI%2FML+Internship+Opal+Code&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+      "naukri_url": "https://www.naukri.com/ai-ml-internship-jobs-in-india",
+      "company_url": "https://unstop.com/internships/aiml-internship-opal-code-1911709",
+      "source_type": "Unstop",
+      "source_domain": "unstop.com",
+      "company_job_verified": false,
+      "job_publisher": null,
+      "location_unverified": true,
+      "is_fresher": true,
+      "is_internship": true,
+      "matched_skills": [
+        "python",
+        "pandas",
+        "numpy",
+        "scikit_learn",
+        "tensorflow",
+        "pytorch",
+        "git",
+        "statistics",
+        "communication"
+      ],
+      "missing_skills": [
+        "github",
+        "probability",
+        "linear_algebra",
+        "supervised_learning",
+        "unsupervised_learning",
+        "data_cleaning",
+        "data_analysis",
+        "feature_engineering",
+        "model_evaluation",
+        "overfitting",
+        "deployment",
+        "api",
+        "web_app"
+      ],
+      "description": "AI/ML Internship at Opal Code. Opal Code is hiring for the role of AI/ML Intern! Join Opal Code as an AI/ML Intern and build machine learning models that find patterns in data and make useful predictions. You will begin with data cleaning and analysis, move on to training and com...",
+      "raw_description": "AI/ML Internship at Opal Code. Opal Code is hiring for the role of AI/ML Intern! Join Opal Code as an AI/ML Intern and build machine learning models that find patterns in data and make useful predictions. You will begin with data cleaning and analysis, move on to training and comparing models, and complete the internship with a deployed machine learning project for your portfolio. Location: Remote (company based in Bangalore) Responsibilities of the Intern Collect, clean, and prepare data using Python, Pandas, and NumPy. Explore data and present findings with clear charts. Create useful features from raw data. Train and compare models for classification, regression, and clustering using Scikit-learn. Build basic deep learning models using TensorFlow or PyTorch. Measure model performance with the right metrics, and fix problems such as overfitting. Deploy models through a simple API or web app. Document your work on GitHub and present it in regular reviews. Projects You May Work On House Price Prediction: Estimates prices from location, size, and other features. Customer Churn Prediction: Identifies customers who are likely to leave and the main reasons. Image Classifier: Sorts images into categories using a neural network. Final Project: A deployed recommendation or sentiment analysis system with a simple web interface. Requirements Working knowledge of Python: functions, data structures, and libraries. Basic understanding of statistics, probability, and linear algebra. A basic idea of how supervised and unsupervised learning work. Familiarity with Git and GitHub. Curiosity about data and a logical approach to problems. Clear written communication and willingness to learn from feedback. Students, recent graduates, and self-taught developers can apply. Prior work experience is not required. What You Will Gain Hands-on experience building, testing, and deploying machine learning models. Regular code reviews and feedback. Portfolio projects you can show to employers. How to Apply Apply with your resume and GitHub profile. Include 3 to 5 lines about a project you built, what problem it solved, and what you would improve. Fresher eligible (Unstop eligibility tag).",
+      "contact_email": null,
+      "outreach_dm": null,
+      "is_post": false,
+      "post_author": null,
+      "deadline": "2027-02-02T00:00:00+05:30",
+      "end_date": "2027-02-02T00:00:00+05:30",
+      "semantic_skill_gap": {
+        "method": "template",
+        "fit_percentage": "74% Core Match",
+        "gap_percentage": "26% Skill Gap",
+        "gaps": [
+          {
+            "skill": "Causal Inference & Uplift Modeling",
+            "impact": "High Impact",
+            "category": "Experimentation",
+            "action": "Perform synthetic difference-in-differences or inverse probability weighting on a user churn dataset."
+          },
+          {
+            "skill": "A/B Testing Power Analysis & Sample Sizing",
+            "impact": "High Impact",
+            "category": "Product Analytics",
+            "action": "Simulate two-sample hypothesis testing in Python, calculating minimum detectable effect (MDE) and alpha/beta trade-offs."
+          },
+          {
+            "skill": "Advanced Feature Engineering & Imbalance",
+            "impact": "Medium Impact",
+            "category": "Modeling",
+            "action": "Implement SMOTE, Focal Loss, and Precision-Recall AUC curves for high-skew classification."
+          }
+        ],
+        "bridge_roadmap": "For Opal Code's AI/ML Internship: Construct an end-to-end user behavioral experiment simulation notebook in Python & SQL with synthetic A/B test results and statistical significance testing.",
+        "interview_talk_track": "I bridge the gap between predictive modeling and business impact by designing controlled hypothesis tests and estimating counterfactual treatment effects beyond standard correlation."
+      },
+      "skill_match_rate": 0.41,
+      "multi_source_urls": {
+        "general_india": {
+          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=AI%2FML+Internship+Opal+Code&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+          "Naukri": "https://www.naukri.com/ai-ml-internship-jobs-in-india?k=AI%2FML+Internship+Opal+Code",
+          "Indeed India": "https://in.indeed.com/jobs?q=AI%2FML+Internship+Opal+Code&l=India&fromage=1",
+          "Foundit": "https://www.foundit.in/srp/results?query=AI%2FML+Internship+Opal+Code&locations=India",
+          "Glassdoor": "https://www.glassdoor.co.in/Job/india-ai-ml-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
+          "Shine": "https://www.shine.com/job-search/ai-ml-internship-jobs-in-india",
+          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=AI%2FML+Internship+Opal+Code"
+        },
+        "tech_startup": {
+          "Wellfound": "https://wellfound.com/jobs?role=AI%2FML+Internship&location=India",
+          "Instahyre": "https://www.instahyre.com/jobs-search?search=AI%2FML+Internship+Opal+Code",
+          "Cutshort": "https://cutshort.io/jobs?query=AI%2FML+Internship",
+          "Hirist": "https://www.hirist.tech/search?keyword=AI%2FML+Internship&exp=0-2",
+          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=AI%2FML+Internship"
+        },
+        "internships_freshers": {
+          "Internshala": "https://internshala.com/internships/ai-ml-internship-internship/",
+          "Unstop": "https://unstop.com/internships?keyword=AI%2FML+Internship",
+          "LetsIntern": "https://www.letsintern.com/internships/ai-ml-internship-internships",
+          "Apna": "https://apna.co/jobs?q=AI%2FML+Internship"
+        },
+        "data_analytics": {
+          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=AI%2FML+Internship",
+          "Kaggle Jobs": "https://www.kaggle.com/jobs",
+          "AIM Jobs": "https://analyticsindiamag.com/careers/",
+          "Data Elixir": "https://dataelixir.com/jobs"
+        },
+        "remote_global": {
+          "RemoteOK": "https://remoteok.com/remote-ai-ml-internship-jobs",
+          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=AI%2FML+Internship",
+          "Remotive": "https://remotive.com/remote-jobs?search=AI%2FML+Internship",
+          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=AI%2FML+Internship",
+          "Otta": "https://app.otta.com/jobs"
+        },
+        "direct_company_portal": "https://www.google.com/search?q=Opal+Code+careers"
+      }
+    },
+    {
+      "role_type": "gen ai developer intern",
+      "role_category": "ML Engineering",
+      "seniority": "intern",
+      "domain": "technology",
+      "min_years_experience": 0,
+      "max_years_experience": null,
+      "required_skills": [
+        "python",
+        "llm_api",
+        "prompt_engineering",
+        "rag_pipeline",
+        "embeddings",
+        "rest_api",
+        "json",
+        "git",
+        "github",
+        "communication_skills"
+      ],
+      "nice_to_have": [],
+      "analysis_method": "llm",
+      "analysis_model": "openai/gpt-oss-20b",
+      "analysis_cached": false,
+      "experience_source": "publisher",
+      "title": "Gen AI Developer Internship",
+      "company": "Opal Code",
+      "location": "Remote (verify location eligibility)",
+      "score": 0.605,
+      "tier": 8,
+      "category": "ML Engineering",
+      "priority": "Secondary",
+      "badge": "8",
+      "posted_at": "2027-01-02T08:12:52Z",
+      "posted_at_source": "approved_date",
+      "hours_ago": 8.801,
+      "relative_time": "8 hours ago",
+      "url": "https://unstop.com/internships/gen-ai-developer-internship-opal-code-1911414",
+      "direct_job_url": "https://unstop.com/internships/gen-ai-developer-internship-opal-code-1911414",
+      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Gen+AI+Developer+Internship+Opal+Code&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+      "naukri_url": "https://www.naukri.com/gen-ai-developer-internship-jobs-in-india",
+      "company_url": "https://unstop.com/internships/gen-ai-developer-internship-opal-code-1911414",
+      "source_type": "Unstop",
+      "source_domain": "unstop.com",
+      "company_job_verified": false,
+      "job_publisher": null,
+      "location_unverified": true,
+      "is_fresher": true,
+      "is_internship": true,
+      "matched_skills": [
+        "python",
+        "git"
+      ],
+      "missing_skills": [
+        "llm_api",
+        "prompt_engineering",
+        "rag_pipeline",
+        "embeddings",
+        "rest_api",
+        "json",
+        "github",
+        "communication_skills"
+      ],
+      "description": "Gen AI Developer Internship at Opal Code. Opal Code is hiring for the role of Gen AI Developer Intern! About the Role As a Gen AI Developer Intern at Opal Code, you will build applications that use Large Language Models (LLMs) to generate content and answer questions from real do...",
+      "raw_description": "Gen AI Developer Internship at Opal Code. Opal Code is hiring for the role of Gen AI Developer Intern! About the Role As a Gen AI Developer Intern at Opal Code, you will build applications that use Large Language Models (LLMs) to generate content and answer questions from real documents. You will work with a mentor, start with small tools, and finish with a deployed project for your portfolio. Internship Details Location: Remote. Company Location: Bangalore. Eligible Applicants: Students, recent graduates and self-taught developers. Prior work experience is not required. Responsibilities of the Intern Build Gen AI features in Python using LLM APIs. Write, test and improve prompts that return reliable, structured output. Build document search (RAG) pipelines by splitting documents, creating embeddings and retrieving relevant content. Connect models to simple web interfaces and backend APIs. Test answers for accuracy, fabricated information, speed and cost. Protect API keys and user data. Document your work on GitHub and present it in regular reviews. Projects You May Work On Content Generator: Create emails, product descriptions or quizzes in a set format. Resume Analyzer: Compare a resume with a job description and suggest improvements. Document Chat App: Answer questions from PDFs and cite their sources. Final Project: Develop a deployed knowledge assistant with login, chat history and accuracy tests. Requirements Working knowledge of Python, including functions, data structures and error handling. Basic understanding of REST APIs and JSON. Familiarity with Git and GitHub. Basic understanding of what LLMs do and where they can go wrong. Clear written communication skills and willingness to learn from feedback. Learning Outcomes & Benefits Hands-on experience building and deploying Gen AI applications. Mentorship and regular code reviews. Portfolio projects that you can showcase to employers. Application Details Apply with your resume and GitHub profile. Include 3–5 lines about a project you built, the problem it solved and what you would improve. Fresher eligible (Unstop eligibility tag).",
+      "contact_email": null,
+      "outreach_dm": null,
+      "is_post": false,
+      "post_author": null,
+      "deadline": "2027-02-02T00:00:00+05:30",
+      "end_date": "2027-02-02T00:00:00+05:30",
+      "semantic_skill_gap": {
+        "method": "template",
+        "fit_percentage": "70% Core Match",
+        "gap_percentage": "30% Skill Gap",
+        "gaps": [
+          {
+            "skill": "FastAPI REST Serving & Latency Optimization",
+            "impact": "High Impact",
+            "category": "Model Serving",
+            "action": "Wrap a scikit-learn or ONNX model in an async FastAPI service with request validation & batching."
+          },
+          {
+            "skill": "Docker Containerization & Multi-Stage Builds",
+            "impact": "High Impact",
+            "category": "DevOps / Packaging",
+            "action": "Write an optimized Dockerfile with minimal image size and non-root security principles."
+          },
+          {
+            "skill": "Model Registry & Drift Monitoring (MLflow / Evidently)",
+            "impact": "Medium Impact",
+            "category": "MLOps",
+            "action": "Track model artifacts in MLflow and log data drift metrics on incoming inference batches."
+          }
+        ],
+        "bridge_roadmap": "For Opal Code's Gen AI Developer Internship: Deploy a containerized model inference microservice on Render or AWS ECS with a health check endpoint, Swagger docs, and GitHub Actions CI/CD.",
+        "interview_talk_track": "I focus on the entire lifecycle of applied models, building production-ready FastAPI endpoints with Docker, automated schema validation, and health monitoring."
+      },
+      "skill_match_rate": 0.2,
+      "multi_source_urls": {
+        "general_india": {
+          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Gen+AI+Developer+Internship+Opal+Code&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
+          "Naukri": "https://www.naukri.com/gen-ai-developer-internship-jobs-in-india?k=Gen+AI+Developer+Internship+Opal+Code",
+          "Indeed India": "https://in.indeed.com/jobs?q=Gen+AI+Developer+Internship+Opal+Code&l=India&fromage=1",
+          "Foundit": "https://www.foundit.in/srp/results?query=Gen+AI+Developer+Internship+Opal+Code&locations=India",
+          "Glassdoor": "https://www.glassdoor.co.in/Job/india-gen-ai-developer-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
+          "Shine": "https://www.shine.com/job-search/gen-ai-developer-internship-jobs-in-india",
+          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Gen+AI+Developer+Internship+Opal+Code"
+        },
+        "tech_startup": {
+          "Wellfound": "https://wellfound.com/jobs?role=Gen+AI+Developer+Internship&location=India",
+          "Instahyre": "https://www.instahyre.com/jobs-search?search=Gen+AI+Developer+Internship+Opal+Code",
+          "Cutshort": "https://cutshort.io/jobs?query=Gen+AI+Developer+Internship",
+          "Hirist": "https://www.hirist.tech/search?keyword=Gen+AI+Developer+Internship&exp=0-2",
+          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Gen+AI+Developer+Internship"
+        },
+        "internships_freshers": {
+          "Internshala": "https://internshala.com/internships/gen-ai-developer-internship-internship/",
+          "Unstop": "https://unstop.com/internships?keyword=Gen+AI+Developer+Internship",
+          "LetsIntern": "https://www.letsintern.com/internships/gen-ai-developer-internship-internships",
+          "Apna": "https://apna.co/jobs?q=Gen+AI+Developer+Internship"
+        },
+        "data_analytics": {
+          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Gen+AI+Developer+Internship",
+          "Kaggle Jobs": "https://www.kaggle.com/jobs",
+          "AIM Jobs": "https://analyticsindiamag.com/careers/",
+          "Data Elixir": "https://dataelixir.com/jobs"
+        },
+        "remote_global": {
+          "RemoteOK": "https://remoteok.com/remote-gen-ai-developer-internship-jobs",
+          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Gen+AI+Developer+Internship",
+          "Remotive": "https://remotive.com/remote-jobs?search=Gen+AI+Developer+Internship",
+          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Gen+AI+Developer+Internship",
+          "Otta": "https://app.otta.com/jobs"
+        },
+        "direct_company_portal": "https://www.google.com/search?q=Opal+Code+careers"
+      }
+    },
+    {
       "role_type": "data analytics intern",
       "role_category": "data science",
       "seniority": "intern",
@@ -696,7 +994,7 @@
       "nice_to_have": [],
       "analysis_method": "llm",
       "analysis_model": "openai/gpt-oss-20b",
-      "analysis_cached": false,
+      "analysis_cached": true,
       "experience_source": "publisher",
       "title": "Data Analytics Internship",
       "company": "ZenoTalent",
@@ -708,8 +1006,8 @@
       "badge": "🥈",
       "posted_at": "2027-01-02T08:07:37Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 2.3005,
-      "relative_time": "2 hours ago",
+      "hours_ago": 8.8885,
+      "relative_time": "8 hours ago",
       "url": "https://unstop.com/internships/data-analytics-internship-zenotalent-1910591",
       "direct_job_url": "https://unstop.com/internships/data-analytics-internship-zenotalent-1910591",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Analytics+Internship+ZenoTalent&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -836,7 +1134,7 @@
       ],
       "analysis_method": "llm",
       "analysis_model": "openai/gpt-oss-20b",
-      "analysis_cached": false,
+      "analysis_cached": true,
       "experience_source": "publisher",
       "title": "Data Analyst",
       "company": "SphinxHireAI",
@@ -848,8 +1146,8 @@
       "badge": "🥈",
       "posted_at": "2027-01-02T05:10:45Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 5.2482,
-      "relative_time": "5 hours ago",
+      "hours_ago": 11.8362,
+      "relative_time": "11 hours ago",
       "url": "https://unstop.com/jobs/data-analyst-sphinxhireai-1911236",
       "direct_job_url": "https://unstop.com/jobs/data-analyst-sphinxhireai-1911236",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+SphinxHireAI&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -991,8 +1289,8 @@
       "badge": "🥈",
       "posted_at": "2027-01-02T04:36:27Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 5.8199,
-      "relative_time": "5 hours ago",
+      "hours_ago": 12.4079,
+      "relative_time": "12 hours ago",
       "url": "https://unstop.com/internships/data-science-internship-avatara-defence-1910600",
       "direct_job_url": "https://unstop.com/internships/data-science-internship-avatara-defence-1910600",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Science+Internship+AVatara+Defence&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -1100,7 +1398,7 @@
       "role_category": "data science",
       "seniority": "intern",
       "min_years_experience": 0,
-      "max_years_experience": 0,
+      "max_years_experience": null,
       "required_skills": [
         "excel",
         "sql",
@@ -1119,7 +1417,7 @@
       "nice_to_have": [],
       "domain": "technology",
       "analysis_method": "llm",
-      "analysis_cached": false,
+      "analysis_cached": true,
       "experience_source": "publisher",
       "title": "Data Analyst Internship",
       "company": "Opal Code",
@@ -1131,8 +1429,8 @@
       "badge": "🥈",
       "posted_at": "2027-01-02T04:34:22Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 5.8546,
-      "relative_time": "5 hours ago",
+      "hours_ago": 12.4426,
+      "relative_time": "12 hours ago",
       "url": "https://unstop.com/internships/data-analyst-internship-opal-code-1910190",
       "direct_job_url": "https://unstop.com/internships/data-analyst-internship-opal-code-1910190",
       "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Internship+Opal+Code&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
@@ -1172,8 +1470,8 @@
       "end_date": "2027-02-01T00:00:00+05:30",
       "semantic_skill_gap": {
         "method": "template",
-        "fit_percentage": "95% Core Match",
-        "gap_percentage": "5% Skill Gap",
+        "fit_percentage": "70% Core Match",
+        "gap_percentage": "30% Skill Gap",
         "gaps": [
           {
             "skill": "Causal Inference & Uplift Modeling",
@@ -1267,7 +1565,7 @@
       "badge": "8",
       "posted_at": "2026-12-31T07:01:50Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 51.3968,
+      "hours_ago": 57.9848,
       "relative_time": "2 days ago",
       "url": "https://unstop.com/internships/ai-engineer-internship-the-tann-mann-gaadi-1906267",
       "direct_job_url": "https://unstop.com/internships/ai-engineer-internship-the-tann-mann-gaadi-1906267",
@@ -1381,7 +1679,7 @@
       "badge": "6",
       "posted_at": "2026-12-30T23:13:55Z",
       "posted_at_source": "updated_at",
-      "hours_ago": 59.1955,
+      "hours_ago": 65.7835,
       "relative_time": "2 days ago",
       "url": "https://himalayas.app/companies/sprinto/jobs/performance-marketing-analyst?utm_source=api",
       "direct_job_url": "https://himalayas.app/companies/sprinto/jobs/performance-marketing-analyst?utm_source=api",
@@ -1509,7 +1807,7 @@
       "badge": "🥈",
       "posted_at": "2026-12-30T17:39:50Z",
       "posted_at_source": "relative_time",
-      "hours_ago": 64.7635,
+      "hours_ago": 71.3515,
       "relative_time": "2 days ago",
       "url": "https://in.linkedin.com/jobs/view/junior-data-analyst-sql-power-bi-j131-at-jobaaj-com-4506506820",
       "direct_job_url": "https://in.linkedin.com/jobs/view/junior-data-analyst-sql-power-bi-j131-at-jobaaj-com-4506506820",
@@ -1641,7 +1939,7 @@
       "badge": "8",
       "posted_at": "2026-12-29T10:23:19Z",
       "posted_at_source": "updated_at",
-      "hours_ago": 96.0388,
+      "hours_ago": 102.6268,
       "relative_time": "4 days ago",
       "url": "https://himalayas.app/companies/rezifi/jobs/fresher-ai-developer?utm_source=api",
       "direct_job_url": "https://himalayas.app/companies/rezifi/jobs/fresher-ai-developer?utm_source=api",
@@ -1786,7 +2084,7 @@
       "badge": "🥈",
       "posted_at": "2026-12-29T10:16:22Z",
       "posted_at_source": "relative_time",
-      "hours_ago": 96.1546,
+      "hours_ago": 102.7426,
       "relative_time": "4 days ago",
       "url": "https://in.linkedin.com/jobs/view/data-analyst-fintech-at-sbnri-4505878113",
       "direct_job_url": "https://in.linkedin.com/jobs/view/data-analyst-fintech-at-sbnri-4505878113",
@@ -1922,7 +2220,7 @@
       "badge": "🥈",
       "posted_at": "2026-12-29T08:32:01Z",
       "posted_at_source": "relative_time",
-      "hours_ago": 97.8938,
+      "hours_ago": 104.4818,
       "relative_time": "4 days ago",
       "url": "https://in.linkedin.com/jobs/view/data-scientist-at-ultimate-recruiters-4505843862",
       "direct_job_url": "https://in.linkedin.com/jobs/view/data-scientist-at-ultimate-recruiters-4505843862",
@@ -2092,7 +2390,7 @@
       "badge": "8",
       "posted_at": "2026-12-28T18:48:24Z",
       "posted_at_source": "approved_date",
-      "hours_ago": 111.6207,
+      "hours_ago": 118.2087,
       "relative_time": "4 days ago",
       "url": "https://unstop.com/internships/aiml-engineer-internship-meritixlabsai-1896052",
       "direct_job_url": "https://unstop.com/internships/aiml-engineer-internship-meritixlabsai-1896052",
@@ -2217,433 +2515,23 @@
         },
         "direct_company_portal": "https://www.google.com/search?q=Meritixlabs.ai+careers"
       }
-    },
-    {
-      "role_type": "data analyst intern",
-      "role_category": "Data Science",
-      "seniority": "intern",
-      "domain": "nonprofit",
-      "min_years_experience": 0,
-      "max_years_experience": null,
-      "required_skills": [
-        "sql",
-        "python",
-        "excel",
-        "microsoft_power_bi",
-        "r",
-        "tableau",
-        "statistics",
-        "machine_learning",
-        "data_analysis",
-        "a_b_testing",
-        "quantitative_analysis",
-        "business_acumen",
-        "communication",
-        "verbal_communication",
-        "logical_reasoning",
-        "report_writing"
-      ],
-      "nice_to_have": [],
-      "analysis_method": "llm",
-      "analysis_model": "openai/gpt-oss-20b",
-      "analysis_cached": true,
-      "experience_source": "publisher",
-      "title": "Data Analyst Internship",
-      "company": "Light For Volunteer",
-      "location": "Remote (verify location eligibility)",
-      "score": 0.752,
-      "tier": 2,
-      "category": "Data Science",
-      "priority": "Primary",
-      "badge": "🥈",
-      "posted_at": "2026-12-28T15:43:51Z",
-      "posted_at_source": "approved_date",
-      "hours_ago": 114.6966,
-      "relative_time": "4 days ago",
-      "url": "https://unstop.com/internships/data-analyst-internship-light-for-volunteer-1899468",
-      "direct_job_url": "https://unstop.com/internships/data-analyst-internship-light-for-volunteer-1899468",
-      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Internship+Light+For+Volunteer&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-      "naukri_url": "https://www.naukri.com/data-analyst-internship-jobs-in-india",
-      "company_url": "https://unstop.com/internships/data-analyst-internship-light-for-volunteer-1899468",
-      "source_type": "Unstop",
-      "source_domain": "unstop.com",
-      "company_job_verified": false,
-      "job_publisher": null,
-      "location_unverified": true,
-      "is_fresher": true,
-      "is_internship": true,
-      "matched_skills": [
-        "sql",
-        "python",
-        "excel",
-        "r",
-        "statistics",
-        "machine_learning",
-        "communication"
-      ],
-      "missing_skills": [
-        "microsoft_power_bi",
-        "tableau",
-        "data_analysis",
-        "a_b_testing",
-        "quantitative_analysis",
-        "business_acumen",
-        "verbal_communication",
-        "logical_reasoning",
-        "report_writing"
-      ],
-      "description": "Data Analyst Internship at Light For Volunteer. Light For Volunteer is actively hiring for the role of Data Analyst Intern About the Organization: Light For Volunteer is offering this Data Analyst internship. Further information about the organization’s background, industry focus...",
-      "raw_description": "Data Analyst Internship at Light For Volunteer. Light For Volunteer is actively hiring for the role of Data Analyst Intern About the Organization: Light For Volunteer is offering this Data Analyst internship. Further information about the organization’s background, industry focus, mission, and workplace culture was not provided, so candidates are encouraged to seek these details during the application process. Roles and Responsibilities: Collect, organize, and analyze data to support project and organizational decision-making. Query and prepare datasets for analysis using SQL. Use Python and R to support data analysis and statistical work. Review datasets for inconsistencies and help maintain accurate, reliable records. Develop clear visualizations and dashboards to communicate findings. Support A/B testing and interpret results to help assess project outcomes. Apply quantitative analysis to identify trends, patterns, and potential insights. Prepare reports that communicate analysis and findings to relevant stakeholders. Collaborate with team members to understand data needs and present useful insights. Research and explore data-driven approaches that may support the organization’s work. Skills and Qualifications: Bring practical capability in SQL, Python, Excel, Microsoft Power BI, R, and Tableau to organize, analyze, and present data effectively. Apply Statistics, Machine Learning, Data Analysis, A/B Testing, and Quantitative Analysis to investigate datasets and draw meaningful insights. Combine Business Acumen, Communication, Verbal Communication, Logical Reasoning, and Report Writing to explain findings clearly and connect analysis with organizational needs. Job Summary: This six-month Data Analyst internship with Light For Volunteer offers an opportunity to contribute to data-focused work and turn information into clear, useful insights. The role involves analyzing and presenting data, supporting evaluation through testing, and communicating findings to the team. The location and specific perks were not provided; this opportunity may suit candidates interested in applying analytical work in an organization’s volunteer-oriented setting. Fresher eligible (Unstop eligibility tag).",
-      "contact_email": null,
-      "outreach_dm": null,
-      "is_post": false,
-      "post_author": null,
-      "deadline": "2027-01-11T00:00:00+05:30",
-      "end_date": "2027-01-11T00:00:00+05:30",
-      "semantic_skill_gap": {
-        "method": "template",
-        "fit_percentage": "75% Core Match",
-        "gap_percentage": "25% Skill Gap",
-        "gaps": [
-          {
-            "skill": "Causal Inference & Uplift Modeling",
-            "impact": "High Impact",
-            "category": "Experimentation",
-            "action": "Perform synthetic difference-in-differences or inverse probability weighting on a user churn dataset."
-          },
-          {
-            "skill": "A/B Testing Power Analysis & Sample Sizing",
-            "impact": "High Impact",
-            "category": "Product Analytics",
-            "action": "Simulate two-sample hypothesis testing in Python, calculating minimum detectable effect (MDE) and alpha/beta trade-offs."
-          }
-        ],
-        "bridge_roadmap": "For Light For Volunteer's Data Analyst Internship: Construct an end-to-end user behavioral experiment simulation notebook in Python & SQL with synthetic A/B test results and statistical significance testing.",
-        "interview_talk_track": "I bridge the gap between predictive modeling and business impact by designing controlled hypothesis tests and estimating counterfactual treatment effects beyond standard correlation."
-      },
-      "skill_match_rate": 0.44,
-      "multi_source_urls": {
-        "general_india": {
-          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Internship+Light+For+Volunteer&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-          "Naukri": "https://www.naukri.com/data-analyst-internship-jobs-in-india?k=Data+Analyst+Internship+Light+For+Volunteer",
-          "Indeed India": "https://in.indeed.com/jobs?q=Data+Analyst+Internship+Light+For+Volunteer&l=India&fromage=1",
-          "Foundit": "https://www.foundit.in/srp/results?query=Data+Analyst+Internship+Light+For+Volunteer&locations=India",
-          "Glassdoor": "https://www.glassdoor.co.in/Job/india-data-analyst-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
-          "Shine": "https://www.shine.com/job-search/data-analyst-internship-jobs-in-india",
-          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Data+Analyst+Internship+Light+For+Volunteer"
-        },
-        "tech_startup": {
-          "Wellfound": "https://wellfound.com/jobs?role=Data+Analyst+Internship&location=India",
-          "Instahyre": "https://www.instahyre.com/jobs-search?search=Data+Analyst+Internship+Light+For+Volunteer",
-          "Cutshort": "https://cutshort.io/jobs?query=Data+Analyst+Internship",
-          "Hirist": "https://www.hirist.tech/search?keyword=Data+Analyst+Internship&exp=0-2",
-          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Data+Analyst+Internship"
-        },
-        "internships_freshers": {
-          "Internshala": "https://internshala.com/internships/data-analyst-internship-internship/",
-          "Unstop": "https://unstop.com/internships?keyword=Data+Analyst+Internship",
-          "LetsIntern": "https://www.letsintern.com/internships/data-analyst-internship-internships",
-          "Apna": "https://apna.co/jobs?q=Data+Analyst+Internship"
-        },
-        "data_analytics": {
-          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Data+Analyst+Internship",
-          "Kaggle Jobs": "https://www.kaggle.com/jobs",
-          "AIM Jobs": "https://analyticsindiamag.com/careers/",
-          "Data Elixir": "https://dataelixir.com/jobs"
-        },
-        "remote_global": {
-          "RemoteOK": "https://remoteok.com/remote-data-analyst-internship-jobs",
-          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Data+Analyst+Internship",
-          "Remotive": "https://remotive.com/remote-jobs?search=Data+Analyst+Internship",
-          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Data+Analyst+Internship",
-          "Otta": "https://app.otta.com/jobs"
-        },
-        "direct_company_portal": "https://www.google.com/search?q=Light+For+Volunteer+careers"
-      }
-    },
-    {
-      "role_type": "analytics engineer internship",
-      "role_category": "data engineering adjacent",
-      "seniority": "intern",
-      "min_years_experience": 0,
-      "max_years_experience": null,
-      "required_skills": [
-        "sql",
-        "python",
-        "pandas",
-        "git",
-        "ai_tools"
-      ],
-      "nice_to_have": [
-        "dbt",
-        "snowflake",
-        "bigquery",
-        "data_dashboard",
-        "marketing_metrics",
-        "certification"
-      ],
-      "domain": "marketing analytics",
-      "analysis_method": "llm",
-      "analysis_cached": false,
-      "experience_source": null,
-      "title": "AI-Forward Analytics Engineer Internship",
-      "company": "Acadia",
-      "location": "Remote (verify location eligibility)",
-      "score": 0.8,
-      "tier": 9,
-      "category": "Data Engineering Adjacent",
-      "priority": "Optional",
-      "badge": "9",
-      "posted_at": "2026-12-28T15:22:57Z",
-      "posted_at_source": "approved_date",
-      "hours_ago": 115.0449,
-      "relative_time": "4 days ago",
-      "url": "https://unstop.com/internships/ai-forward-analytics-engineer-internship-acadia-1899278",
-      "direct_job_url": "https://unstop.com/internships/ai-forward-analytics-engineer-internship-acadia-1899278",
-      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=AI-Forward+Analytics+Engineer+Internship+Acadia&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-      "naukri_url": "https://www.naukri.com/ai-forward-analytics-engineer-internship-jobs-in-india",
-      "company_url": "https://unstop.com/internships/ai-forward-analytics-engineer-internship-acadia-1899278",
-      "source_type": "Unstop",
-      "source_domain": "unstop.com",
-      "company_job_verified": false,
-      "job_publisher": null,
-      "location_unverified": true,
-      "is_fresher": true,
-      "is_internship": true,
-      "matched_skills": [
-        "sql",
-        "python",
-        "pandas",
-        "git"
-      ],
-      "missing_skills": [
-        "ai_tools"
-      ],
-      "description": "AI-Forward Analytics Engineer Internship at Acadia. Acadia is hiring for AI-Forward Analytics Engineer Intern! About the Company: Acadia is a modern digital agency that helps consumer brands grow through technology, digital media, and analytics. Its capabilities span retail media...",
-      "raw_description": "AI-Forward Analytics Engineer Internship at Acadia. Acadia is hiring for AI-Forward Analytics Engineer Intern! About the Company: Acadia is a modern digital agency that helps consumer brands grow through technology, digital media, and analytics. Its capabilities span retail media, analytics and business intelligence, paid media, SEO, conversion rate optimization, and social. Acadia brings together teams across regions to deliver measurable client outcomes, guided by candor, community, a can-do mindset, and curiosity. The Role: We're looking for an AI-forward analytics engineer intern for Acadia Academy, our early-career program, to own the data behind the AI tools our client teams use every day. When someone asks one of our tools a question, the answer is only as good as the definitions and data models underneath it. Your job is to make those numbers right, documented, and tested. This is a hands-on role on Snowflake or BigQuery. You don't need to have used dbt before. You do need to care whether a number is right, and to check what AI gives you instead of pasting it. What You Will Do? By the end of six months, you'll own the data behind one AI tool: every number it reports defined, tested, and matching what the client reports. Make numbers trustworthy: Agree with client teams what each metric means, then document its formula and source clearly enough that people and AI tools read it the same way. Build the data models AI tools query: Write clean, tested SQL and dbt models that bring data from many sources, such as ad platforms, into one consistent shape. Check the AI's answers: Compare what our AI tools say with numbers we already know, find out why they differ, and fix the definition or the model. Catch bad data early: Add tests for missing, duplicated, late, or changed data, and work out the cause when one fails. What We Are Looking For? Must-have: A degree in engineering, computer science, statistics, mathematics, economics, or similar, completed before the program starts. Internships and projects count as experience. SQL: joins, aggregations, and window functions. You can explain why a join changed the number of rows. A basic understanding of facts, dimensions, and metrics, even if you haven't used dbt. Some Python, enough to load and check data with pandas, and the basics of Git. Hands-on AI experience: you use Claude or a similar tool to write queries. You can explain a number, and where it came from, in plain words. You turn a vague request into something buildable, and ask clarifying questions before you start. You're coachable: you ask for help when you need it and learn fast. Good to have: dbt, Snowflake, or BigQuery. A data project or dashboard you built yourself. Marketing or retail metrics such as ROAS or customer retention. Certifications such as the dbt Analytics Engineering Certification, SnowPro Core, or Anthropic Academy's Claude Code in Action. None are required. You Will Thrive Here If You? Take ownership instead of waiting for instructions. Would rather automate a task than do it twice. Like writing things down so others can build on them. Communicate clearly, especially when the answer isn't what someone expected. What We Offer? A stipend of INR 30,000 a month. A path to a full-time role for interns who perform well. Remote work from home, from anywhere in India. Work From Home and Wellness benefits. A dedicated mentor, regular feedback, and opportunities for accelerated growth. Access to leading AI tools and time to experiment and build with them. Exposure to complex problems across national consumer brands. Global collaboration across India, US, and Brazil. The application takes about 50 minutes and includes a short screening test on real situations in this role. You will need your resume as a PDF. A PDF of up to 3 pages showing something you built with AI is optional. You may use AI tools, as you would at work, but answer in your own words: shortlisted candidates walk us through their answers. We only review applications submitted through the application form.",
-      "contact_email": null,
-      "outreach_dm": null,
-      "is_post": false,
-      "post_author": null,
-      "deadline": "2027-01-11T00:00:00+05:30",
-      "end_date": "2027-01-11T00:00:00+05:30",
-      "semantic_skill_gap": {
-        "method": "template",
-        "fit_percentage": "83% Core Match",
-        "gap_percentage": "17% Skill Gap",
-        "gaps": [
-          {
-            "skill": "Workflow Orchestration (Airflow / Prefect)",
-            "impact": "High Impact",
-            "category": "Data Pipelines",
-            "action": "Write an Airflow DAG that orchestrates data extraction, transformation, and automated schema tests."
-          },
-          {
-            "skill": "Automated Data Quality & Schema Testing",
-            "impact": "Medium Impact",
-            "category": "Data Reliability",
-            "action": "Implement dbt-expectations or Great Expectations tests verifying uniqueness, nullability, and referential integrity."
-          }
-        ],
-        "bridge_roadmap": "For Acadia's AI-Forward Analytics Engineer Internship: Build a modular dbt-core repository transforming raw event streams into dimensional star schema marts with automated data quality schema tests.",
-        "interview_talk_track": "I treat data as a software product, writing tested, version-controlled SQL models in dbt with dimensional star schemas that serve reliable reporting."
-      },
-      "skill_match_rate": 0.8,
-      "multi_source_urls": {
-        "general_india": {
-          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=AI-Forward+Analytics+Engineer+Internship+Acadia&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-          "Naukri": "https://www.naukri.com/ai-forward-analytics-engineer-internship-jobs-in-india?k=AI-Forward+Analytics+Engineer+Internship+Acadia",
-          "Indeed India": "https://in.indeed.com/jobs?q=AI-Forward+Analytics+Engineer+Internship+Acadia&l=India&fromage=1",
-          "Foundit": "https://www.foundit.in/srp/results?query=AI-Forward+Analytics+Engineer+Internship+Acadia&locations=India",
-          "Glassdoor": "https://www.glassdoor.co.in/Job/india-ai-forward-analytics-engineer-internship-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
-          "Shine": "https://www.shine.com/job-search/ai-forward-analytics-engineer-internship-jobs-in-india",
-          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=AI-Forward+Analytics+Engineer+Internship+Acadia"
-        },
-        "tech_startup": {
-          "Wellfound": "https://wellfound.com/jobs?role=AI-Forward+Analytics+Engineer+Internship&location=India",
-          "Instahyre": "https://www.instahyre.com/jobs-search?search=AI-Forward+Analytics+Engineer+Internship+Acadia",
-          "Cutshort": "https://cutshort.io/jobs?query=AI-Forward+Analytics+Engineer+Internship",
-          "Hirist": "https://www.hirist.tech/search?keyword=AI-Forward+Analytics+Engineer+Internship&exp=0-2",
-          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=AI-Forward+Analytics+Engineer+Internship"
-        },
-        "internships_freshers": {
-          "Internshala": "https://internshala.com/internships/ai-forward-analytics-engineer-internship-internship/",
-          "Unstop": "https://unstop.com/internships?keyword=AI-Forward+Analytics+Engineer+Internship",
-          "LetsIntern": "https://www.letsintern.com/internships/ai-forward-analytics-engineer-internship-internships",
-          "Apna": "https://apna.co/jobs?q=AI-Forward+Analytics+Engineer+Internship"
-        },
-        "data_analytics": {
-          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=AI-Forward+Analytics+Engineer+Internship",
-          "Kaggle Jobs": "https://www.kaggle.com/jobs",
-          "AIM Jobs": "https://analyticsindiamag.com/careers/",
-          "Data Elixir": "https://dataelixir.com/jobs"
-        },
-        "remote_global": {
-          "RemoteOK": "https://remoteok.com/remote-ai-forward-analytics-engineer-internship-jobs",
-          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=AI-Forward+Analytics+Engineer+Internship",
-          "Remotive": "https://remotive.com/remote-jobs?search=AI-Forward+Analytics+Engineer+Internship",
-          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=AI-Forward+Analytics+Engineer+Internship",
-          "Otta": "https://app.otta.com/jobs"
-        },
-        "direct_company_portal": "https://www.google.com/search?q=Acadia+careers"
-      },
-      "analysis_model": "openai/gpt-oss-20b"
-    },
-    {
-      "role_type": "data analyst",
-      "role_category": "data science",
-      "seniority": "junior",
-      "domain": "engineering",
-      "min_years_experience": 0,
-      "max_years_experience": null,
-      "required_skills": [
-        "data_cleaning",
-        "data_processing",
-        "exploratory_data_analysis",
-        "data_visualization",
-        "predictive_modeling",
-        "statistical_analysis",
-        "communication",
-        "interpersonal_skills",
-        "problem_solving",
-        "documentation",
-        "learning_new_tools"
-      ],
-      "nice_to_have": [],
-      "analysis_method": "llm",
-      "analysis_model": "openai/gpt-oss-20b",
-      "analysis_cached": true,
-      "experience_source": null,
-      "title": "Data Analyst",
-      "company": "Capital Engineering",
-      "location": "Bangalore",
-      "score": 0.7,
-      "tier": 2,
-      "category": "Data Science",
-      "priority": "Primary",
-      "badge": "🥈",
-      "posted_at": "2026-12-28T12:54:27Z",
-      "posted_at_source": "approved_date",
-      "hours_ago": 117.5199,
-      "relative_time": "4 days ago",
-      "url": "https://unstop.com/jobs/data-analyst-capital-engineering-1892692",
-      "direct_job_url": "https://unstop.com/jobs/data-analyst-capital-engineering-1892692",
-      "linkedin_url": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Capital+Engineering&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-      "naukri_url": "https://www.naukri.com/data-analyst-jobs-in-india",
-      "company_url": "https://unstop.com/jobs/data-analyst-capital-engineering-1892692",
-      "source_type": "Unstop",
-      "source_domain": "unstop.com",
-      "company_job_verified": false,
-      "job_publisher": null,
-      "location_unverified": false,
-      "is_fresher": true,
-      "is_internship": false,
-      "matched_skills": [
-        "communication",
-        "problem_solving"
-      ],
-      "missing_skills": [
-        "data_cleaning",
-        "data_processing",
-        "exploratory_data_analysis",
-        "data_visualization",
-        "predictive_modeling",
-        "statistical_analysis",
-        "interpersonal_skills",
-        "documentation",
-        "learning_new_tools"
-      ],
-      "description": "Data Analyst at Capital Engineering. We're hiring for Data Analyst! Responsibilities: Assist in collecting, cleaning, and processing large datasets from various sources. Perform exploratory data analysis to identify trends, patterns, and anomalies. Develop and implement data visu...",
-      "raw_description": "Data Analyst at Capital Engineering. We're hiring for Data Analyst! Responsibilities: Assist in collecting, cleaning, and processing large datasets from various sources. Perform exploratory data analysis to identify trends, patterns, and anomalies. Develop and implement data visualization dashboards to communicate findings effectively. Support senior analysts in building predictive models and statistical analyses. Collaborate with team members to understand business requirements and translate them into analytical tasks. Contribute to the documentation of data analysis processes and methodologies. Learn and apply new analytical tools and techniques as required by projects. Participate in team meetings and present findings or progress updates. Assist in quality assurance of data and analytical outputs. Contribute to ad-hoc data-related requests and projects. Skills and Qualifications: While specific skills are not listed, candidates with a foundational understanding of data analysis principles and a strong desire to learn are encouraged to apply. A keen analytical mindset and problem-solving aptitude are highly valued. Excellent communication and interpersonal skills are essential for effective collaboration.",
-      "contact_email": null,
-      "outreach_dm": null,
-      "is_post": false,
-      "post_author": null,
-      "deadline": "2027-01-24T14:53:57+05:30",
-      "end_date": "2027-01-24T14:53:57+05:30",
-      "semantic_skill_gap": {
-        "method": "template",
-        "fit_percentage": "70% Core Match",
-        "gap_percentage": "30% Skill Gap",
-        "gaps": [
-          {
-            "skill": "Causal Inference & Uplift Modeling",
-            "impact": "High Impact",
-            "category": "Experimentation",
-            "action": "Perform synthetic difference-in-differences or inverse probability weighting on a user churn dataset."
-          },
-          {
-            "skill": "A/B Testing Power Analysis & Sample Sizing",
-            "impact": "High Impact",
-            "category": "Product Analytics",
-            "action": "Simulate two-sample hypothesis testing in Python, calculating minimum detectable effect (MDE) and alpha/beta trade-offs."
-          },
-          {
-            "skill": "Advanced Feature Engineering & Imbalance",
-            "impact": "Medium Impact",
-            "category": "Modeling",
-            "action": "Implement SMOTE, Focal Loss, and Precision-Recall AUC curves for high-skew classification."
-          }
-        ],
-        "bridge_roadmap": "For Capital Engineering's Data Analyst: Construct an end-to-end user behavioral experiment simulation notebook in Python & SQL with synthetic A/B test results and statistical significance testing.",
-        "interview_talk_track": "I bridge the gap between predictive modeling and business impact by designing controlled hypothesis tests and estimating counterfactual treatment effects beyond standard correlation."
-      },
-      "skill_match_rate": 0.18,
-      "multi_source_urls": {
-        "general_india": {
-          "LinkedIn": "https://www.linkedin.com/jobs/search/?keywords=Data+Analyst+Capital+Engineering&location=India&f_TPR=r432000&f_E=1%2C2%2C3",
-          "Naukri": "https://www.naukri.com/data-analyst-jobs-in-india?k=Data+Analyst+Capital+Engineering",
-          "Indeed India": "https://in.indeed.com/jobs?q=Data+Analyst+Capital+Engineering&l=India&fromage=1",
-          "Foundit": "https://www.foundit.in/srp/results?query=Data+Analyst+Capital+Engineering&locations=India",
-          "Glassdoor": "https://www.glassdoor.co.in/Job/india-data-analyst-jobs-SRCH_IL.0,5_IN115.htm?fromAge=1",
-          "Shine": "https://www.shine.com/job-search/data-analyst-jobs-in-india",
-          "TimesJobs": "https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=Data+Analyst+Capital+Engineering"
-        },
-        "tech_startup": {
-          "Wellfound": "https://wellfound.com/jobs?role=Data+Analyst&location=India",
-          "Instahyre": "https://www.instahyre.com/jobs-search?search=Data+Analyst+Capital+Engineering",
-          "Cutshort": "https://cutshort.io/jobs?query=Data+Analyst",
-          "Hirist": "https://www.hirist.tech/search?keyword=Data+Analyst&exp=0-2",
-          "YC Work at a Startup": "https://www.workatastartup.com/jobs?query=Data+Analyst"
-        },
-        "internships_freshers": {
-          "Internshala": "https://internshala.com/internships/data-analyst-internship/",
-          "Unstop": "https://unstop.com/internships?keyword=Data+Analyst",
-          "LetsIntern": "https://www.letsintern.com/internships/data-analyst-internships",
-          "Apna": "https://apna.co/jobs?q=Data+Analyst"
-        },
-        "data_analytics": {
-          "Analytics Vidhya": "https://jobs.analyticsvidhya.com/jobs?search=Data+Analyst",
-          "Kaggle Jobs": "https://www.kaggle.com/jobs",
-          "AIM Jobs": "https://analyticsindiamag.com/careers/",
-          "Data Elixir": "https://dataelixir.com/jobs"
-        },
-        "remote_global": {
-          "RemoteOK": "https://remoteok.com/remote-data-analyst-jobs",
-          "We Work Remotely": "https://weworkremotely.com/remote-jobs/search?term=Data+Analyst",
-          "Remotive": "https://remotive.com/remote-jobs?search=Data+Analyst",
-          "Working Nomads": "https://www.workingnomads.com/jobs?category=data&q=Data+Analyst",
-          "Otta": "https://app.otta.com/jobs"
-        },
-        "direct_company_portal": "https://www.google.com/search?q=Capital+Engineering+careers"
-      }
     }
   ],
   "stats": {
-    "total_jobs_evaluated": 14,
-    "primary_matches": 10,
-    "secondary_matches": 3,
-    "adjacent_matches": 1,
-    "full_time_matches": 7,
+    "total_jobs_evaluated": 13,
+    "primary_matches": 9,
+    "secondary_matches": 4,
+    "adjacent_matches": 0,
+    "full_time_matches": 6,
     "internship_matches": 7,
-    "last_sync": "2027-01-02T10:25:39Z"
+    "last_sync": "2027-01-02T17:00:55Z"
   },
-  "total_jobs": 14,
-  "last_updated": "2027-01-02T10:25:39Z",
-  "last_remotive_sync": "2027-01-02T10:24Z",
-  "last_himalayas_sync": "2027-01-02T10:24Z",
+  "total_jobs": 13,
+  "last_updated": "2027-01-02T17:00:55Z",
+  "last_remotive_sync": "2027-01-02T16:59Z",
+  "last_himalayas_sync": "2027-01-02T16:59Z",
   "last_adzuna_sync": "2026-12-02T09:32Z",
   "last_jsearch_sync": "2026-12-02T09:32Z",
-  "last_linkedin_sync": "2027-01-02T10:24Z",
-  "last_unstop_sync": "2027-01-02T10:24Z"
+  "last_linkedin_sync": "2027-01-02T16:59Z",
+  "last_unstop_sync": "2027-01-02T16:59Z"
 }
